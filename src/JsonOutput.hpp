@@ -19,6 +19,7 @@ inline void writeRun(const std::string& filename, const std::string& algorithm,
         << "  \"net_order\": \"" << run.net_order << "\",\n"
         << "  \"terminal_order\": \"" << run.terminal_order << "\",\n"
         << "  \"nearest_selector\": \"" << run.nearest_selector << "\",\n"
+        << "  \"lookahead\": \"" << run.lookahead << "\",\n"
         << "  \"dimensions\": [" << l.layers << ',' << l.rows << ',' << l.cols << "],\n"
         << "  \"cost_model\": {\"planar\":1,\"via\":6,\"occupied_cell\":100,\"history_increment\":50},\n"
         << "  \"metrics\": {\n"
@@ -41,6 +42,10 @@ inline void writeRun(const std::string& filename, const std::string& algorithm,
     << ",\n    \"selection_heap_pops\": " << run.selection_heap_pops
     << ",\n    \"route_searches\": " << run.route_searches
     << ",\n    \"route_nodes_expanded\": " << run.route_nodes_expanded
+    << ",\n    \"lookahead_candidates\": " << run.lookahead_candidates
+    << ",\n    \"lookahead_rollouts\": " << run.lookahead_rollouts
+    << ",\n    \"lookahead_rollout_searches\": " << run.lookahead_rollout_searches
+    << ",\n    \"lookahead_work\": " << run.lookahead_work
     << ",\n    \"selection_runtime_ms\": " << run.selection_runtime_ms
     << ",\n    \"route_runtime_ms\": " << run.route_runtime_ms
     << ",\n    \"routing_passes\": " << run.passes

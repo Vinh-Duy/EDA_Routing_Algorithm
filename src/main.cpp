@@ -14,12 +14,14 @@ int main(int argc, char** argv) {
         NetOrder order=NetOrder::Numeric;
         TerminalOrder terminalOrder=TerminalOrder::Input;
         NearestSelector nearestSelector=NearestSelector::MultiSource;
+        LookaheadMode lookaheadMode=LookaheadMode::Off;
         for (int i=1;i<argc;++i) {
             std::string arg=argv[i];
             if (arg=="--help") {
                 std::cout << "Usage: router [--input FILE] [--algorithm astar|bfs|dijkstra]\n"
                              "              [--output FILE] [--max-iterations N] [--net-order numeric|reverse]\n"
                              "              [--terminal-order input|nearest] [--nearest-selector repeated|multisource]\n"
+                             "              [--steiner-lookahead off|path|attachment]\n"
                              "              [--help]\n"
                              "Defaults: data/chip_layout_hell.txt, astar, output.json, 10 total passes.\n"
                              "Nearest selector defaults to multisource; it applies only with --terminal-order nearest.\n"
@@ -28,7 +30,7 @@ int main(int argc, char** argv) {
             }
             if (arg!="--input" && arg!="--output" && arg!="--algorithm" &&
                 arg!="--max-iterations" && arg!="--net-order" && arg!="--terminal-order" &&
-                arg!="--nearest-selector")
+                arg!="--nearest-selector" && arg!="--steiner-lookahead")
                 throw std::invalid_argument("Unknown option: "+arg);
             if (++i>=argc) throw std::invalid_argument("Missing value for "+arg);
             std::string value=argv[i];
@@ -50,6 +52,13 @@ int main(int argc, char** argv) {
                     throw std::invalid_argument("nearest-selector must be repeated or multisource");
                 nearestSelector=value=="repeated" ? NearestSelector::Repeated : NearestSelector::MultiSource;
             }
+            else if (arg=="--steiner-lookahead") {
+                if (value!="off" && value!="path" && value!="attachment")
+                    throw std::invalid_argument("steiner-lookahead must be off, path, or attachment");
+                lookaheadMode=value=="path" ? LookaheadMode::Path :
+                              value=="attachment" ? LookaheadMode::Attachment : LookaheadMode::Off;
+                if (lookaheadMode!=LookaheadMode::Off) terminalOrder=TerminalOrder::Nearest;
+            }
             else maxIterations=positiveInteger(value);
         }
         std::unique_ptr<IRouter3D> router;
@@ -62,7 +71,7 @@ int main(int argc, char** argv) {
         if (std::filesystem::exists(output) && std::filesystem::equivalent(input,output))
             throw std::invalid_argument("Input and output must refer to different files");
         Layout layout=readLayoutFile(input);
-        RoutingRun run=routeAll(layout,*router,maxIterations,order,terminalOrder,nearestSelector);
+        RoutingRun run=routeAll(layout,*router,maxIterations,order,terminalOrder,nearestSelector,lookaheadMode);
         writeRun(output,algorithm,layout,run);
         std::cout << (run.validation.success ? "SUCCESS" : "INCOMPLETE") << ": "
                   << run.validation.routed_nets << '/' << layout.nets.size() << " valid nets, "

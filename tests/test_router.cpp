@@ -336,6 +336,35 @@ int main() {
                     occupancy,history,true,2);
         }
     });
+    test("bounded Steiner lookahead is opt-in, deterministic, and validated",[&] {
+        auto l=parse("3 5\n. . P1 . .\n. S1 . . T1\n. . P1 . .\n");
+        auto baseline=routeAll(l,astar,1,NetOrder::Numeric,TerminalOrder::Nearest);
+        LookaheadConfig config;
+        config.max_candidate_count=8;
+        config.max_attachment_candidates=4;
+        config.max_alternative_paths_per_attachment=3;
+        config.max_immediate_cost_excess=4;
+        config.max_rollout_work=16;
+        auto path=routeAll(l,astar,1,NetOrder::Numeric,TerminalOrder::Nearest,
+                           NearestSelector::MultiSource,LookaheadMode::Path,config);
+        auto attachment=routeAll(l,astar,1,NetOrder::Numeric,TerminalOrder::Nearest,
+                                 NearestSelector::MultiSource,LookaheadMode::Attachment,config);
+        auto again=routeAll(l,astar,1,NetOrder::Numeric,TerminalOrder::Nearest,
+                            NearestSelector::MultiSource,LookaheadMode::Attachment,config);
+        require(baseline.lookahead=="off" && path.lookahead=="steiner_path_lookahead" &&
+                attachment.lookahead=="steiner_attachment_lookahead",
+                "lookahead is not opt-in or not identified");
+        require(path.validation.success && attachment.validation.success &&
+                validateRouteTrees(l,attachment.trees).success,
+                "lookahead produced an invalid tree");
+        require(attachment.trees==again.trees &&
+                attachment.attached_terminals==again.attached_terminals,
+                "lookahead is not deterministic");
+        require(path.lookahead_candidates>=1 && path.lookahead_rollouts>=1 &&
+                path.lookahead_rollouts<=config.max_rollout_work &&
+                attachment.lookahead_work<=config.max_rollout_work,
+                "lookahead resource limits were not enforced");
+    });
     test("six fixed Steiner fixtures have identical repeated and multisource routes",[&] {
         for (const auto& entry:std::filesystem::directory_iterator("benchmarks/steiner/layouts")) {
             const auto l=readLayoutFile(entry.path().string());
