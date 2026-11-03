@@ -93,6 +93,34 @@ stops and validation marks the tree incomplete. Search count and expanded-node
 metrics include all distance probes and selected-route searches; reported
 physical tree cost remains separately recomputed by the validator.
 
+## Bounded Steiner lookahead
+
+The opt-in `--steiner-lookahead path|attachment` modes retain nearest-terminal
+selection and the multi-source selector. `path` keeps the baseline attachment
+and enumerates bounded simple paths; `attachment` also considers other tree
+attachment vertices. Candidates are evaluated by rolling out the remaining
+terminals with the unchanged nearest policy. The selected candidate minimizes
+the validated completed physical tree cost, then immediate physical increment,
+attachment coordinate, terminal coordinate, and canonical path order. Search
+occupancy/history penalties are never included in the final physical score.
+
+Candidate generation is bounded by candidate count, attachment count,
+alternative paths per attachment, immediate-cost allowance, generation work,
+and rollout work. It is not complete over all Steiner trees or all simple
+paths. The default remains `--steiner-lookahead off`; input-order routing is
+unchanged. Output JSON records the selected mode and candidate/rollout
+instrumentation.
+
+The fresh Phase 5 archive
+(`../benchmarks/steiner/experiment_phase5_lookahead/evaluation/report.json`)
+contains 60 oracle-feasible cases and 12 infeasible controls. With frozen
+limits, both lookahead modes succeeded on all feasible cases, improved nearest
+on 4 cases, tied on 56, and lost on none. Mean relative gap was 0.0278 for
+both lookahead modes versus 0.0311 for nearest; mean router runtime increased
+to approximately 4.2-4.7 ms from 0.33 ms for nearest. This is bounded
+synthetic evidence, not a general optimality claim, and the two modes produced
+the same aggregate result on this corpus.
+
 ## Paired experiment
 
 Run from the repository root with a fresh results path:
