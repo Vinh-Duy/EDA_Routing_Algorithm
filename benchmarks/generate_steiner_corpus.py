@@ -229,7 +229,8 @@ def _accept_candidate(root, source, relative_destination):
     return destination
 
 
-def generate(output_dir):
+def generate(output_dir, heldout_seed_base=None):
+    heldout_seed_base = CONFIG['heldout_seed_base'] if heldout_seed_base is None else heldout_seed_base
     output_dir = output_dir.resolve()
     if output_dir.exists():
         raise FileExistsError(f'Output directory already exists: {output_dir}')
@@ -244,7 +245,7 @@ def generate(output_dir):
     for terminal_count, layers, obstacle_mode in stratum_specs:
         accepted = False
         for attempt in range(CONFIG['max_replacement_attempts_per_stratum']):
-            seed = CONFIG['heldout_seed_base'] + slot * 1000 + attempt
+            seed = heldout_seed_base + slot * 1000 + attempt
             obstacle_count = len(CONFIG['feasible_obstacle_modes'])
             distribution_index = (slot // obstacle_count + slot % obstacle_count) % \
                 len(CONFIG['terminal_distributions'])
@@ -370,7 +371,7 @@ def generate(output_dir):
         ],
         'heldout_seed_rule': 'seed_base + stratum_slot * 1000 + replacement_attempt',
         'heldout_distribution_rule': CONFIG['terminal_distribution_assignment'],
-        'heldout_seed_base': CONFIG['heldout_seed_base'],
+        'heldout_seed_base': heldout_seed_base,
         'negative_seed_rule': 'negative_seed_base + negative_control_index',
         'negative_seed_base': CONFIG['negative_seed_base'],
         'development_seed_rule': 'development_seed_base + development_index + attempt * 1000',
@@ -421,8 +422,9 @@ def generate(output_dir):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir', required=True, type=Path)
+    parser.add_argument('--heldout-seed-base', type=int, default=None)
     args = parser.parse_args()
-    generate(args.output_dir)
+    generate(args.output_dir, args.heldout_seed_base)
 
 
 if __name__ == '__main__':

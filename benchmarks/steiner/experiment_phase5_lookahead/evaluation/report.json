@@ -1,0 +1,264 @@
+{
+  "case_count": 72,
+  "created_at_utc": "2026-11-03T16:51:12.764898+00:00",
+  "lookahead_config": {
+    "max_alternative_paths_per_attachment": 4,
+    "max_attachment_candidates": 8,
+    "max_candidate_count": 16,
+    "max_candidate_generation_work": 2048,
+    "max_immediate_cost_excess": 0,
+    "max_rollout_work": 128
+  },
+  "machine": "x86_64",
+  "oracle_feasible_count": 60,
+  "oracle_infeasible_count": 12,
+  "pairwise": {
+    "nearest_minus_nearest_gap": {
+      "count": 60,
+      "losses": 0,
+      "mean_delta": 0.0,
+      "ties": 60,
+      "wins": 0
+    },
+    "steiner_attachment_lookahead_minus_nearest_gap": {
+      "count": 60,
+      "losses": 0,
+      "mean_delta": -0.08333333333333333,
+      "ties": 56,
+      "wins": 4
+    },
+    "steiner_path_lookahead_minus_nearest_gap": {
+      "count": 60,
+      "losses": 0,
+      "mean_delta": -0.08333333333333333,
+      "ties": 56,
+      "wins": 4
+    }
+  },
+  "platform": "macOS-13.7.8-x86_64-i386-64bit",
+  "python": "3.10.11 (v3.10.11:7d4cc5aa85, Apr  4 2023, 19:05:19) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "results": {
+    "input": {
+      "max_relative_gap": 0.3888888888888889,
+      "mean_relative_gap": 0.07223840961841156,
+      "mean_runtime_ms": 0.13869831666666668,
+      "success_count": 60,
+      "success_rate": 1.0
+    },
+    "nearest": {
+      "max_relative_gap": 0.2631578947368421,
+      "mean_relative_gap": 0.03113230256175754,
+      "mean_runtime_ms": 0.26376485,
+      "success_count": 60,
+      "success_rate": 1.0
+    },
+    "steiner_attachment_lookahead": {
+      "max_relative_gap": 0.2631578947368421,
+      "mean_relative_gap": 0.027815890912012562,
+      "mean_runtime_ms": 4.5587771,
+      "success_count": 60,
+      "success_rate": 1.0
+    },
+    "steiner_path_lookahead": {
+      "max_relative_gap": 0.2631578947368421,
+      "mean_relative_gap": 0.027815890912012562,
+      "mean_runtime_ms": 3.897848183333333,
+      "success_count": 60,
+      "success_rate": 1.0
+    }
+  },
+  "strategies": [
+    "input",
+    "nearest",
+    "steiner_path_lookahead",
+    "steiner_attachment_lookahead"
+  ],
+  "stratified": {
+    "layers": {
+      "1": {
+        "input": {
+          "count": 20,
+          "mean_gap": 0.041469492060757465
+        },
+        "nearest": {
+          "count": 20,
+          "mean_gap": 0.009011198208286674
+        },
+        "steiner_attachment_lookahead": {
+          "count": 20,
+          "mean_gap": 0.009011198208286674
+        },
+        "steiner_path_lookahead": {
+          "count": 20,
+          "mean_gap": 0.009011198208286674
+        }
+      },
+      "2": {
+        "input": {
+          "count": 20,
+          "mean_gap": 0.05910384220292594
+        },
+        "nearest": {
+          "count": 20,
+          "mean_gap": 0.02190971681220611
+        },
+        "steiner_attachment_lookahead": {
+          "count": 20,
+          "mean_gap": 0.020057864960354256
+        },
+        "steiner_path_lookahead": {
+          "count": 20,
+          "mean_gap": 0.020057864960354256
+        }
+      },
+      "3": {
+        "input": {
+          "count": 20,
+          "mean_gap": 0.11614189459155136
+        },
+        "nearest": {
+          "count": 20,
+          "mean_gap": 0.06247599266477986
+        },
+        "steiner_attachment_lookahead": {
+          "count": 20,
+          "mean_gap": 0.05437860956739675
+        },
+        "steiner_path_lookahead": {
+          "count": 20,
+          "mean_gap": 0.05437860956739675
+        }
+      }
+    },
+    "obstacle_density_band": {
+      "low_lt_10pct": {
+        "input": {
+          "count": 30,
+          "mean_gap": 0.06942883798612189
+        },
+        "nearest": {
+          "count": 30,
+          "mean_gap": 0.028953029940654386
+        },
+        "steiner_attachment_lookahead": {
+          "count": 30,
+          "mean_gap": 0.027258478246102686
+        },
+        "steiner_path_lookahead": {
+          "count": 30,
+          "mean_gap": 0.027258478246102686
+        }
+      },
+      "moderate_10_to_20pct": {
+        "input": {
+          "count": 18,
+          "mean_gap": 0.07260789350131577
+        },
+        "nearest": {
+          "count": 18,
+          "mean_gap": 0.034728271209653515
+        },
+        "steiner_attachment_lookahead": {
+          "count": 18,
+          "mean_gap": 0.03267065804092923
+        },
+        "steiner_path_lookahead": {
+          "count": 18,
+          "mean_gap": 0.03267065804092923
+        }
+      },
+      "none": {
+        "input": {
+          "count": 12,
+          "mean_gap": 0.07870811287477954
+        },
+        "nearest": {
+          "count": 12,
+          "mean_gap": 0.031186531142671493
+        },
+        "steiner_attachment_lookahead": {
+          "count": 12,
+          "mean_gap": 0.021927271883412234
+        },
+        "steiner_path_lookahead": {
+          "count": 12,
+          "mean_gap": 0.021927271883412234
+        }
+      }
+    },
+    "terminal_count": {
+      "3": {
+        "input": {
+          "count": 15,
+          "mean_gap": 0.07798526416375387
+        },
+        "nearest": {
+          "count": 15,
+          "mean_gap": 0.043423776833387814
+        },
+        "steiner_attachment_lookahead": {
+          "count": 15,
+          "mean_gap": 0.043423776833387814
+        },
+        "steiner_path_lookahead": {
+          "count": 15,
+          "mean_gap": 0.043423776833387814
+        }
+      },
+      "4": {
+        "input": {
+          "count": 15,
+          "mean_gap": 0.06602385593613663
+        },
+        "nearest": {
+          "count": 15,
+          "mean_gap": 0.004270937604270938
+        },
+        "steiner_attachment_lookahead": {
+          "count": 15,
+          "mean_gap": 0.0024691358024691358
+        },
+        "steiner_path_lookahead": {
+          "count": 15,
+          "mean_gap": 0.0024691358024691358
+        }
+      },
+      "5": {
+        "input": {
+          "count": 15,
+          "mean_gap": 0.07974670228984149
+        },
+        "nearest": {
+          "count": 15,
+          "mean_gap": 0.04622452748799692
+        },
+        "steiner_attachment_lookahead": {
+          "count": 15,
+          "mean_gap": 0.0347606826908188
+        },
+        "steiner_path_lookahead": {
+          "count": 15,
+          "mean_gap": 0.0347606826908188
+        }
+      },
+      "6": {
+        "input": {
+          "count": 15,
+          "mean_gap": 0.06519781608391431
+        },
+        "nearest": {
+          "count": 15,
+          "mean_gap": 0.030609968321374494
+        },
+        "steiner_attachment_lookahead": {
+          "count": 15,
+          "mean_gap": 0.030609968321374494
+        },
+        "steiner_path_lookahead": {
+          "count": 15,
+          "mean_gap": 0.030609968321374494
+        }
+      }
+    }
+  }
+}
