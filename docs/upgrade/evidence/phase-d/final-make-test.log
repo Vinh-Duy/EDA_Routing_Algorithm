@@ -1,0 +1,121 @@
+c++ -std=c++17 -O2 -Wall -Wextra -Wpedantic src/main.cpp -o router
+python3 benchmarks/record_build.py --compiler="c++" --flags="-std=c++17 -O2 -Wall -Wextra -Wpedantic"
+mkdir -p build
+c++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Isrc tests/test_router.cpp -o build/test_router
+tests/test_router.cpp:63:54: warning: missing field 'terminals' initializer [-Wmissing-field-initializers]
+        Layout l{1,1,1,{"."},{{"Net1",{0,0,0},{0,0,0}}}};
+                                                     ^
+tests/test_router.cpp:69:58: warning: missing field 'terminals' initializer [-Wmissing-field-initializers]
+        Layout legal{1,1,1,{"."},{{"Net1",{0,0,0},{0,0,0}}}};
+                                                         ^
+tests/test_router.cpp:71:60: warning: missing field 'terminals' initializer [-Wmissing-field-initializers]
+        Layout blocked{1,1,1,{"#"},{{"Net1",{0,0,0},{0,0,0}}}};
+                                                           ^
+tests/test_router.cpp:76:37: warning: missing field 'terminals' initializer [-Wmissing-field-initializers]
+            {{"Net1",{0,0,0},{0,0,0}},{"Net2",{0,0,0},{0,0,1}}}};
+                                    ^
+tests/test_router.cpp:76:62: warning: missing field 'terminals' initializer [-Wmissing-field-initializers]
+            {{"Net1",{0,0,0},{0,0,0}},{"Net2",{0,0,0},{0,0,1}}}};
+                                                             ^
+tests/test_router.cpp:90:37: warning: missing field 'terminals' initializer [-Wmissing-field-initializers]
+            {{"Net1",{0,0,0},{1,0,1}},{"Net2",{1,1,1},{1,0,2}}}};
+                                    ^
+tests/test_router.cpp:90:62: warning: missing field 'terminals' initializer [-Wmissing-field-initializers]
+            {{"Net1",{0,0,0},{1,0,1}},{"Net2",{1,1,1},{1,0,2}}}};
+                                                             ^
+tests/test_router.cpp:142:85: warning: missing field 'terminals' initializer [-Wmissing-field-initializers]
+            Layout l{2,3,3,std::vector<std::string>(18,"."),{{"Net1",{0,0,0},{1,2,2}}}};
+                                                                                    ^
+tests/test_router.cpp:175:50: warning: missing field 'terminals' initializer [-Wmissing-field-initializers]
+            {1,1,2,{"."},{{"Net1",{0,0,1},{0,0,1}}}},
+                                                 ^
+9 warnings generated.
+./build/test_router
+PASS single net and adjacent endpoints
+PASS unreachable is failure with zero conflicts
+PASS VIA at target and multi-layer accounting
+PASS obstacle avoidance and deterministic repeat
+PASS source equals destination and invalid endpoints
+PASS zero-edge tree still validates terminal legality
+PASS validator rejects jumps obstacles pins cycles wrong endpoints
+PASS overlap at VIA cell retains both net identities
+PASS input validation and nonconsecutive net ids
+PASS successful and impossible multi-net
+PASS BFS stops unchanged reroutes without hiding conflicts
+PASS history resolves congestion with consistent occupancy
+PASS 200 seeded graphs vs independent weighted and unit-cost oracle
+PASS negative penalties and broken reconstruction rejected
+PASS legacy 2D implementations edge cases
+PASS malformed API layouts rejected before indexing
+PASS extreme penalties rejected and bounded large costs stay exact
+PASS reverse schedule preserves net identity and default ordering
+PASS incremental multi-terminal growth shares branches deterministically
+PASS nearest terminal ordering is selectable, weighted, and deterministic
+PASS repeated and multisource nearest selectors choose identical candidates
+PASS seeded randomized repeated/multisource nearest-selector differential
+PASS physical capacity mode exact fixtures and overflow accounting
+PASS full-route randomized repeated/multisource differential
+PASS Phase D variants are deterministic and maintain incumbent quality
+PASS Phase D hard blocked route has rollback-safe incomplete state
+PASS bounded Steiner lookahead is opt-in, deterministic, and validated
+PASS six fixed Steiner fixtures have identical repeated and multisource routes
+PASS multi-terminal VIA cost and obstacle avoidance
+PASS partial trees and malformed extra terminals stay failures
+PASS different nets cannot share tree cells
+31 C++ test groups passed
+python3 -m unittest discover -s tests -v
+test_argument_errors_and_existing_results_are_rejected (test_benchmarks.BenchmarkTests) ... ok
+test_evidence_checker_rejects_corrupted_statistics (test_benchmarks.BenchmarkTests) ... ok
+test_invalid_output_is_recorded_without_metrics (test_benchmarks.BenchmarkTests) ... ok
+test_python_layout_parser_matches_canonical_integer_rules (test_benchmarks.BenchmarkTests) ... ok
+test_robustness_generator_is_deterministic_with_fixed_pins (test_benchmarks.BenchmarkTests) ... ok
+test_timeout_and_stale_output_are_not_reused (test_benchmarks.BenchmarkTests) ... ok
+test_validator_rejects_invalid_geometry_and_metric_types (test_benchmarks.BenchmarkTests) ... ok
+test_all_original_and_generated_datasets (test_cli.CLITests) ... ok
+test_benchmark_execution_errors_have_no_invented_metrics (test_cli.CLITests) ... ok
+test_help_and_bad_options (test_cli.CLITests) ... ok
+test_input_cannot_be_overwritten_through_aliases (test_cli.CLITests) ... ok
+test_invalid_layout_and_output (test_cli.CLITests) ... ok
+test_multiterminal_outputs_and_tree_rendering (test_cli.CLITests) ... skipped 'Plotly optional; install requirements.txt to test rendering'
+test_output_cost_model_and_termination_are_checked (test_cli.CLITests) ... ok
+test_python_layout_parser_rejects_malformed_extra_terminals (test_cli.CLITests) ... ok
+test_python_validator_rejects_tampering (test_cli.CLITests) ... ok
+test_reverse_order_all_datasets (test_cli.CLITests) ... ok
+test_terminal_order_is_additive_and_nearest_is_selectable (test_cli.CLITests) ... ok
+test_visualizer_empty_vias_and_order (test_cli.CLITests) ... skipped 'Plotly optional; install requirements.txt to test rendering'
+test_analytical_costs_and_infeasibility (test_exact_oracle.ExactOracleTests) ... ok
+test_budget_limits_and_cli_exit_status (test_exact_oracle.ExactOracleTests) ... ok
+test_comparison_runner_preserves_results_and_reports_unknown (test_exact_oracle.ExactOracleTests) ... ok
+test_feasible_failure_and_positive_global_gap (test_exact_oracle.ExactOracleTests) ... ok
+test_reflection_and_net_renaming_preserve_optimum (test_exact_oracle.ExactOracleTests) ... ok
+test_router_comparison_validates_and_never_scores_failed_paths (test_exact_oracle.ExactOracleTests) ... ok
+test_sixty_seeded_layouts_against_edge_subsets (test_exact_oracle.ExactOracleTests) ... ok
+test_five_terminal_grid_matches_independent_exact_tiny_optimum (test_multiterminal.MultiTerminalReferenceTests) ... ok
+test_all_variants_machine_readable_and_deterministic (test_phase_d.PhaseDTests) ... ok
+test_d1_and_d2_use_separate_history (test_phase_d.PhaseDTests) ... ok
+test_independent_bellman_ford_dynamic_shortest_path (test_phase_d.PhaseDTests) ... ok
+test_invalid_variant_is_rejected (test_phase_d.PhaseDTests) ... ok
+test_two_net_subset_oracle_support_is_explicit (test_phase_d.PhaseDTests) ... ok
+test_blocked_edge_is_exactly_infeasible (test_physical.PhysicalTests) ... ok
+test_known_horizontal_and_via_oracles (test_physical.PhysicalTests) ... ok
+test_negative_mutation_duplicate_resource_is_detected (test_physical.PhysicalTests) ... SUCCESS: variant d0, incumbent unrouted 0, total overflow 0, 0.027144 ms
+ok
+test_production_horizontal_and_via_validate_independently (test_physical.PhysicalTests) ... ok
+test_malformed_config_duplicates_and_overflow_are_rejected (test_physical_independent.IndependentPhysicalNegativeControls) ... ok
+test_semantic_negative_controls (test_physical_independent.IndependentPhysicalNegativeControls) ... ok
+test_path_and_subset_oracles_agree_on_known_fixture (test_physical_oracle_independent.IndependentPhysicalOracleTests) ... ok
+test_random_two_net_subset_exact_cases (test_physical_oracle_independent.IndependentPhysicalOracleTests) ... ok
+test_seeded_candidate_is_reproducible_and_within_oracle_bounds (test_steiner_corpus.SteinerCorpusGeneratorTests) ... ok
+test_gap_classification_handles_zero_optimum_and_failure (test_steiner_evaluation.SteinerEvaluationTests) ... ok
+test_analytical_planar_obstacle_and_via_cases (test_steiner_oracle.SteinerOracleTests) ... ok
+test_branching_fixture_matches_independent_edge_subset_enumerator (test_steiner_oracle.SteinerOracleTests) ... ok
+test_duplicate_and_coincident_terminals_and_invalid_terminals (test_steiner_oracle.SteinerOracleTests) ... ok
+test_equal_cost_steiner_witness_is_deterministic (test_steiner_oracle.SteinerOracleTests) ... ok
+test_fifty_seeded_tiny_graphs_against_edge_subsets (test_steiner_oracle.SteinerOracleTests) ... ok
+test_graph_edges_match_independent_production_semantics (test_steiner_oracle.SteinerOracleTests) ... ok
+test_resource_limits_are_not_reported_as_infeasible (test_steiner_oracle.SteinerOracleTests) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 32.066s
+
+OK (skipped=2)

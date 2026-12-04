@@ -1,0 +1,111 @@
+./build/test_router
+PASS single net and adjacent endpoints
+PASS unreachable is failure with zero conflicts
+PASS VIA at target and multi-layer accounting
+PASS obstacle avoidance and deterministic repeat
+PASS source equals destination and invalid endpoints
+PASS zero-edge tree still validates terminal legality
+PASS validator rejects jumps obstacles pins cycles wrong endpoints
+PASS overlap at VIA cell retains both net identities
+PASS input validation and nonconsecutive net ids
+PASS successful and impossible multi-net
+PASS BFS stops unchanged reroutes without hiding conflicts
+PASS history resolves congestion with consistent occupancy
+PASS 200 seeded graphs vs independent weighted and unit-cost oracle
+PASS negative penalties and broken reconstruction rejected
+PASS legacy 2D implementations edge cases
+PASS malformed API layouts rejected before indexing
+PASS extreme penalties rejected and bounded large costs stay exact
+PASS reverse schedule preserves net identity and default ordering
+PASS incremental multi-terminal growth shares branches deterministically
+PASS nearest terminal ordering is selectable, weighted, and deterministic
+PASS repeated and multisource nearest selectors choose identical candidates
+PASS seeded randomized repeated/multisource nearest-selector differential
+PASS physical capacity mode exact fixtures and overflow accounting
+PASS full-route randomized repeated/multisource differential
+PASS Phase D D0 matches accepted PhysicalRoute Dijkstra baseline
+PASS Phase D variants are deterministic and maintain incumbent quality
+PASS Phase D hard blocked route has rollback-safe incomplete state
+PASS bounded Steiner lookahead is opt-in, deterministic, and validated
+PASS six fixed Steiner fixtures have identical repeated and multisource routes
+PASS multi-terminal VIA cost and obstacle avoidance
+PASS partial trees and malformed extra terminals stay failures
+PASS different nets cannot share tree cells
+32 C++ test groups passed
+python3 -m unittest discover -s tests -v
+test_argument_errors_and_existing_results_are_rejected (test_benchmarks.BenchmarkTests) ... ok
+test_evidence_checker_rejects_corrupted_statistics (test_benchmarks.BenchmarkTests) ... ok
+test_invalid_output_is_recorded_without_metrics (test_benchmarks.BenchmarkTests) ... ok
+test_python_layout_parser_matches_canonical_integer_rules (test_benchmarks.BenchmarkTests) ... ok
+test_robustness_generator_is_deterministic_with_fixed_pins (test_benchmarks.BenchmarkTests) ... ok
+test_timeout_and_stale_output_are_not_reused (test_benchmarks.BenchmarkTests) ... ok
+test_validator_rejects_invalid_geometry_and_metric_types (test_benchmarks.BenchmarkTests) ... ok
+test_all_original_and_generated_datasets (test_cli.CLITests) ... ok
+test_benchmark_execution_errors_have_no_invented_metrics (test_cli.CLITests) ... ok
+test_help_and_bad_options (test_cli.CLITests) ... ok
+test_input_cannot_be_overwritten_through_aliases (test_cli.CLITests) ... ok
+test_invalid_layout_and_output (test_cli.CLITests) ... ok
+test_multiterminal_outputs_and_tree_rendering (test_cli.CLITests) ... skipped 'Plotly optional; install requirements.txt to test rendering'
+test_output_cost_model_and_termination_are_checked (test_cli.CLITests) ... ok
+test_python_layout_parser_rejects_malformed_extra_terminals (test_cli.CLITests) ... ok
+test_python_validator_rejects_tampering (test_cli.CLITests) ... ok
+test_reverse_order_all_datasets (test_cli.CLITests) ... ok
+test_terminal_order_is_additive_and_nearest_is_selectable (test_cli.CLITests) ... ok
+test_visualizer_empty_vias_and_order (test_cli.CLITests) ... skipped 'Plotly optional; install requirements.txt to test rendering'
+test_analytical_costs_and_infeasibility (test_exact_oracle.ExactOracleTests) ... ok
+test_budget_limits_and_cli_exit_status (test_exact_oracle.ExactOracleTests) ... ok
+test_comparison_runner_preserves_results_and_reports_unknown (test_exact_oracle.ExactOracleTests) ... ok
+test_feasible_failure_and_positive_global_gap (test_exact_oracle.ExactOracleTests) ... ok
+test_reflection_and_net_renaming_preserve_optimum (test_exact_oracle.ExactOracleTests) ... ok
+test_router_comparison_validates_and_never_scores_failed_paths (test_exact_oracle.ExactOracleTests) ... ok
+test_sixty_seeded_layouts_against_edge_subsets (test_exact_oracle.ExactOracleTests) ... ok
+test_five_terminal_grid_matches_independent_exact_tiny_optimum (test_multiterminal.MultiTerminalReferenceTests) ... ok
+test_all_variants_machine_readable_and_deterministic (test_phase_d.PhaseDTests) ... ok
+test_d1_and_d2_use_separate_history (test_phase_d.PhaseDTests) ... ok
+test_independent_bellman_ford_dynamic_shortest_path (test_phase_d.PhaseDTests) ... ok
+test_invalid_variant_is_rejected (test_phase_d.PhaseDTests) ... ok
+test_two_net_subset_oracle_support_is_explicit (test_phase_d.PhaseDTests) ... ok
+test_analysis_known_answer_reconciles_missing_duplicate_and_statuses (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_campaign_bundle_verification_and_all_pending_ledger (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_development_dry_run_and_toy_execution_observation_counts (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_disposable_scored_authorization (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_duplicate_manifest_id_fails_closed (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_legacy_output_validator_and_e1_differential (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_lock_rejects_concurrent_runner (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_modified_layout_is_reflected_in_hash (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_resume_rejects_changed_manifest_and_protects_completed (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_scored_authorization_rejects_wrong_and_accepts_matching_campaign (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_scored_manifest_is_rejected (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_stale_attempt_artifact_is_not_overwritten (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_timeout_and_child_cleanup (test_phase_e_infrastructure.PhaseEInfrastructureTests) ... ok
+test_sigint_router_running_marks_interrupted_and_cleans_group (test_phase_e_process_control.PhaseEProcessControlTests) ... ok
+test_sigkill_runner_is_recovered_by_verified_session_on_resume (test_phase_e_process_control.PhaseEProcessControlTests) ... /Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/unittest/case.py:549: ResourceWarning: unclosed file <_io.TextIOWrapper name=3 encoding='UTF-8'>
+  method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/unittest/case.py:549: ResourceWarning: unclosed file <_io.TextIOWrapper name=5 encoding='UTF-8'>
+  method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_blocked_edge_is_exactly_infeasible (test_physical.PhysicalTests) ... ok
+test_known_horizontal_and_via_oracles (test_physical.PhysicalTests) ... ok
+test_negative_mutation_duplicate_resource_is_detected (test_physical.PhysicalTests) ... SUCCESS: variant d0, incumbent unrouted 0, total overflow 0, 0.042028 ms
+ok
+test_production_horizontal_and_via_validate_independently (test_physical.PhysicalTests) ... ok
+test_malformed_config_duplicates_and_overflow_are_rejected (test_physical_independent.IndependentPhysicalNegativeControls) ... ok
+test_semantic_negative_controls (test_physical_independent.IndependentPhysicalNegativeControls) ... ok
+test_path_and_subset_oracles_agree_on_known_fixture (test_physical_oracle_independent.IndependentPhysicalOracleTests) ... ok
+test_random_two_net_subset_exact_cases (test_physical_oracle_independent.IndependentPhysicalOracleTests) ... ok
+test_seeded_candidate_is_reproducible_and_within_oracle_bounds (test_steiner_corpus.SteinerCorpusGeneratorTests) ... ok
+test_gap_classification_handles_zero_optimum_and_failure (test_steiner_evaluation.SteinerEvaluationTests) ... ok
+test_analytical_planar_obstacle_and_via_cases (test_steiner_oracle.SteinerOracleTests) ... ok
+test_branching_fixture_matches_independent_edge_subset_enumerator (test_steiner_oracle.SteinerOracleTests) ... ok
+test_duplicate_and_coincident_terminals_and_invalid_terminals (test_steiner_oracle.SteinerOracleTests) ... ok
+test_equal_cost_steiner_witness_is_deterministic (test_steiner_oracle.SteinerOracleTests) ... ok
+test_fifty_seeded_tiny_graphs_against_edge_subsets (test_steiner_oracle.SteinerOracleTests) ... ok
+test_graph_edges_match_independent_production_semantics (test_steiner_oracle.SteinerOracleTests) ... ok
+test_resource_limits_are_not_reported_as_infeasible (test_steiner_oracle.SteinerOracleTests) ... ok
+
+----------------------------------------------------------------------
+Ran 64 tests in 47.035s
+
+OK (skipped=2)

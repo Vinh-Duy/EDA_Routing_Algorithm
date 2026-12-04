@@ -1,0 +1,54 @@
+{
+  "dry_run": false,
+  "manifest_sha256": "c0b78a49fcb335b932ffde7451351b67296f0584e1355c6e8dc695959c27018c",
+  "observations": [
+    {
+      "case_id": "horizontal",
+      "config_sha256": "cb8722015672dbd2303db1ff5483fd5a3c8f898c2f782a742c207487313a8530",
+      "layout_sha256": "8cc5c951eaff996db305daf101baa500cea34f307a58aeec237a47c22ffe254f",
+      "observation_id": "horizontal-d0",
+      "process_exit": 0,
+      "result_sha256": "aecf4a5d3a50b77bf1c830023eab5d9ef9815c11f3b59e35acc6e09dd5937284",
+      "status": "valid",
+      "success": true,
+      "variant": "d0",
+      "wall_ms": 5.863656
+    },
+    {
+      "case_id": "horizontal",
+      "config_sha256": "cb8722015672dbd2303db1ff5483fd5a3c8f898c2f782a742c207487313a8530",
+      "layout_sha256": "8cc5c951eaff996db305daf101baa500cea34f307a58aeec237a47c22ffe254f",
+      "observation_id": "horizontal-d1",
+      "process_exit": 0,
+      "result_sha256": "c2d5c5a297e85cac07865876bdc47eabd340511865b586a37cc7d0db896af6fb",
+      "status": "valid",
+      "success": true,
+      "variant": "d1",
+      "wall_ms": 6.282367
+    },
+    {
+      "case_id": "via",
+      "config_sha256": "6306df41cc577995ba5896c47b193a43eddc04a91d99edf2381f9d5dcb3b3e85",
+      "layout_sha256": "fbc6f797faae9e482622cdb02d677c84e6fb4c9a24a80d57890b2e208e14c831",
+      "observation_id": "via-d2",
+      "process_exit": 0,
+      "result_sha256": "8d19af70c8cba6873695b0131046ca4373fafa49b2ee3de46b5890ec7ee2e1bd",
+      "status": "valid",
+      "success": true,
+      "variant": "d2",
+      "wall_ms": 5.482578
+    },
+    {
+      "case_id": "blocked",
+      "config_sha256": "9725e286e9c06ef9718808a95163c03e7985ee84dccb23f7fcb9c39099655404",
+      "layout_sha256": "8cc5c951eaff996db305daf101baa500cea34f307a58aeec237a47c22ffe254f",
+      "observation_id": "blocked-d3",
+      "process_exit": 2,
+      "result_sha256": "f2bfb927afc7d873de807e96ec288b655344aa45e7261f282198438bf4a774c3",
+      "status": "valid",
+      "success": false,
+      "variant": "d3",
+      "wall_ms": 6.216719
+    }
+  ]
+}

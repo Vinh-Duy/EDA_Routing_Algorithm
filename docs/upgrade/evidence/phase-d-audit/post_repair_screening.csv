@@ -1,0 +1,13 @@
+fixture,variant,status,wall_ms,success,termination,unrouted,total_overflow,max_overflow,wirelength,vias,objective,nodes,searches,reroute_attempts,failed_reroutes,runtime_ms,stderr
+horizontal,d0,ok,10.719617,True,success,0,0,0,2,0,2,3,1,0,0,0.028926,
+horizontal,d1,ok,10.420388,True,success,0,0,0,2,0,2,6,2,1,0,0.046852,
+horizontal,d2,ok,12.965629,True,success,0,0,0,2,0,2,6,2,1,0,0.071616,
+horizontal,d3,ok,11.25709,True,zero_overflow,0,0,0,2,0,2,3,1,0,0,0.046225,
+via,d0,ok,9.764801,True,success,0,0,0,0,2,12,3,1,0,0,0.027662,
+via,d1,ok,10.445823,True,success,0,0,0,0,2,12,6,2,1,0,0.06774,
+via,d2,ok,11.303521,True,success,0,0,0,0,2,12,6,2,1,0,0.078867,
+via,d3,ok,11.581616,True,zero_overflow,0,0,0,0,2,12,3,1,0,0,0.043346,
+blocked,d0,ok,10.673941,False,iteration_limit,1,0,0,0,0,0,1,1,0,0,0.016349,
+blocked,d1,ok,12.56194,False,oscillation,1,0,0,0,0,0,3,3,2,2,0.039123,
+blocked,d2,ok,9.877443,False,oscillation,1,0,0,0,0,0,3,3,2,2,0.039591,
+blocked,d3,ok,11.119796,False,oscillation,1,0,0,0,0,0,3,3,2,2,0.045519,

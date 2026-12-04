@@ -1,0 +1,13 @@
+test_sigint_router_running_marks_interrupted_and_cleans_group (tests.test_phase_e_process_control.PhaseEProcessControlTests) ... ok
+test_sigkill_runner_is_recovered_by_verified_session_on_resume (tests.test_phase_e_process_control.PhaseEProcessControlTests) ... /Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/unittest/case.py:549: ResourceWarning: unclosed file <_io.TextIOWrapper name=3 encoding='UTF-8'>
+  method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/unittest/case.py:549: ResourceWarning: unclosed file <_io.TextIOWrapper name=5 encoding='UTF-8'>
+  method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.090s
+
+OK

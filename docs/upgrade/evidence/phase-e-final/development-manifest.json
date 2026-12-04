@@ -1,0 +1,9 @@
+{
+  "mode":"development",
+  "observations":[
+    {"observation_id":"horizontal-d0","case_id":"horizontal","variant":"d0","layout":"benchmarks/physical/fixtures/horizontal.txt","config":"benchmarks/physical/fixtures/horizontal.cfg","iterations":3},
+    {"observation_id":"horizontal-d1","case_id":"horizontal","variant":"d1","layout":"benchmarks/physical/fixtures/horizontal.txt","config":"benchmarks/physical/fixtures/horizontal.cfg","iterations":3},
+    {"observation_id":"via-d2","case_id":"via","variant":"d2","layout":"benchmarks/physical/fixtures/via.txt","config":"benchmarks/physical/fixtures/via.cfg","iterations":3},
+    {"observation_id":"blocked-d3","case_id":"blocked","variant":"d3","layout":"benchmarks/physical/fixtures/blocked_edge.txt","config":"benchmarks/physical/fixtures/blocked_edge.cfg","iterations":3}
+  ]
+}

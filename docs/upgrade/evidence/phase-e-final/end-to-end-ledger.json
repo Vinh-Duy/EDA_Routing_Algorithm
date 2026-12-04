@@ -1,0 +1,153 @@
+{
+  "manifest_sha256": "c0b78a49fcb335b932ffde7451351b67296f0584e1355c6e8dc695959c27018c",
+  "observations": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "command": [
+            "/Users/vinhduy/Desktop/EDA Algorithm/router",
+            "--physical-routing",
+            "--physical-config",
+            "/Users/vinhduy/Desktop/EDA Algorithm/benchmarks/physical/fixtures/horizontal.cfg",
+            "--algorithm",
+            "dijkstra",
+            "--congestion",
+            "d0",
+            "--congestion-max-iterations",
+            "3",
+            "--input",
+            "/Users/vinhduy/Desktop/EDA Algorithm/benchmarks/physical/fixtures/horizontal.txt",
+            "--output",
+            "/Users/vinhduy/Desktop/EDA Algorithm/build/attempts/horizontal-d0/attempt-1.json"
+          ],
+          "config_sha256": "cb8722015672dbd2303db1ff5483fd5a3c8f898c2f782a742c207487313a8530",
+          "layout_sha256": "8cc5c951eaff996db305daf101baa500cea34f307a58aeec237a47c22ffe254f",
+          "process_exit": 0,
+          "result_sha256": "7e6d0242f39a57cf7edbee9e37e74af7c80362bbe2a914420fed24476a9d0587",
+          "status": "COMPLETED",
+          "stderr": "",
+          "stdout": "SUCCESS: variant d0, incumbent unrouted 0, total overflow 0, 0.041985 ms\n",
+          "success": true,
+          "validator_detail": "{\"errors\": [], \"metrics\": {\"max_overflow\": 0, \"objective\": 2, \"total_overflow\": 0, \"unrouted_nets\": 0, \"via_count\": 0, \"wirelength\": 2}, \"success\": true, \"usage\": {\"('P', (0, 0, 0), (0, 0, 1))\": 1, \"('P', (0, 0, 1), (0, 0, 2))\": 1}}",
+          "wall_ms": 18.253721
+        }
+      ],
+      "case_id": "horizontal",
+      "observation_id": "horizontal-d0",
+      "status": "COMPLETED",
+      "variant": "d0"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "command": [
+            "/Users/vinhduy/Desktop/EDA Algorithm/router",
+            "--physical-routing",
+            "--physical-config",
+            "/Users/vinhduy/Desktop/EDA Algorithm/benchmarks/physical/fixtures/horizontal.cfg",
+            "--algorithm",
+            "dijkstra",
+            "--congestion",
+            "d1",
+            "--congestion-max-iterations",
+            "3",
+            "--input",
+            "/Users/vinhduy/Desktop/EDA Algorithm/benchmarks/physical/fixtures/horizontal.txt",
+            "--output",
+            "/Users/vinhduy/Desktop/EDA Algorithm/build/attempts/horizontal-d1/attempt-1.json"
+          ],
+          "config_sha256": "cb8722015672dbd2303db1ff5483fd5a3c8f898c2f782a742c207487313a8530",
+          "layout_sha256": "8cc5c951eaff996db305daf101baa500cea34f307a58aeec237a47c22ffe254f",
+          "process_exit": 0,
+          "result_sha256": "0520b9bc1d1737800a2b69a8c5996a5657076e8d94d558954d9cb03cbc44050e",
+          "status": "COMPLETED",
+          "stderr": "",
+          "stdout": "SUCCESS: variant d1, incumbent unrouted 0, total overflow 0, 0.065036 ms\n",
+          "success": true,
+          "validator_detail": "{\"errors\": [], \"metrics\": {\"max_overflow\": 0, \"objective\": 2, \"total_overflow\": 0, \"unrouted_nets\": 0, \"via_count\": 0, \"wirelength\": 2}, \"success\": true, \"usage\": {\"('P', (0, 0, 0), (0, 0, 1))\": 1, \"('P', (0, 0, 1), (0, 0, 2))\": 1}}",
+          "wall_ms": 17.127897
+        }
+      ],
+      "case_id": "horizontal",
+      "observation_id": "horizontal-d1",
+      "status": "COMPLETED",
+      "variant": "d1"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "command": [
+            "/Users/vinhduy/Desktop/EDA Algorithm/router",
+            "--physical-routing",
+            "--physical-config",
+            "/Users/vinhduy/Desktop/EDA Algorithm/benchmarks/physical/fixtures/via.cfg",
+            "--algorithm",
+            "dijkstra",
+            "--congestion",
+            "d2",
+            "--congestion-max-iterations",
+            "3",
+            "--input",
+            "/Users/vinhduy/Desktop/EDA Algorithm/benchmarks/physical/fixtures/via.txt",
+            "--output",
+            "/Users/vinhduy/Desktop/EDA Algorithm/build/attempts/via-d2/attempt-1.json"
+          ],
+          "config_sha256": "6306df41cc577995ba5896c47b193a43eddc04a91d99edf2381f9d5dcb3b3e85",
+          "layout_sha256": "fbc6f797faae9e482622cdb02d677c84e6fb4c9a24a80d57890b2e208e14c831",
+          "process_exit": 0,
+          "result_sha256": "e079cf5fc0660cdaa729bf48a34a4465ad6426c5bd48e5b9b2a5ea338858737e",
+          "status": "COMPLETED",
+          "stderr": "",
+          "stdout": "SUCCESS: variant d2, incumbent unrouted 0, total overflow 0, 0.068777 ms\n",
+          "success": true,
+          "validator_detail": "{\"errors\": [], \"metrics\": {\"max_overflow\": 0, \"objective\": 12, \"total_overflow\": 0, \"unrouted_nets\": 0, \"via_count\": 2, \"wirelength\": 0}, \"success\": true, \"usage\": {\"('V', (0, 0, 0), (1, 0, 0))\": 1, \"('V', (1, 0, 0), (2, 0, 0))\": 1}}",
+          "wall_ms": 25.328364
+        }
+      ],
+      "case_id": "via",
+      "observation_id": "via-d2",
+      "status": "COMPLETED",
+      "variant": "d2"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "command": [
+            "/Users/vinhduy/Desktop/EDA Algorithm/router",
+            "--physical-routing",
+            "--physical-config",
+            "/Users/vinhduy/Desktop/EDA Algorithm/benchmarks/physical/fixtures/blocked_edge.cfg",
+            "--algorithm",
+            "dijkstra",
+            "--congestion",
+            "d3",
+            "--congestion-max-iterations",
+            "3",
+            "--input",
+            "/Users/vinhduy/Desktop/EDA Algorithm/benchmarks/physical/fixtures/blocked_edge.txt",
+            "--output",
+            "/Users/vinhduy/Desktop/EDA Algorithm/build/attempts/blocked-d3/attempt-1.json"
+          ],
+          "config_sha256": "9725e286e9c06ef9718808a95163c03e7985ee84dccb23f7fcb9c39099655404",
+          "layout_sha256": "8cc5c951eaff996db305daf101baa500cea34f307a58aeec237a47c22ffe254f",
+          "process_exit": 2,
+          "result_sha256": "1b6f1e8aa40120f8d03fa7c3be5251178576177bcdcecfde5ba811cb49c26f5c",
+          "status": "VALIDATION_ERROR",
+          "stderr": "",
+          "stdout": "INCOMPLETE: variant d3, incumbent unrouted 1, total overflow 0, 0.074621 ms\n",
+          "validator_detail": "{\"errors\": [\"Net1: unrouted\"], \"metrics\": {\"max_overflow\": 0, \"objective\": 0, \"total_overflow\": 0, \"unrouted_nets\": 1, \"via_count\": 0, \"wirelength\": 0}, \"success\": false, \"usage\": {}}",
+          "wall_ms": 13.021729
+        }
+      ],
+      "case_id": "blocked",
+      "observation_id": "blocked-d3",
+      "status": "VALIDATION_ERROR",
+      "variant": "d3"
+    }
+  ],
+  "protocol_version": "development-v1"
+}
