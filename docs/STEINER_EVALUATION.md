@@ -108,8 +108,13 @@ Candidate generation is bounded by candidate count, attachment count,
 alternative paths per attachment, immediate-cost allowance, generation work,
 and rollout work. It is not complete over all Steiner trees or all simple
 paths. The default remains `--steiner-lookahead off`; input-order routing is
-unchanged. Output JSON records the selected mode and candidate/rollout
-instrumentation.
+unchanged. Output JSON records the selected mode, candidate attachment and
+canonical path-edge identity, immediate and incremental costs, rollout result,
+selection, and rejection reason. Timing metrics separate candidate generation,
+candidate evaluation, rollout work, final validation, and total routing time.
+The `--lookahead-cost-excess N` option controls how far beyond the baseline
+search cost candidate generation may explore; zero permits only
+baseline-cost candidates.
 
 The fresh Phase 5 archive
 (`../benchmarks/steiner/experiment_phase5_lookahead/evaluation/report.json`)
@@ -117,7 +122,7 @@ contains 60 oracle-feasible cases and 12 infeasible controls. With frozen
 limits, both lookahead modes succeeded on all feasible cases, improved nearest
 on 4 cases, tied on 56, and lost on none. Mean relative gap was 0.0278 for
 both lookahead modes versus 0.0311 for nearest; mean router runtime increased
-to approximately 4.2-4.7 ms from 0.33 ms for nearest. This is bounded
+to approximately 3.9-4.6 ms from 0.26 ms for nearest. This is bounded
 synthetic evidence, not a general optimality claim, and the two modes produced
 the same aggregate result on this corpus.
 
