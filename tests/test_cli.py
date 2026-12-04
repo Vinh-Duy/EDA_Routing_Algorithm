@@ -40,7 +40,15 @@ class CLITests(unittest.TestCase):
                         self.assertEqual(validate(path,data),proc.returncode==0)
                         again=self.run_router('--input',str(path),'--algorithm',algorithm,'--output',str(output))
                         other=json.loads(output.read_text())
-                        for timing in ('runtime_ms','selection_runtime_ms','route_runtime_ms'):
+                        for timing in (
+                            'runtime_ms',
+                            'selection_runtime_ms',
+                            'route_runtime_ms',
+                            'lookahead_generation_runtime_ms',
+                            'lookahead_evaluation_runtime_ms',
+                            'lookahead_rollout_runtime_ms',
+                            'validation_runtime_ms',
+                        ):
                             data['metrics'].pop(timing,None); other['metrics'].pop(timing,None)
                         self.assertEqual(data,other)
                         self.assertEqual(proc.returncode,again.returncode)

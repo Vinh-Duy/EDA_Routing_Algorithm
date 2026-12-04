@@ -5,6 +5,7 @@
 #include "Dijkstra3D.hpp"
 #include "LayoutIO.hpp"
 #include "RoutingEngine.hpp"
+#include "PhysicalRouting.hpp"
 #include <functional>
 #include <iostream>
 #include <random>
@@ -334,6 +335,100 @@ int main() {
             auto [occupancy,history]=zeroPenalty(l);
             compare(l,{l.nets[0].src,{0,0,2},{0,0,4}},
                     occupancy,history,true,2);
+        }
+    });
+    test("seeded randomized repeated/multisource nearest-selector differential",[&] {
+        std::mt19937 random(20261204);
+        for (int trial=0;trial<500;++trial) {
+            const int layers=random()%2+1;
+            Layout l;
+            l.layers=layers; l.rows=4; l.cols=4;
+            l.cells.assign(layers*16,".");
+            std::vector<Point3D> terminals;
+            for (int i=0;i<5;++i) {
+                Point3D p{static_cast<int>(random()%layers),
+                          static_cast<int>(random()%4),static_cast<int>(random()%4)};
+                if (std::find(terminals.begin(),terminals.end(),p)==terminals.end()) terminals.push_back(p);
+            }
+            while (terminals.size()<2) terminals.push_back({0,0,0});
+            if (terminals[0]==terminals[1]) terminals[1]={0,3,3};
+            l.nets={{"Net1",terminals[0],terminals[1],terminals}};
+            for (std::size_t i=0;i<l.cells.size();++i)
+                if (random()%7==0) l.cells[i]="#";
+            for (Point3D terminal:terminals) l.cells[l.index(terminal)]=".";
+            l.cells[l.index(terminals[0])]=std::string("S1");
+            l.cells[l.index(terminals[1])]=std::string("T1");
+
+            std::vector<int> occupancy(l.cells.size());
+            std::vector<Cost> history(l.cells.size());
+            std::vector<bool> ownTree(l.cells.size(),false);
+            std::vector<int> sources;
+            ownTree[l.index(terminals[0])]=true;
+            sources.push_back(l.index(terminals[0]));
+            for (std::size_t i=0;i<occupancy.size();++i) {
+                if (random()%9==0) occupancy[i]=1;
+                if (random()%11==0) history[i]=random()%13;
+            }
+
+            auto old=selectNearestByRepeatedDijkstra(l,l.nets[0],terminals,occupancy,history,ownTree);
+            auto optimized=selectNearestByMultiSourceDijkstra(l,l.nets[0],terminals,sources,
+                                                               occupancy,history,ownTree);
+            require(old.found==optimized.found,"randomized selector reachability mismatch");
+            require(old.distance==optimized.distance && old.terminal_index==optimized.terminal_index,
+                    "randomized selector candidate/distance mismatch");
+        }
+    });
+    test("physical capacity mode exact fixtures and overflow accounting",[&] {
+        auto horizontal=parse("1 3\nS1 . T1\n");
+        PhysicalConfig soft;
+        soft.mode="soft"; soft.directions[0]=std::string("horizontal");
+        soft.default_capacity=1; soft.horizontal=1; soft.vertical=1; soft.via=6;
+        auto routed=routePhysical(horizontal,soft,"dijkstra");
+        require(routed.validation.success && routed.nets.size()==1 && routed.validation.wirelength==2 && routed.validation.vias==0,
+                "physical horizontal route is invalid");
+
+        auto viaLayout=parse("3 1 1\nS1\n.\nT1\n");
+        PhysicalConfig viaConfig=soft; viaConfig.directions.clear(); viaConfig.directions[0]=std::string("horizontal");
+        viaConfig.directions[1]=std::string("both"); viaConfig.directions[2]=std::string("vertical");
+        routed=routePhysical(viaLayout,viaConfig,"dijkstra");
+        require(routed.validation.success && routed.validation.vias==2 && routed.validation.wirelength==0,
+                "physical VIA route is invalid");
+
+        PhysicalConfig hard=soft; hard.mode="hard";
+        hard.edge_capacity[physicalResourceKey({0,0,0},{0,0,1})]=0;
+        routed=routePhysical(horizontal,hard,"dijkstra");
+        require(!routed.validation.success && routed.validation.unrouted==1,
+                "hard zero-capacity edge was accepted");
+
+    });
+    test("full-route randomized repeated/multisource differential",[&] {
+        std::mt19937 random(20261204+1);
+        for(int trial=0;trial<200;++trial) {
+            Layout l; l.layers=1;l.rows=4;l.cols=4;l.cells.assign(16,".");
+            std::vector<Point3D> pins;
+            for(int i=0;i<4;++i) {
+                Point3D p{0,static_cast<int>(random()%4),static_cast<int>(random()%4)};
+                if(std::find(pins.begin(),pins.end(),p)==pins.end()) pins.push_back(p);
+            }
+            while(pins.size()<2) pins.push_back({0,0,0});
+            for(std::size_t i=0;i<l.cells.size();++i) if(random()%9==0) l.cells[i]="#";
+            for(Point3D p:pins) l.cells[l.index(p)]=".";
+            l.cells[l.index(pins[0])]=std::string("S1"); l.cells[l.index(pins[1])]=std::string("T1");
+            for(std::size_t i=2;i<pins.size();++i) l.cells[l.index(pins[i])]=std::string("P1");
+            l.nets={{"Net1",pins[0],pins[1],pins}};
+            auto repeated=routeAll(l,astar,1,NetOrder::Numeric,TerminalOrder::Nearest,NearestSelector::Repeated);
+            auto multisource=routeAll(l,astar,1,NetOrder::Numeric,TerminalOrder::Nearest,NearestSelector::MultiSource);
+            require(repeated.attached_terminals==multisource.attached_terminals,"full-route selected-terminal sequence differs");
+            require(repeated.trees==multisource.trees,"full-route tree differs");
+            require(repeated.validation.success==multisource.validation.success,"full-route success differs");
+            require(repeated.validation.wirelength==multisource.validation.wirelength &&
+                    repeated.validation.via_count==multisource.validation.via_count &&
+                    repeated.validation.weighted_cost==multisource.validation.weighted_cost,
+                    "full-route objective differs");
+            require(validateRouteTrees(l,repeated.trees).success==repeated.validation.success,
+                    "independent validator disagrees with repeated route");
+            require(validateRouteTrees(l,multisource.trees).success==multisource.validation.success,
+                    "independent validator disagrees with multisource route");
         }
     });
     test("bounded Steiner lookahead is opt-in, deterministic, and validated",[&] {
