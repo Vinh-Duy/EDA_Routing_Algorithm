@@ -100,7 +100,15 @@ def main():
                 raise ValueError('Net ordering mismatch')
             # Compare every non-timing result across repetitions, including full paths.
             stable = json.loads(json.dumps(data))
-            for timing in ('runtime_ms', 'selection_runtime_ms', 'route_runtime_ms'):
+            for timing in (
+                'runtime_ms',
+                'selection_runtime_ms',
+                'route_runtime_ms',
+                'lookahead_generation_runtime_ms',
+                'lookahead_evaluation_runtime_ms',
+                'lookahead_rollout_runtime_ms',
+                'validation_runtime_ms',
+            ):
                 stable['metrics'].pop(timing, None)
             signature = json.dumps(stable, sort_keys=True)
             key = (path.stem, algorithm)
