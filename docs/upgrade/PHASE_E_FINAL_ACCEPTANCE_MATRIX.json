@@ -1,0 +1,20 @@
+{
+  "campaign_reconciles": "PASS",
+  "e1_legacy_infrastructure": "PASS",
+  "e2_negotiated_infrastructure": "PASS",
+  "e3_embedded_scalability": "PASS_DEVELOPMENT_SCOPE",
+  "e4_exact_scope": "PARTIAL_UNKNOWN_FEASIBILITY",
+  "sigint_router_recovery": "PASS_REAL_PROCESS",
+  "sigkill_resume_recovery": "PASS_REAL_PROCESS",
+  "lock_resume": "PASS_SINGLE_WORKER",
+  "authorization_disposable": "PASS",
+  "live_authorization": "NOT_CREATED",
+  "analysis_known_answer": "PASS",
+  "full_regression": "PASS_32_CPP_64_PYTHON_2_SKIP",
+  "sanitizer": "PASS",
+  "historical_evidence": "PASS",
+  "all_pending_scored_ledger": "PASS",
+  "public_benchmark": "EXCLUDED_SYNTHETIC_ONLY",
+  "technical_readiness": "GO_WITH_LIMITATIONS",
+  "execution_authorization": "NOT_AUTHORIZED"
+}

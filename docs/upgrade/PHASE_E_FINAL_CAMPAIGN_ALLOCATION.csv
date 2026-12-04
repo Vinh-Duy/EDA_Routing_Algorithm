@@ -1,0 +1,5 @@
+experiment,dataset_family,unique_layouts,algorithm_variants,repetition_count,observations,primary_purpose
+E1,legacy,60,2,5,600,nearest-terminal selector work and quality
+E2,physical negotiated congestion,60,4,5,1200,present/history/selective congestion comparison
+E3,derived E1 and E2 strata,60,6,5,0,scalability and strata analysis
+E4,tiny certified exact fixtures,12,0,0,0,feasibility and optimum certification

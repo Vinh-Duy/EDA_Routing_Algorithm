@@ -1,0 +1,22 @@
+{
+  "accepted_d0_d3_frozen": "PASS_WITH_LIMITATIONS",
+  "e1_legacy_validator": "PASS",
+  "scientific_protocol": "PASS",
+  "dataset_composition": "PASS",
+  "unique_layout_count": "PASS_60",
+  "observation_arithmetic": "PASS_1800",
+  "held_out_separation": "PASS_NAMESPACE",
+  "feasibility_certification": "PARTIAL_UNKNOWN_SCOPE",
+  "public_benchmark_decision": "PASS_EXCLUDED_SYNTHETIC_ONLY",
+  "scored_authorization": "PASS_DISPOSABLE",
+  "live_scored_authorization": "NOT_CREATED",
+  "process_control": "PASS_TOY",
+  "resume_locking": "PASS_SINGLE_WORKER",
+  "analysis_methodology": "PARTIAL",
+  "frozen_campaign_verification": "PASS",
+  "scored_ledger_all_pending": "PASS",
+  "scored_attempts": "ZERO",
+  "full_regression_sanitizer": "PASS",
+  "historical_evidence": "PASS",
+  "phase_e_readiness": "NO-GO_FOR_SCORED_EXECUTION"
+}

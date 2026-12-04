@@ -1,0 +1,6 @@
+[
+  {"id":"PE-01","severity":"MEDIUM","status":"ACCEPTED_SCOPE","summary":"All held-out layouts are UNKNOWN_FEASIBILITY; certified-feasible and certified-infeasible claims are unavailable."},
+  {"id":"PE-02","severity":"MEDIUM","status":"AUTHORIZATION_REQUIRED","summary":"Live owner authorization is not generated for the held-out campaign."},
+  {"id":"PE-03","severity":"LOW","status":"PARTIAL","summary":"Router SIGINT and runner SIGKILL are tested with real processes; SIGINT/SIGKILL during independent validator execution remain untested."},
+  {"id":"PE-04","severity":"LOW","status":"ACCEPTED_SCOPE","summary":"Public benchmark adapters are excluded; the campaign is synthetic-only."}
+]

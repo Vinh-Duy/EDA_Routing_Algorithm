@@ -1,0 +1,15 @@
+{
+  "development_manifest": "PASS",
+  "duplicate_observation_id": "PASS_FAIL_CLOSED",
+  "scored_manifest_rejection": "PASS",
+  "source_hashes": "PASS",
+  "stale_output_removal": "PASS",
+  "four_toy_observations": "PASS",
+  "independent_validation_in_runner": "NOT_IMPLEMENTED",
+  "resume_support": "NOT_IMPLEMENTED",
+  "atomic_ledger": "PASS",
+  "parallel_locking": "NOT_IMPLEMENTED",
+  "process_group_cleanup": "NOT_IMPLEMENTED",
+  "scored_campaign_authorized": false,
+  "phase_e_scored_gate": "NO-GO"
+}
