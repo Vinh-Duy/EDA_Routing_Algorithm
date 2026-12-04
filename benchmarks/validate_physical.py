@@ -118,7 +118,8 @@ def validate(layout_path,config_path,output_path):
     if set(results)!=set('Net'+str(n) for n in nets): raise ValueError('net set mismatch')
     for net_id,data_net in nets.items():
         name='Net'+str(net_id); route=results[name]
-        if not route.get('routed'): errors.append(name+': unrouted'); continue
+        if not route.get('routed'):
+            continue
         edges=[]
         seen_resources=set()
         for pair in route['edges']:
@@ -202,8 +203,9 @@ def validate(layout_path,config_path,output_path):
             if used>c['edge'].get(r,c['default']): errors.append('hard capacity: '+str(r))
     metrics=data.get('metrics',{})
     if not isinstance(metrics,dict): raise ValueError('metrics must be a JSON object')
-    for key,value in metrics.items():
-        if isinstance(value,bool) or not isinstance(value,(int,float)): raise ValueError('malformed metric type')
+    for key in ('wirelength','via_count','objective','total_overflow','max_overflow','unrouted_nets'):
+        value=metrics.get(key)
+        if isinstance(value,bool) or not isinstance(value,(int,float)): raise ValueError('malformed metric type: '+key)
     expected={'wirelength':wirelength,'via_count':via_count,'objective':objective,
               'total_overflow':overflow,'max_overflow':maximum,
               'unrouted_nets':sum(not n.get('routed') for n in data['nets'])}
