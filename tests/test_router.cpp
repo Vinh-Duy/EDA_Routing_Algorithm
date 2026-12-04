@@ -6,6 +6,7 @@
 #include "LayoutIO.hpp"
 #include "RoutingEngine.hpp"
 #include "PhysicalRouting.hpp"
+#include "NegotiatedRouting.hpp"
 #include <functional>
 #include <iostream>
 #include <random>
@@ -430,6 +431,52 @@ int main() {
             require(validateRouteTrees(l,multisource.trees).success==multisource.validation.success,
                     "independent validator disagrees with multisource route");
         }
+    });
+    test("Phase D D0 matches accepted PhysicalRoute Dijkstra baseline",[&] {
+        auto l=parse("1 3\nS1 . T1\n");
+        PhysicalConfig pc; pc.mode="hard"; pc.directions[0]=std::string("horizontal");
+        pc.default_capacity=1; pc.horizontal=1; pc.vertical=1; pc.via=6;
+        auto baseline=routePhysical(l,pc,"dijkstra");
+        CongestionConfig cc; cc.variant=CongestionVariant::D0; cc.max_iterations=1;
+        auto d0=routeCongested(l,pc,cc);
+        require(d0.nets==baseline.nets,"D0 differs from the accepted Phase C route");
+        require(d0.initial.objective==baseline.validation.objective &&
+                d0.initial.wirelength==baseline.validation.wirelength,
+                "D0 quality differs from Phase C quality");
+        require(d0.reroute_attempts==0 && d0.successful_reroutes==0 && d0.failed_reroutes==0,
+                "D0 initial routing was miscounted as rerouting");
+    });
+    test("Phase D variants are deterministic and maintain incumbent quality",[&] {
+        auto l=parse("1 3\nS1 . T1\n");
+        PhysicalConfig pc; pc.mode="hard"; pc.directions[0]=std::string("horizontal");
+        pc.default_capacity=1; pc.horizontal=1; pc.vertical=1; pc.via=6;
+        pc.congestion_alpha=100; pc.congestion_beta=50;
+        for (CongestionVariant variant:{CongestionVariant::D0,CongestionVariant::D1,CongestionVariant::D2,CongestionVariant::D3}) {
+            CongestionConfig cc; cc.variant=variant; cc.alpha=100; cc.beta=50; cc.max_iterations=4;
+            auto first=routeCongested(l,pc,cc), again=routeCongested(l,pc,cc);
+            require(first.nets==again.nets,"Phase D replay is not deterministic");
+            require(first.incumbent.valid && first.incumbent.unrouted==0 && first.incumbent.total_overflow==0,
+                    "Phase D did not retain a valid zero-overflow incumbent");
+            require(first.incumbent.objective==2 && first.incumbent.wirelength==2,
+                    "Phase D incumbent physical objective is wrong");
+            if (variant==CongestionVariant::D1 || variant==CongestionVariant::D2)
+                require(first.reroute_attempts==1 && first.successful_reroutes==1,
+                        "D1/D2 initial routing was counted as rerouting or reroute loop mismatch");
+            if (variant==CongestionVariant::D3)
+                require(first.reroute_attempts==0,
+                        "D3 rerouted a net that had no overflow conflict");
+        }
+    });
+    test("Phase D hard blocked route has rollback-safe incomplete state",[&] {
+        auto l=parse("1 3\nS1 # T1\n");
+        PhysicalConfig pc; pc.mode="hard"; pc.directions[0]=std::string("horizontal");
+        pc.default_capacity=1;
+        CongestionConfig cc; cc.variant=CongestionVariant::D2; cc.alpha=100; cc.beta=50; cc.max_iterations=3;
+        auto run=routeCongested(l,pc,cc);
+        require(run.nets.size()==1 && !run.nets[0].routed && run.failed_reroutes>=1,
+                "Phase D did not record failed reroute rollback");
+        require(run.initial.valid==false && run.initial.unrouted==1,
+                "Phase D invalid incumbent state was not classified as incomplete");
     });
     test("bounded Steiner lookahead is opt-in, deterministic, and validated",[&] {
         auto l=parse("3 5\n. . P1 . .\n. S1 . . T1\n. . P1 . .\n");
