@@ -14,7 +14,13 @@ struct PhysicalConfig {
     std::map<std::string,int> edge_capacity;
     std::set<int> blocked_vertices;
     Cost horizontal=1, vertical=1, nonpreferred=0, via=6, soft_penalty=100;
+    Cost congestion_alpha=100, congestion_beta=50;
     int default_capacity=1;
+    int congestion_max_iterations=10;
+    double congestion_runtime_budget_ms=1000.0;
+    std::string congestion_variant="d0";
+    std::string net_order="numeric";
+    std::size_t selective_limit=64;
     bool parsed=false;
 };
 
@@ -24,6 +30,9 @@ struct PhysicalNetResult {
     std::vector<Point3D> path;
     std::vector<std::pair<Point3D,Point3D>> edges;
 };
+inline bool operator==(const PhysicalNetResult& a,const PhysicalNetResult& b) {
+    return a.name==b.name && a.routed==b.routed && a.path==b.path && a.edges==b.edges;
+}
 
 struct PhysicalValidation {
     bool success=false;
@@ -82,7 +91,19 @@ inline PhysicalConfig readPhysicalConfig(const std::string& filename,const Layou
         else if (key=="NONPREFERRED_PENALTY") { parseCost(ss,key,c.nonpreferred); seen.insert(key); }
         else if (key=="VIA_COST") { parseCost(ss,key,c.via); seen.insert(key); }
         else if (key=="SOFT_OVERFLOW_PENALTY") { parseCost(ss,key,c.soft_penalty); seen.insert(key); }
-        else if (key=="DEFAULT_CAPACITY") {
+        else if (key=="CONGESTION_VARIANT") {
+            std::string variant; if (!(ss>>variant)||(variant!="d0"&&variant!="d1"&&variant!="d2"&&variant!="d3")) throw std::invalid_argument("Invalid CONGESTION_VARIANT"); finishExtra(ss,key); c.congestion_variant=variant; seen.insert(key);
+        } else if (key=="CONGESTION_ALPHA") { parseCost(ss,key,c.congestion_alpha); seen.insert(key); }
+        else if (key=="CONGESTION_BETA") { parseCost(ss,key,c.congestion_beta); seen.insert(key); }
+        else if (key=="CONGESTION_MAX_ITERATIONS") {
+            long long v; if (!(ss>>v)||v<0||v>1000000LL) throw std::invalid_argument("Invalid CONGESTION_MAX_ITERATIONS"); finishExtra(ss,key); c.congestion_max_iterations=(int)v; seen.insert(key);
+        } else if (key=="CONGESTION_RUNTIME_MS") {
+            long long v; if (!(ss>>v)||v<0||v>1000000000000LL) throw std::invalid_argument("Invalid CONGESTION_RUNTIME_MS"); finishExtra(ss,key); c.congestion_runtime_budget_ms=(double)v; seen.insert(key);
+        } else if (key=="CONGESTION_NET_ORDER") {
+            std::string order; if (!(ss>>order)||(order!="numeric"&&order!="reverse")) throw std::invalid_argument("Invalid CONGESTION_NET_ORDER"); finishExtra(ss,key); c.net_order=order; seen.insert(key);
+        } else if (key=="CONGESTION_SELECTIVE_LIMIT") {
+            long long v; if (!(ss>>v)||v<0||v>1000000LL) throw std::invalid_argument("Invalid CONGESTION_SELECTIVE_LIMIT"); finishExtra(ss,key); c.selective_limit=(std::size_t)v; seen.insert(key);
+        } else if (key=="DEFAULT_CAPACITY") {
             long long v; if (!(ss>>v)||v<0||v>1000000000LL) throw std::invalid_argument("Invalid DEFAULT_CAPACITY"); c.default_capacity=static_cast<int>(v); finishExtra(ss,key); seen.insert(key);
         } else if (key=="MODE") {
             std::string mode; if (!(ss>>mode)||(mode!="hard"&&mode!="soft")) throw std::invalid_argument("Invalid MODE"); finishExtra(ss,key); c.mode=mode; seen.insert(key);

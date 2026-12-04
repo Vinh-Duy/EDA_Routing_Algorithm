@@ -4,6 +4,7 @@
 #include "LayoutIO.hpp"
 #include "JsonOutput.hpp"
 #include "PhysicalRouting.hpp"
+#include "NegotiatedRouting.hpp"
 #include <iostream>
 #include <memory>
 #include <filesystem>
@@ -19,6 +20,12 @@ int main(int argc, char** argv) {
         LookaheadConfig lookaheadConfig;
         bool physicalRouting=false;
         std::string physicalConfigFile;
+        std::string congestionVariant;
+        std::string congestionNetOrder;
+        Cost congestionAlpha=-1, congestionBeta=-1;
+        int congestionMaxIterations=-1;
+        double congestionRuntimeMs=-1;
+        std::size_t congestionSelectiveLimit=64;
         auto nonnegativeSize=[](const std::string& value,const char* name) {
             std::size_t parsed=0;
             try {
@@ -40,6 +47,9 @@ int main(int argc, char** argv) {
                              "              [--steiner-lookahead off|path|attachment]\n"
                              "              [--lookahead-cost-excess N] [--lookahead-max-rollout-work N]\n"
                              "              [--physical-routing --physical-config FILE]\n"
+                             "              [--congestion d0|d1|d2|d3] [--congestion-alpha N] [--congestion-beta N]\n"
+                             "              [--congestion-max-iterations N] [--congestion-runtime-ms N]\n"
+                             "              [--congestion-net-order numeric|reverse] [--congestion-selective-limit N]\n"
                              "              [--help]\n"
                              "Defaults: data/chip_layout_hell.txt, astar, output.json, 10 total passes.\n"
                              "Nearest selector defaults to multisource; it applies only with --terminal-order nearest.\n"
@@ -49,7 +59,9 @@ int main(int argc, char** argv) {
             if (arg!="--input" && arg!="--output" && arg!="--algorithm" &&
                 arg!="--max-iterations" && arg!="--net-order" && arg!="--terminal-order" &&
                 arg!="--nearest-selector" &&
-                arg!="--physical-routing" && arg!="--physical-config" && arg!="--steiner-lookahead" &&
+                arg!="--physical-routing" && arg!="--physical-config" && arg!="--congestion" &&
+                arg!="--congestion-alpha" && arg!="--congestion-beta" && arg!="--congestion-max-iterations" &&
+                arg!="--congestion-runtime-ms" && arg!="--congestion-net-order" && arg!="--congestion-selective-limit" && arg!="--steiner-lookahead" &&
                 arg!="--lookahead-cost-excess" && arg!="--lookahead-max-rollout-work")
                 throw std::invalid_argument("Unknown option: "+arg);
             if (arg=="--physical-routing") {
@@ -60,6 +72,15 @@ int main(int argc, char** argv) {
             std::string value=argv[i];
             if (arg=="--input") input=value;
             else if (arg=="--physical-config") physicalConfigFile=value;
+            else if (arg=="--congestion") {
+                if (value!="d0" && value!="d1" && value!="d2" && value!="d3") throw std::invalid_argument("congestion must be d0|d1|d2|d3"); congestionVariant=value;
+            } else if (arg=="--congestion-alpha") congestionAlpha=static_cast<Cost>(nonnegativeSize(value,"congestion-alpha"));
+            else if (arg=="--congestion-beta") congestionBeta=static_cast<Cost>(nonnegativeSize(value,"congestion-beta"));
+            else if (arg=="--congestion-max-iterations") congestionMaxIterations=positiveInteger(value);
+            else if (arg=="--congestion-runtime-ms") congestionRuntimeMs=static_cast<double>(nonnegativeSize(value,"congestion-runtime-ms"));
+            else if (arg=="--congestion-net-order") {
+                if (value!="numeric" && value!="reverse") throw std::invalid_argument("congestion-net-order must be numeric|reverse"); congestionNetOrder=value;
+            } else if (arg=="--congestion-selective-limit") congestionSelectiveLimit=static_cast<std::size_t>(nonnegativeSize(value,"congestion-selective-limit"));
             else if (arg=="--output") output=value;
             else if (arg=="--algorithm") algorithm=value;
             else if (arg=="--net-order") {
@@ -105,14 +126,26 @@ int main(int argc, char** argv) {
             if (algorithm!="dijkstra") throw std::invalid_argument("Physical routing currently requires --algorithm dijkstra");
             if (physicalConfigFile.empty()) throw std::invalid_argument("Physical routing requires --physical-config FILE");
             PhysicalConfig config=readPhysicalConfig(physicalConfigFile,layout);
-            PhysicalRun physical=routePhysical(layout,config,algorithm);
-            writePhysicalRun(output,layout,config,physical);
-            std::cout << (physical.validation.success?"SUCCESS":"INCOMPLETE")
-                      << ": "<<layout.nets.size()-physical.validation.unrouted<<'/'<<layout.nets.size()
-                      << " routed nets, total overflow "<<physical.validation.total_overflow
-                      << ", max overflow "<<physical.validation.max_overflow<<"; "
-                      <<physical.runtime_ms<<" ms\n";
-            return physical.validation.success?0:2;
+            if (!congestionVariant.empty()) config.congestion_variant=congestionVariant;
+            if (!congestionNetOrder.empty()) config.net_order=congestionNetOrder;
+            if (congestionAlpha>=0) config.congestion_alpha=congestionAlpha;
+            if (congestionBeta>=0) config.congestion_beta=congestionBeta;
+            if (congestionMaxIterations>=0) config.congestion_max_iterations=congestionMaxIterations;
+            if (congestionRuntimeMs>=0) config.congestion_runtime_budget_ms=congestionRuntimeMs;
+            CongestionConfig cc;
+            cc.variant=config.congestion_variant=="d1"?CongestionVariant::D1:
+                       config.congestion_variant=="d2"?CongestionVariant::D2:
+                       config.congestion_variant=="d3"?CongestionVariant::D3:CongestionVariant::D0;
+            cc.alpha=config.congestion_alpha; cc.beta=config.congestion_beta;
+            cc.max_iterations=config.congestion_max_iterations; cc.runtime_budget_ms=config.congestion_runtime_budget_ms;
+            cc.reverse_net_order=config.net_order=="reverse"; cc.selective_limit=congestionSelectiveLimit;
+            CongestionRun congestion=routeCongested(layout,config,cc);
+            writeCongestionRun(output,layout,config,congestion);
+            std::cout << (congestion.initial.valid?"SUCCESS":"INCOMPLETE")
+                      << ": variant "<<congestion.variant<<", incumbent unrouted "<<congestion.incumbent.unrouted
+                      << ", total overflow "<<congestion.incumbent.total_overflow<<", ";
+            std::cout<<congestion.runtime_ms<<" ms\n";
+            return congestion.incumbent.valid&&congestion.incumbent.unrouted==0&&congestion.incumbent.total_overflow==0?0:2;
         }
         RoutingRun run=routeAll(layout,*router,maxIterations,order,terminalOrder,nearestSelector,
                                 lookaheadMode,lookaheadConfig);
