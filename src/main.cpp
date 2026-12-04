@@ -3,6 +3,7 @@
 #include "Dijkstra3D.hpp"
 #include "LayoutIO.hpp"
 #include "JsonOutput.hpp"
+#include "PhysicalRouting.hpp"
 #include <iostream>
 #include <memory>
 #include <filesystem>
@@ -15,6 +16,21 @@ int main(int argc, char** argv) {
         TerminalOrder terminalOrder=TerminalOrder::Input;
         NearestSelector nearestSelector=NearestSelector::MultiSource;
         LookaheadMode lookaheadMode=LookaheadMode::Off;
+        LookaheadConfig lookaheadConfig;
+        bool physicalRouting=false;
+        std::string physicalConfigFile;
+        auto nonnegativeSize=[](const std::string& value,const char* name) {
+            std::size_t parsed=0;
+            try {
+                std::size_t consumed=0;
+                const auto number=std::stoull(value,&consumed);
+                if (consumed!=value.size()) throw std::invalid_argument("trailing");
+                parsed=static_cast<std::size_t>(number);
+            } catch (...) {
+                throw std::invalid_argument(std::string(name)+" must be a non-negative integer");
+            }
+            return parsed;
+        };
         for (int i=1;i<argc;++i) {
             std::string arg=argv[i];
             if (arg=="--help") {
@@ -22,6 +38,8 @@ int main(int argc, char** argv) {
                              "              [--output FILE] [--max-iterations N] [--net-order numeric|reverse]\n"
                              "              [--terminal-order input|nearest] [--nearest-selector repeated|multisource]\n"
                              "              [--steiner-lookahead off|path|attachment]\n"
+                             "              [--lookahead-cost-excess N] [--lookahead-max-rollout-work N]\n"
+                             "              [--physical-routing --physical-config FILE]\n"
                              "              [--help]\n"
                              "Defaults: data/chip_layout_hell.txt, astar, output.json, 10 total passes.\n"
                              "Nearest selector defaults to multisource; it applies only with --terminal-order nearest.\n"
@@ -30,11 +48,18 @@ int main(int argc, char** argv) {
             }
             if (arg!="--input" && arg!="--output" && arg!="--algorithm" &&
                 arg!="--max-iterations" && arg!="--net-order" && arg!="--terminal-order" &&
-                arg!="--nearest-selector" && arg!="--steiner-lookahead")
+                arg!="--nearest-selector" &&
+                arg!="--physical-routing" && arg!="--physical-config" && arg!="--steiner-lookahead" &&
+                arg!="--lookahead-cost-excess" && arg!="--lookahead-max-rollout-work")
                 throw std::invalid_argument("Unknown option: "+arg);
+            if (arg=="--physical-routing") {
+                physicalRouting=true;
+                continue;
+            }
             if (++i>=argc) throw std::invalid_argument("Missing value for "+arg);
             std::string value=argv[i];
             if (arg=="--input") input=value;
+            else if (arg=="--physical-config") physicalConfigFile=value;
             else if (arg=="--output") output=value;
             else if (arg=="--algorithm") algorithm=value;
             else if (arg=="--net-order") {
@@ -59,6 +84,11 @@ int main(int argc, char** argv) {
                               value=="attachment" ? LookaheadMode::Attachment : LookaheadMode::Off;
                 if (lookaheadMode!=LookaheadMode::Off) terminalOrder=TerminalOrder::Nearest;
             }
+            else if (arg=="--lookahead-cost-excess")
+                lookaheadConfig.max_immediate_cost_excess=
+                    static_cast<Cost>(nonnegativeSize(value,"lookahead-cost-excess"));
+            else if (arg=="--lookahead-max-rollout-work")
+                lookaheadConfig.max_rollout_work=nonnegativeSize(value,"lookahead-max-rollout-work");
             else maxIterations=positiveInteger(value);
         }
         std::unique_ptr<IRouter3D> router;
@@ -71,7 +101,21 @@ int main(int argc, char** argv) {
         if (std::filesystem::exists(output) && std::filesystem::equivalent(input,output))
             throw std::invalid_argument("Input and output must refer to different files");
         Layout layout=readLayoutFile(input);
-        RoutingRun run=routeAll(layout,*router,maxIterations,order,terminalOrder,nearestSelector,lookaheadMode);
+        if (physicalRouting) {
+            if (algorithm!="dijkstra") throw std::invalid_argument("Physical routing currently requires --algorithm dijkstra");
+            if (physicalConfigFile.empty()) throw std::invalid_argument("Physical routing requires --physical-config FILE");
+            PhysicalConfig config=readPhysicalConfig(physicalConfigFile,layout);
+            PhysicalRun physical=routePhysical(layout,config,algorithm);
+            writePhysicalRun(output,layout,config,physical);
+            std::cout << (physical.validation.success?"SUCCESS":"INCOMPLETE")
+                      << ": "<<layout.nets.size()-physical.validation.unrouted<<'/'<<layout.nets.size()
+                      << " routed nets, total overflow "<<physical.validation.total_overflow
+                      << ", max overflow "<<physical.validation.max_overflow<<"; "
+                      <<physical.runtime_ms<<" ms\n";
+            return physical.validation.success?0:2;
+        }
+        RoutingRun run=routeAll(layout,*router,maxIterations,order,terminalOrder,nearestSelector,
+                                lookaheadMode,lookaheadConfig);
         writeRun(output,algorithm,layout,run);
         std::cout << (run.validation.success ? "SUCCESS" : "INCOMPLETE") << ": "
                   << run.validation.routed_nets << '/' << layout.nets.size() << " valid nets, "

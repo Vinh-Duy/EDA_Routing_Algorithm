@@ -46,6 +46,10 @@ inline void writeRun(const std::string& filename, const std::string& algorithm,
     << ",\n    \"lookahead_rollouts\": " << run.lookahead_rollouts
     << ",\n    \"lookahead_rollout_searches\": " << run.lookahead_rollout_searches
     << ",\n    \"lookahead_work\": " << run.lookahead_work
+    << ",\n    \"lookahead_generation_runtime_ms\": " << run.lookahead_generation_runtime_ms
+    << ",\n    \"lookahead_evaluation_runtime_ms\": " << run.lookahead_evaluation_runtime_ms
+    << ",\n    \"lookahead_rollout_runtime_ms\": " << run.lookahead_rollout_runtime_ms
+    << ",\n    \"validation_runtime_ms\": " << run.validation_runtime_ms
     << ",\n    \"selection_runtime_ms\": " << run.selection_runtime_ms
     << ",\n    \"route_runtime_ms\": " << run.route_runtime_ms
     << ",\n    \"routing_passes\": " << run.passes
@@ -99,6 +103,26 @@ inline void writeRun(const std::string& filename, const std::string& algorithm,
             }
             out << ']';
         }
+        out << ",\"lookahead_candidates\":[";
+        for (std::size_t i=0;i<run.lookahead_records[n].size();++i) {
+            if (i) out << ',';
+            const auto& candidate=run.lookahead_records[n][i];
+            out << "{\"terminal\":"; writePoint(out,candidate.terminal);
+            out << ",\"attachment\":"; writePoint(out,candidate.attachment);
+            out << ",\"path\":[";
+            for (std::size_t p=0;p<candidate.path.size();++p) {
+                if (p) out << ',';
+                writePoint(out,candidate.path[p]);
+            }
+            out << "],\"path_edge_hash\":\"" << candidate.path_edge_hash
+                << "\",\"immediate_search_cost\":" << candidate.immediate_search_cost
+                << ",\"incremental_physical_cost\":" << candidate.incremental_physical_cost
+                << ",\"final_physical_cost\":" << candidate.final_physical_cost
+                << ",\"rollout_success\":" << candidate.rollout_success
+                << ",\"selected\":" << candidate.selected
+                << ",\"rejection_reason\":\"" << candidate.rejection_reason << "\"}";
+        }
+        out << ']';
         out << '}';
     }
     out << "\n  ]\n}\n"; out.close();

@@ -5,6 +5,7 @@
 #include <chrono>
 #include <map>
 #include <set>
+#include <sstream>
 
 enum class NetOrder { Numeric, Reverse };
 enum class TerminalOrder { Input, Nearest };
@@ -20,6 +21,18 @@ struct LookaheadConfig {
     std::size_t max_rollout_work=128;
 };
 
+struct LookaheadCandidateRecord {
+    Point3D terminal{};
+    Point3D attachment{};
+    Path path;
+    std::string path_edge_hash;
+    Cost immediate_search_cost=0;
+    Cost incremental_physical_cost=0;
+    Cost final_physical_cost=0;
+    bool rollout_success=false;
+    bool selected=false;
+    std::string rejection_reason;
+};
 struct RoutingRun {
     std::vector<Path> paths;
     std::vector<RouteTree3D> trees;
@@ -37,6 +50,10 @@ struct RoutingRun {
     std::uint64_t lookahead_rollouts=0;
     std::uint64_t lookahead_rollout_searches=0;
     std::uint64_t lookahead_work=0;
+    double lookahead_generation_runtime_ms=0;
+    double lookahead_evaluation_runtime_ms=0;
+    double lookahead_rollout_runtime_ms=0;
+    double validation_runtime_ms=0;
     double selection_runtime_ms=0;
     double route_runtime_ms=0;
     Cost search_cost_total=0;
@@ -49,10 +66,12 @@ struct RoutingRun {
     std::string terminal_order="input";
     std::string nearest_selector="multisource";
     std::string lookahead="off";
+    std::vector<std::vector<LookaheadCandidateRecord>> lookahead_records;
 };
 struct LookaheadCandidate {
     Path path;
     Cost search_cost=0;
+    std::string rejection_reason;
 };
 inline bool sameUndirectedEdge(Point3D a, Point3D b, Point3D c, Point3D d) {
     return (a==c && b==d) || (a==d && b==c);
@@ -72,6 +91,24 @@ inline bool pathLexicographicallyLess(const Path& a, const Path& b) {
         if (a[i]!=b[i]) return pointLess(a[i],b[i]);
     }
     return a.size()<b.size();
+}
+inline std::string canonicalPathEdgeHash(const Path& path) {
+    std::vector<std::string> edges;
+    for (std::size_t i=1;i<path.size();++i) {
+        Point3D a=path[i-1], b=path[i];
+        if (pointLess(b,a)) std::swap(a,b);
+        std::ostringstream edge;
+        edge << a.z << ',' << a.x << ',' << a.y << '-'
+             << b.z << ',' << b.x << ',' << b.y;
+        edges.push_back(edge.str());
+    }
+    std::sort(edges.begin(),edges.end());
+    std::ostringstream result;
+    for (std::size_t i=0;i<edges.size();++i) {
+        if (i) result << ';';
+        result << edges[i];
+    }
+    return result.str();
 }
 inline bool lookaheadScoreLess(Cost finalCost, Cost immediate, Point3D attachment,
                                Point3D terminal, const Path& path,
@@ -105,7 +142,7 @@ inline std::vector<LookaheadCandidate> enumerateLookaheadCandidates(
     std::map<int,std::size_t> pathsPerAttachment;
     std::set<int> attachments;
     std::size_t generationWork=0;
-    candidates.push_back({baselinePath,baselineSearchCost});
+    candidates.push_back({baselinePath,baselineSearchCost,{}});
     seen.insert(baselinePath);
     attachments.insert(l.index(baselineAttachment));
     pathsPerAttachment[l.index(baselineAttachment)]=1;
@@ -120,12 +157,20 @@ inline std::vector<LookaheadCandidate> enumerateLookaheadCandidates(
             const int attachment=l.index(current.path.front());
             const bool allowedMode=mode==LookaheadMode::Attachment || current.path.front()==baselineAttachment;
             const bool newAttachment=attachments.count(attachment)==0;
-            if (allowedMode && (!newAttachment || attachments.size()<config.max_attachment_candidates) &&
-                pathsPerAttachment[attachment]<config.max_alternative_paths_per_attachment &&
-                current.cost<=limit && seen.insert(current.path).second) {
+            std::string rejection;
+            if (!allowedMode) rejection="mode_filter";
+            else if (newAttachment && attachments.size()>=config.max_attachment_candidates)
+                rejection="attachment_limit";
+            else if (pathsPerAttachment[attachment]>=config.max_alternative_paths_per_attachment)
+                rejection="path_limit";
+            else if (current.cost>limit) rejection="cost_limit";
+            else if (!seen.insert(current.path).second) rejection="duplicate_path";
+            if (rejection.empty()) {
                 attachments.insert(attachment);
                 ++pathsPerAttachment[attachment];
-                candidates.push_back({std::move(current.path),current.cost});
+                candidates.push_back({std::move(current.path),current.cost,{}});
+            } else {
+                candidates.push_back({std::move(current.path),current.cost,std::move(rejection)});
             }
             continue;
         }
@@ -182,6 +227,7 @@ inline RoutingRun routeAll(const Layout& l, const IRouter3D& router, int maxIter
         throw std::invalid_argument("Steiner lookahead requires nearest terminal order");
     run.paths.resize(l.nets.size()); run.trees.resize(l.nets.size()); run.search_costs.resize(l.nets.size());
     run.search_counts.resize(l.nets.size()); run.attached_terminals.resize(l.nets.size());
+    run.lookahead_records.resize(l.nets.size());
     std::vector<int> occupancy(l.cells.size(),0);
     std::vector<Cost> history(l.cells.size(),0);
     for (int pass=0;pass<maxIterations;++pass) {
@@ -267,10 +313,22 @@ inline RoutingRun routeAll(const Layout& l, const IRouter3D& router, int maxIter
                     if (lookaheadMode==LookaheadMode::Off) {
                         addRoute(terminals[selected],result);
                     } else {
+                        const auto generationStart=std::chrono::steady_clock::now();
                         const auto candidates=enumerateLookaheadCandidates(
                             l,net,result.path,ownTree,occupancy,history,lookaheadMode,
                             result.search_cost,lookaheadConfig);
+                        run.lookahead_generation_runtime_ms+=std::chrono::duration<double,std::milli>(
+                            std::chrono::steady_clock::now()-generationStart).count();
                         run.lookahead_candidates+=candidates.size();
+                        std::vector<std::size_t> recordIndexes;
+                        for (const auto& candidate:candidates) {
+                            run.lookahead_records[n].push_back(
+                                {terminals[selected],candidate.path.front(),candidate.path,
+                                 canonicalPathEdgeHash(candidate.path),candidate.search_cost,
+                                 physicalPathIncrement(candidate.path,tree),0,false,false,
+                                 candidate.rejection_reason});
+                            recordIndexes.push_back(run.lookahead_records[n].size()-1);
+                        }
                         struct Scored {
                             bool valid=false;
                             Cost finalCost=0;
@@ -282,14 +340,22 @@ inline RoutingRun routeAll(const Layout& l, const IRouter3D& router, int maxIter
                         };
                         Scored best;
                         std::size_t work=0;
-                        for (const auto& candidate:candidates) {
-                            if (work++>=lookaheadConfig.max_rollout_work) break;
+                        const auto evaluationStart=std::chrono::steady_clock::now();
+                        for (std::size_t candidateIndex=0;candidateIndex<candidates.size();++candidateIndex) {
+                            const auto& candidate=candidates[candidateIndex];
+                            if (!candidate.rejection_reason.empty()) continue;
+                            if (work++>=lookaheadConfig.max_rollout_work) {
+                                run.lookahead_records[n][recordIndexes[candidateIndex]].rejection_reason=
+                                    "rollout_limit";
+                                continue;
+                            }
                             ++run.lookahead_rollouts;
                             RouteTree3D rolloutTree=tree;
                             std::vector<bool> rolloutOwnTree=ownTree;
                             addPathToTree(l,candidate.path,rolloutTree,rolloutOwnTree);
                             std::vector<Point3D> rolloutAttached{terminals[selected]};
                             bool complete=true;
+                            const auto rolloutStart=std::chrono::steady_clock::now();
                             while (true) {
                                 const auto sources=[&]() {
                                     std::vector<int> values;
@@ -321,10 +387,21 @@ inline RoutingRun routeAll(const Layout& l, const IRouter3D& router, int maxIter
                                 rolloutAttached.push_back(nextTerminal);
                                 if (rolloutAttached.size()>=terminals.size()) break;
                             }
+                            run.lookahead_rollout_runtime_ms+=std::chrono::duration<double,std::milli>(
+                                std::chrono::steady_clock::now()-rolloutStart).count();
                             canonicalizeTree(rolloutTree);
+                            const auto validationStart=std::chrono::steady_clock::now();
                             const auto checked=validateRouteTrees(l,{rolloutTree});
-                            if (!complete || !checked.success) continue;
+                            run.validation_runtime_ms+=std::chrono::duration<double,std::milli>(
+                                std::chrono::steady_clock::now()-validationStart).count();
+                            if (!complete || !checked.success) {
+                                run.lookahead_records[n][recordIndexes[candidateIndex]].rejection_reason=
+                                    complete ? "invalid_rollout" : "unreachable_rollout";
+                                continue;
+                            }
                             const Cost finalCost=checked.weighted_cost;
+                            run.lookahead_records[n][recordIndexes[candidateIndex]].final_physical_cost=finalCost;
+                            run.lookahead_records[n][recordIndexes[candidateIndex]].rollout_success=true;
                             const Cost immediate=physicalPathIncrement(candidate.path,tree);
                             const Point3D attachment=candidate.path.front();
                             const bool better=!best.valid || lookaheadScoreLess(
@@ -333,8 +410,13 @@ inline RoutingRun routeAll(const Layout& l, const IRouter3D& router, int maxIter
                             if (better) best={true,finalCost,immediate,candidate.path,std::move(rolloutTree),
                                              std::move(rolloutOwnTree),std::move(rolloutAttached)};
                         }
+                        run.lookahead_evaluation_runtime_ms+=std::chrono::duration<double,std::milli>(
+                            std::chrono::steady_clock::now()-evaluationStart).count();
                         run.lookahead_work+=work;
                         if (best.valid) {
+                            for (std::size_t i=0;i<candidates.size();++i)
+                                if (candidates[i].path==best.path)
+                                    run.lookahead_records[n][recordIndexes[i]].selected=true;
                             tree=std::move(best.tree); ownTree=std::move(best.ownTree);
                             run.attached_terminals[n]=std::move(best.attached);
                             break;
@@ -349,7 +431,10 @@ inline RoutingRun routeAll(const Layout& l, const IRouter3D& router, int maxIter
             run.search_costs[n]=netSearchCost;
             for (std::size_t cell=0;cell<ownTree.size();++cell) if (ownTree[cell]) ++occupancy[cell];
         }
+        const auto validationStart=std::chrono::steady_clock::now();
         run.validation=validateRouteTrees(l,run.trees);
+        run.validation_runtime_ms+=std::chrono::duration<double,std::milli>(
+            std::chrono::steady_clock::now()-validationStart).count();
         if (run.validation.success) {
             run.termination_reason="success";
             break;
