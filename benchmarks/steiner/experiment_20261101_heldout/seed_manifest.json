@@ -1,0 +1,1110 @@
+{
+  "heldout_feasible_strata": [
+    {
+      "slot": 0,
+      "terminal_count": 3,
+      "layers": 1,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 1,
+      "terminal_count": 3,
+      "layers": 1,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 2,
+      "terminal_count": 3,
+      "layers": 1,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 3,
+      "terminal_count": 3,
+      "layers": 1,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 4,
+      "terminal_count": 3,
+      "layers": 1,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 5,
+      "terminal_count": 3,
+      "layers": 2,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 6,
+      "terminal_count": 3,
+      "layers": 2,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 7,
+      "terminal_count": 3,
+      "layers": 2,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 8,
+      "terminal_count": 3,
+      "layers": 2,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 9,
+      "terminal_count": 3,
+      "layers": 2,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 10,
+      "terminal_count": 3,
+      "layers": 3,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 11,
+      "terminal_count": 3,
+      "layers": 3,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 12,
+      "terminal_count": 3,
+      "layers": 3,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 13,
+      "terminal_count": 3,
+      "layers": 3,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 14,
+      "terminal_count": 3,
+      "layers": 3,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 15,
+      "terminal_count": 4,
+      "layers": 1,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 16,
+      "terminal_count": 4,
+      "layers": 1,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 17,
+      "terminal_count": 4,
+      "layers": 1,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 18,
+      "terminal_count": 4,
+      "layers": 1,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 19,
+      "terminal_count": 4,
+      "layers": 1,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 20,
+      "terminal_count": 4,
+      "layers": 2,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 21,
+      "terminal_count": 4,
+      "layers": 2,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 22,
+      "terminal_count": 4,
+      "layers": 2,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 23,
+      "terminal_count": 4,
+      "layers": 2,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 24,
+      "terminal_count": 4,
+      "layers": 2,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 25,
+      "terminal_count": 4,
+      "layers": 3,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 26,
+      "terminal_count": 4,
+      "layers": 3,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 27,
+      "terminal_count": 4,
+      "layers": 3,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 28,
+      "terminal_count": 4,
+      "layers": 3,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 29,
+      "terminal_count": 4,
+      "layers": 3,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 30,
+      "terminal_count": 5,
+      "layers": 1,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 31,
+      "terminal_count": 5,
+      "layers": 1,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 32,
+      "terminal_count": 5,
+      "layers": 1,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 33,
+      "terminal_count": 5,
+      "layers": 1,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 34,
+      "terminal_count": 5,
+      "layers": 1,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 35,
+      "terminal_count": 5,
+      "layers": 2,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 36,
+      "terminal_count": 5,
+      "layers": 2,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 37,
+      "terminal_count": 5,
+      "layers": 2,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 38,
+      "terminal_count": 5,
+      "layers": 2,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 39,
+      "terminal_count": 5,
+      "layers": 2,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 40,
+      "terminal_count": 5,
+      "layers": 3,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 41,
+      "terminal_count": 5,
+      "layers": 3,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 42,
+      "terminal_count": 5,
+      "layers": 3,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 43,
+      "terminal_count": 5,
+      "layers": 3,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 44,
+      "terminal_count": 5,
+      "layers": 3,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 45,
+      "terminal_count": 6,
+      "layers": 1,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 46,
+      "terminal_count": 6,
+      "layers": 1,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 47,
+      "terminal_count": 6,
+      "layers": 1,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 48,
+      "terminal_count": 6,
+      "layers": 1,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 49,
+      "terminal_count": 6,
+      "layers": 1,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 50,
+      "terminal_count": 6,
+      "layers": 2,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 51,
+      "terminal_count": 6,
+      "layers": 2,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 52,
+      "terminal_count": 6,
+      "layers": 2,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 53,
+      "terminal_count": 6,
+      "layers": 2,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 54,
+      "terminal_count": 6,
+      "layers": 2,
+      "obstacle_mode": "chokepoint"
+    },
+    {
+      "slot": 55,
+      "terminal_count": 6,
+      "layers": 3,
+      "obstacle_mode": "none"
+    },
+    {
+      "slot": 56,
+      "terminal_count": 6,
+      "layers": 3,
+      "obstacle_mode": "sparse"
+    },
+    {
+      "slot": 57,
+      "terminal_count": 6,
+      "layers": 3,
+      "obstacle_mode": "medium"
+    },
+    {
+      "slot": 58,
+      "terminal_count": 6,
+      "layers": 3,
+      "obstacle_mode": "corridor"
+    },
+    {
+      "slot": 59,
+      "terminal_count": 6,
+      "layers": 3,
+      "obstacle_mode": "chokepoint"
+    }
+  ],
+  "heldout_seed_rule": "seed_base + stratum_slot * 1000 + replacement_attempt",
+  "heldout_seed_base": 202611010000,
+  "negative_seed_rule": "negative_seed_base + negative_control_index",
+  "negative_seed_base": 202611020000,
+  "development_seed_rule": "development_seed_base + development_index + attempt * 1000",
+  "development_seed_base": 911000,
+  "cases": {
+    "development": [
+      {
+        "path": "development/layouts/development_000_seed911000.txt",
+        "seed": 911000,
+        "terminal_count": 3,
+        "layers": 1,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "development/layouts/development_001_seed911001.txt",
+        "seed": 911001,
+        "terminal_count": 4,
+        "layers": 1,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "development/layouts/development_002_seed912002.txt",
+        "seed": 912002,
+        "terminal_count": 5,
+        "layers": 1,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "development/layouts/development_003_seed911003.txt",
+        "seed": 911003,
+        "terminal_count": 6,
+        "layers": 1,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "development/layouts/development_004_seed911004.txt",
+        "seed": 911004,
+        "terminal_count": 3,
+        "layers": 2,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "development/layouts/development_005_seed911005.txt",
+        "seed": 911005,
+        "terminal_count": 4,
+        "layers": 2,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "development/layouts/development_006_seed911006.txt",
+        "seed": 911006,
+        "terminal_count": 5,
+        "layers": 2,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "development/layouts/development_007_seed911007.txt",
+        "seed": 911007,
+        "terminal_count": 6,
+        "layers": 2,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "development/layouts/development_008_seed911008.txt",
+        "seed": 911008,
+        "terminal_count": 3,
+        "layers": 3,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "development/layouts/development_009_seed911009.txt",
+        "seed": 911009,
+        "terminal_count": 4,
+        "layers": 3,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "development/layouts/development_010_seed911010.txt",
+        "seed": 911010,
+        "terminal_count": 5,
+        "layers": 3,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "development/layouts/development_011_seed911011.txt",
+        "seed": 911011,
+        "terminal_count": 6,
+        "layers": 3,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "branch_heavy"
+      }
+    ],
+    "heldout_feasible": [
+      {
+        "path": "heldout/layouts/feasible_000_k3_l1_none_compact_seed202611010000.txt",
+        "seed": 202611010000,
+        "stratum": 0,
+        "terminal_count": 3,
+        "layers": 1,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_001_k3_l1_sparse_widely_separated_seed202611011000.txt",
+        "seed": 202611011000,
+        "stratum": 1,
+        "terminal_count": 3,
+        "layers": 1,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_002_k3_l1_medium_asymmetric_seed202611012000.txt",
+        "seed": 202611012000,
+        "stratum": 2,
+        "terminal_count": 3,
+        "layers": 1,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_003_k3_l1_corridor_branch_heavy_seed202611013000.txt",
+        "seed": 202611013000,
+        "stratum": 3,
+        "terminal_count": 3,
+        "layers": 1,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_004_k3_l1_chokepoint_barrier_sides_seed202611014000.txt",
+        "seed": 202611014000,
+        "stratum": 4,
+        "terminal_count": 3,
+        "layers": 1,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_005_k3_l2_none_compact_seed202611015000.txt",
+        "seed": 202611015000,
+        "stratum": 5,
+        "terminal_count": 3,
+        "layers": 2,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_006_k3_l2_sparse_widely_separated_seed202611016000.txt",
+        "seed": 202611016000,
+        "stratum": 6,
+        "terminal_count": 3,
+        "layers": 2,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_007_k3_l2_medium_asymmetric_seed202611017000.txt",
+        "seed": 202611017000,
+        "stratum": 7,
+        "terminal_count": 3,
+        "layers": 2,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_008_k3_l2_corridor_branch_heavy_seed202611018000.txt",
+        "seed": 202611018000,
+        "stratum": 8,
+        "terminal_count": 3,
+        "layers": 2,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_009_k3_l2_chokepoint_barrier_sides_seed202611019000.txt",
+        "seed": 202611019000,
+        "stratum": 9,
+        "terminal_count": 3,
+        "layers": 2,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_010_k3_l3_none_compact_seed202611020000.txt",
+        "seed": 202611020000,
+        "stratum": 10,
+        "terminal_count": 3,
+        "layers": 3,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_011_k3_l3_sparse_widely_separated_seed202611021000.txt",
+        "seed": 202611021000,
+        "stratum": 11,
+        "terminal_count": 3,
+        "layers": 3,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_012_k3_l3_medium_asymmetric_seed202611022000.txt",
+        "seed": 202611022000,
+        "stratum": 12,
+        "terminal_count": 3,
+        "layers": 3,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_013_k3_l3_corridor_branch_heavy_seed202611023000.txt",
+        "seed": 202611023000,
+        "stratum": 13,
+        "terminal_count": 3,
+        "layers": 3,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_014_k3_l3_chokepoint_barrier_sides_seed202611024000.txt",
+        "seed": 202611024000,
+        "stratum": 14,
+        "terminal_count": 3,
+        "layers": 3,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_015_k4_l1_none_compact_seed202611025000.txt",
+        "seed": 202611025000,
+        "stratum": 15,
+        "terminal_count": 4,
+        "layers": 1,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_016_k4_l1_sparse_widely_separated_seed202611026000.txt",
+        "seed": 202611026000,
+        "stratum": 16,
+        "terminal_count": 4,
+        "layers": 1,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_017_k4_l1_medium_asymmetric_seed202611027000.txt",
+        "seed": 202611027000,
+        "stratum": 17,
+        "terminal_count": 4,
+        "layers": 1,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_018_k4_l1_corridor_branch_heavy_seed202611028000.txt",
+        "seed": 202611028000,
+        "stratum": 18,
+        "terminal_count": 4,
+        "layers": 1,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_019_k4_l1_chokepoint_barrier_sides_seed202611029000.txt",
+        "seed": 202611029000,
+        "stratum": 19,
+        "terminal_count": 4,
+        "layers": 1,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_020_k4_l2_none_compact_seed202611030000.txt",
+        "seed": 202611030000,
+        "stratum": 20,
+        "terminal_count": 4,
+        "layers": 2,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_021_k4_l2_sparse_widely_separated_seed202611031000.txt",
+        "seed": 202611031000,
+        "stratum": 21,
+        "terminal_count": 4,
+        "layers": 2,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_022_k4_l2_medium_asymmetric_seed202611032000.txt",
+        "seed": 202611032000,
+        "stratum": 22,
+        "terminal_count": 4,
+        "layers": 2,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_023_k4_l2_corridor_branch_heavy_seed202611033000.txt",
+        "seed": 202611033000,
+        "stratum": 23,
+        "terminal_count": 4,
+        "layers": 2,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_024_k4_l2_chokepoint_barrier_sides_seed202611034000.txt",
+        "seed": 202611034000,
+        "stratum": 24,
+        "terminal_count": 4,
+        "layers": 2,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_025_k4_l3_none_compact_seed202611035000.txt",
+        "seed": 202611035000,
+        "stratum": 25,
+        "terminal_count": 4,
+        "layers": 3,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_026_k4_l3_sparse_widely_separated_seed202611036000.txt",
+        "seed": 202611036000,
+        "stratum": 26,
+        "terminal_count": 4,
+        "layers": 3,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_027_k4_l3_medium_asymmetric_seed202611037000.txt",
+        "seed": 202611037000,
+        "stratum": 27,
+        "terminal_count": 4,
+        "layers": 3,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_028_k4_l3_corridor_branch_heavy_seed202611038000.txt",
+        "seed": 202611038000,
+        "stratum": 28,
+        "terminal_count": 4,
+        "layers": 3,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_029_k4_l3_chokepoint_barrier_sides_seed202611039000.txt",
+        "seed": 202611039000,
+        "stratum": 29,
+        "terminal_count": 4,
+        "layers": 3,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_030_k5_l1_none_compact_seed202611040000.txt",
+        "seed": 202611040000,
+        "stratum": 30,
+        "terminal_count": 5,
+        "layers": 1,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_031_k5_l1_sparse_widely_separated_seed202611041000.txt",
+        "seed": 202611041000,
+        "stratum": 31,
+        "terminal_count": 5,
+        "layers": 1,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_032_k5_l1_medium_asymmetric_seed202611042000.txt",
+        "seed": 202611042000,
+        "stratum": 32,
+        "terminal_count": 5,
+        "layers": 1,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_033_k5_l1_corridor_branch_heavy_seed202611043000.txt",
+        "seed": 202611043000,
+        "stratum": 33,
+        "terminal_count": 5,
+        "layers": 1,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_034_k5_l1_chokepoint_barrier_sides_seed202611044000.txt",
+        "seed": 202611044000,
+        "stratum": 34,
+        "terminal_count": 5,
+        "layers": 1,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_035_k5_l2_none_compact_seed202611045000.txt",
+        "seed": 202611045000,
+        "stratum": 35,
+        "terminal_count": 5,
+        "layers": 2,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_036_k5_l2_sparse_widely_separated_seed202611046000.txt",
+        "seed": 202611046000,
+        "stratum": 36,
+        "terminal_count": 5,
+        "layers": 2,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_037_k5_l2_medium_asymmetric_seed202611047000.txt",
+        "seed": 202611047000,
+        "stratum": 37,
+        "terminal_count": 5,
+        "layers": 2,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_038_k5_l2_corridor_branch_heavy_seed202611048000.txt",
+        "seed": 202611048000,
+        "stratum": 38,
+        "terminal_count": 5,
+        "layers": 2,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_039_k5_l2_chokepoint_barrier_sides_seed202611049000.txt",
+        "seed": 202611049000,
+        "stratum": 39,
+        "terminal_count": 5,
+        "layers": 2,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_040_k5_l3_none_compact_seed202611050000.txt",
+        "seed": 202611050000,
+        "stratum": 40,
+        "terminal_count": 5,
+        "layers": 3,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_041_k5_l3_sparse_widely_separated_seed202611051000.txt",
+        "seed": 202611051000,
+        "stratum": 41,
+        "terminal_count": 5,
+        "layers": 3,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_042_k5_l3_medium_asymmetric_seed202611052000.txt",
+        "seed": 202611052000,
+        "stratum": 42,
+        "terminal_count": 5,
+        "layers": 3,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_043_k5_l3_corridor_branch_heavy_seed202611053000.txt",
+        "seed": 202611053000,
+        "stratum": 43,
+        "terminal_count": 5,
+        "layers": 3,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_044_k5_l3_chokepoint_barrier_sides_seed202611054000.txt",
+        "seed": 202611054000,
+        "stratum": 44,
+        "terminal_count": 5,
+        "layers": 3,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_045_k6_l1_none_compact_seed202611055000.txt",
+        "seed": 202611055000,
+        "stratum": 45,
+        "terminal_count": 6,
+        "layers": 1,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_046_k6_l1_sparse_widely_separated_seed202611056000.txt",
+        "seed": 202611056000,
+        "stratum": 46,
+        "terminal_count": 6,
+        "layers": 1,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_047_k6_l1_medium_asymmetric_seed202611057000.txt",
+        "seed": 202611057000,
+        "stratum": 47,
+        "terminal_count": 6,
+        "layers": 1,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_048_k6_l1_corridor_branch_heavy_seed202611058000.txt",
+        "seed": 202611058000,
+        "stratum": 48,
+        "terminal_count": 6,
+        "layers": 1,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_049_k6_l1_chokepoint_barrier_sides_seed202611059000.txt",
+        "seed": 202611059000,
+        "stratum": 49,
+        "terminal_count": 6,
+        "layers": 1,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_050_k6_l2_none_compact_seed202611060000.txt",
+        "seed": 202611060000,
+        "stratum": 50,
+        "terminal_count": 6,
+        "layers": 2,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_051_k6_l2_sparse_widely_separated_seed202611061000.txt",
+        "seed": 202611061000,
+        "stratum": 51,
+        "terminal_count": 6,
+        "layers": 2,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_052_k6_l2_medium_asymmetric_seed202611062000.txt",
+        "seed": 202611062000,
+        "stratum": 52,
+        "terminal_count": 6,
+        "layers": 2,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_053_k6_l2_corridor_branch_heavy_seed202611063000.txt",
+        "seed": 202611063000,
+        "stratum": 53,
+        "terminal_count": 6,
+        "layers": 2,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_054_k6_l2_chokepoint_barrier_sides_seed202611064000.txt",
+        "seed": 202611064000,
+        "stratum": 54,
+        "terminal_count": 6,
+        "layers": 2,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/feasible_055_k6_l3_none_compact_seed202611065000.txt",
+        "seed": 202611065000,
+        "stratum": 55,
+        "terminal_count": 6,
+        "layers": 3,
+        "obstacle_mode": "none",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/feasible_056_k6_l3_sparse_widely_separated_seed202611066000.txt",
+        "seed": 202611066000,
+        "stratum": 56,
+        "terminal_count": 6,
+        "layers": 3,
+        "obstacle_mode": "sparse",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/feasible_057_k6_l3_medium_asymmetric_seed202611067000.txt",
+        "seed": 202611067000,
+        "stratum": 57,
+        "terminal_count": 6,
+        "layers": 3,
+        "obstacle_mode": "medium",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/feasible_058_k6_l3_corridor_branch_heavy_seed202611068000.txt",
+        "seed": 202611068000,
+        "stratum": 58,
+        "terminal_count": 6,
+        "layers": 3,
+        "obstacle_mode": "corridor",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/feasible_059_k6_l3_chokepoint_barrier_sides_seed202611069000.txt",
+        "seed": 202611069000,
+        "stratum": 59,
+        "terminal_count": 6,
+        "layers": 3,
+        "obstacle_mode": "chokepoint",
+        "terminal_distribution": "barrier_sides"
+      }
+    ],
+    "heldout_infeasible": [
+      {
+        "path": "heldout/layouts/infeasible_000_k3_l1_seed202611020000.txt",
+        "seed": 202611020000,
+        "terminal_count": 3,
+        "layers": 1,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/infeasible_001_k4_l1_seed202611020001.txt",
+        "seed": 202611020001,
+        "terminal_count": 4,
+        "layers": 1,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/infeasible_002_k5_l1_seed202611020002.txt",
+        "seed": 202611020002,
+        "terminal_count": 5,
+        "layers": 1,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/infeasible_003_k6_l1_seed202611020003.txt",
+        "seed": 202611020003,
+        "terminal_count": 6,
+        "layers": 1,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/infeasible_004_k3_l2_seed202611020004.txt",
+        "seed": 202611020004,
+        "terminal_count": 3,
+        "layers": 2,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/infeasible_005_k4_l2_seed202611020005.txt",
+        "seed": 202611020005,
+        "terminal_count": 4,
+        "layers": 2,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/infeasible_006_k5_l2_seed202611020006.txt",
+        "seed": 202611020006,
+        "terminal_count": 5,
+        "layers": 2,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "widely_separated"
+      },
+      {
+        "path": "heldout/layouts/infeasible_007_k6_l2_seed202611020007.txt",
+        "seed": 202611020007,
+        "terminal_count": 6,
+        "layers": 2,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "asymmetric"
+      },
+      {
+        "path": "heldout/layouts/infeasible_008_k3_l3_seed202611020008.txt",
+        "seed": 202611020008,
+        "terminal_count": 3,
+        "layers": 3,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "branch_heavy"
+      },
+      {
+        "path": "heldout/layouts/infeasible_009_k4_l3_seed202611020009.txt",
+        "seed": 202611020009,
+        "terminal_count": 4,
+        "layers": 3,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "barrier_sides"
+      },
+      {
+        "path": "heldout/layouts/infeasible_010_k5_l3_seed202611020010.txt",
+        "seed": 202611020010,
+        "terminal_count": 5,
+        "layers": 3,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "compact"
+      },
+      {
+        "path": "heldout/layouts/infeasible_011_k6_l3_seed202611020011.txt",
+        "seed": 202611020011,
+        "terminal_count": 6,
+        "layers": 3,
+        "obstacle_mode": "negative_control",
+        "terminal_distribution": "widely_separated"
+      }
+    ]
+  }
+}
