@@ -1,0 +1,8 @@
+[
+  {"id":"PD-01","severity":"MEDIUM","status":"OPEN","summary":"No randomized seeded Phase D congestion corpus beyond tiny differential and invariant tests."},
+  {"id":"PD-02","severity":"MEDIUM","status":"OPEN","summary":"No general multi-net exact optimum oracle; bounded subset oracle is limited to 3 nets and 100,000 combinations."},
+  {"id":"PD-03","severity":"MEDIUM","status":"OPEN","summary":"No direct fault-injection simulation for stale history or incumbent mutation inside production state."},
+  {"id":"PD-04","severity":"LOW","status":"OPEN","summary":"Physical demand remains one unit per net; demand greater than one is not yet supported by Phase C/D."},
+  {"id":"PD-05","severity":"LOW","status":"OPEN","summary":"Development screening is tiny and must not be interpreted as comparative superiority evidence."},
+  {"id":"PD-06","severity":"LOW","status":"OPEN","summary":"Hosted GitHub Actions was not run."}
+]

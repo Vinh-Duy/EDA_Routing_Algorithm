@@ -1,0 +1,8 @@
+[
+  {"id":"PD-AUD-01","severity":"HIGH","status":"REPRODUCED_REPAIR_PENDING","file":"src/NegotiatedRouting.hpp","lines":"208-220","summary":"Initial routing is counted as successful/failed rerouting for D1-D3, corrupting reroute metrics."},
+  {"id":"PD-AUD-02","severity":"HIGH","status":"REPRODUCED_REPAIR_PENDING","file":"src/NegotiatedRouting.hpp","lines":"318-326","summary":"D2 history accumulates without overflow guarding existing history, risking signed overflow."},
+  {"id":"PD-AUD-03","severity":"MEDIUM","status":"REPRODUCED_REPAIR_PENDING","file":"src/NegotiatedRouting.hpp","lines":"329-338","summary":"Oscillation state ignores route edge structure and D2 history, so repeated usage maps may escape oscillation detection."},
+  {"id":"PD-AUD-04","severity":"MEDIUM","status":"REPRODUCED_REPAIR_PENDING","file":"src/NegotiatedRouting.hpp","lines":"270-310","summary":"Selective reroute trace does not record selected net IDs, rollback decisions, or resource usage; diagnostic replay is insufficient."},
+  {"id":"PD-AUD-05","severity":"MEDIUM","status":"REPRODUCED_REPAIR_PENDING","file":"src/main.cpp","lines":"125-145","summary":"Physical D0 compatibility depends on routeCongested wrapper; an independent D0-vs-Phase-C differential remains necessary."},
+  {"id":"PD-AUD-06","severity":"LOW","status":"ACCEPTED_LIMITATION","file":"src/NegotiatedRouting.hpp","summary":"Demand greater than one is unsupported; it is outside Phase C/D scope."}
+]

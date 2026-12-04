@@ -1,0 +1,18 @@
+{
+  "d0_phase_c_equivalence": "PASS",
+  "d1_initial_and_reroute_accounting": "PASS",
+  "d2_history_checked_arithmetic": "PASS",
+  "d2_history_iteration_boundary": "PASS_BOUNDED",
+  "d3_conflict_selection": "PASS_BOUNDED",
+  "failed_reroute_rollback": "PASS_FOR_BLOCKED_CASE",
+  "incumbent_snapshot": "PASS_BOUNDED",
+  "dynamic_shortest_path": "PASS",
+  "bounded_exact_oracle": "PASS",
+  "semantic_mutations": "PARTIAL",
+  "full_regression": "PASS",
+  "sanitizer": "PASS",
+  "historical_evidence": "PASS",
+  "hosted_ci": "NOT_RUN",
+  "phase_d_go": "GO_WITH_LIMITATIONS",
+  "phase_e_scored_execution_authorized": false
+}

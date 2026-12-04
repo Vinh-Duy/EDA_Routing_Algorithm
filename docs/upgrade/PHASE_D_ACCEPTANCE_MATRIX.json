@@ -1,0 +1,19 @@
+{
+  "phase_d0_baseline": "PASS",
+  "phase_d1_present_reroute": "PASS_BOUNDED",
+  "phase_d2_history": "PASS_BOUNDED",
+  "phase_d3_selective": "PASS_BOUNDED",
+  "transaction_rollback": "PASS_FOR_BLOCKED_CASE",
+  "independent_dijkstra_reference": "PASS",
+  "bounded_exact_oracle": "PASS",
+  "adversarial_negative_controls": "PASS",
+  "deterministic_replay": "PASS",
+  "legacy_regression": "PASS",
+  "sanitizer": "PASS",
+  "cli_smoke": "PASS_AFTER_REBUILD",
+  "historical_evidence": "PASS",
+  "development_screening": "PASS_INCONCLUSIVE",
+  "hosted_ci": "NOT_RUN",
+  "phase_d_verdict": "PASS_WITH_LIMITATIONS",
+  "independent_phase_d_audit_readiness": "COMPLETE_GO_WITH_LIMITATIONS"
+}
