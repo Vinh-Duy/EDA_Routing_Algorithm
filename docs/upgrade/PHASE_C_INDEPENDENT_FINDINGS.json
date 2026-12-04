@@ -1,0 +1,21 @@
+{
+  "audit_status": "COMPLETE",
+  "phase_b": {
+    "raw_rows_repeated": 30,
+    "raw_rows_multisource": 30,
+    "unique_layouts": 6,
+    "repeated_mean_nodes": 36.833333333333336,
+    "multisource_mean_nodes": 30.166667,
+    "node_reduction_percent": 18.099,
+    "finding": "Recomputed values match reported evidence; fixed-corpus only."
+  },
+  "findings": [
+    {"id":"PC-01","severity":"CRITICAL","status":"REPAARED","file":"src/PhysicalRouting.hpp","summary":"Net resources now commit only after all terminals are routed."},
+    {"id":"PC-02","severity":"HIGH","status":"REPAARED","file":"src/PhysicalRouting.hpp","summary":"Planar canonicalization now uses lexicographic point comparison."},
+    {"id":"PC-03","severity":"HIGH","status":"REPAARED","file":"src/PhysicalRouting.hpp; benchmarks/validate_physical.py; docs/upgrade/PHASE_C_PHYSICAL_ROUTING_SPEC.md","summary":"Foreign terminal cells are reserved and independently rejected."},
+    {"id":"PC-04","severity":"HIGH","status":"REPAARED","file":"src/PhysicalRouting.hpp","summary":"Duplicate keys, duplicate resources, trailing tokens, missing required keys, and bounded costs are enforced."},
+    {"id":"PC-05","severity":"MEDIUM","status":"REPAARED","file":"benchmarks/validate_physical.py","summary":"Malformed outputs, disconnected components, foreign terminals, and malformed metrics are rejected."},
+    {"id":"PC-06","severity":"MEDIUM","status":"PARTIAL_LIMITATION","file":"benchmarks/physical_oracle.py","summary":"Oracle remains bounded to tiny one-net layouts; separate subset oracle supports up to three nets."}
+  ],
+  "phase_c_verdict": "GO_WITH_EXPLICIT_LIMITATIONS"
+}
