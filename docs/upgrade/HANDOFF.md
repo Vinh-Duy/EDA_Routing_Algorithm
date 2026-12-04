@@ -2,7 +2,20 @@
 
 ## Resume point
 
-Independent Phase C acceptance audit is complete and the Phase C verdict is GO WITH EXPLICIT LIMITATIONS. Phase D is design-only and awaits separate authorization.
+Technical readiness is GO WITH LIMITATIONS. Execution authorization remains NOT AUTHORIZED. Campaign fingerprint d40a8fabe903c10110a2765d7eb779664695a83b8ee5e5d23485b594a1fe80a2; 1,800 PENDING entries. Real SIGINT and SIGKILL recovery tests pass.
+
+
+The final synthetic Phase E campaign is frozen at 60 layouts and 1,800 observations. The campaign ledger is all PENDING and has no attempts or route outputs. Scored execution remains NO-GO; live authorization is absent.
+
+
+Phase D repair acceptance is complete. Phase E infrastructure closure has a 60-layout synthetic corpus, 1,800-observation schedule, and all-PENDING scored ledger. Scored execution is NO-GO because live authorization and exact feasibility certification are incomplete.
+
+
+Phase D independent audit and repairs are complete. Independent GO WITH LIMITATIONS is recorded. Phase E protocol and development-only preflight are prepared; full scored execution is NO-GO and requires separate authorization.
+
+
+
+Independent Phase C acceptance remains GO WITH EXPLICIT LIMITATIONS. Phase D is implemented and bounded acceptance is PASS WITH LIMITATIONS. It is ready for independent review, not full Phase E scoring.
 
 
 Phase A is complete. Phase B correctness and fixed-corpus performance closure are complete. A bounded opt-in Phase C physical-capacity mode is implemented and tested. Phase D must remain for a separately reviewed design decision.

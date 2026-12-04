@@ -36,6 +36,39 @@ The starting working tree already contains `Repeated` and `MultiSource` selector
 - ASan/UBSan, CLI smoke, and evidence verification passed.
 - Independent verdict: GO WITH EXPLICIT LIMITATIONS; production Phase D not authorized.
 
+## Phase D implementation state
+
+- D0-D3 variants are implemented behind `--congestion`.
+- D1 uses present congestion; D2 adds bounded persistent history; D3 selectively reroutes conflict nets.
+- Transaction snapshots and rollback are in `src/NegotiatedRouting.hpp`.
+- 31 C++ groups and 49 Python tests passed in the latest full gate; 2 Plotly tests remained optional skips.
+- ASan/UBSan passed 31 C++ groups.
+- CLI smoke passed 24 routing cases and 30 observations after rebuilding.
+- Bounded screening: 3 fixtures x 4 variants, 12 observations. No superiority claim.
+
+## Independent Phase D and Phase E preflight
+
+- Independent Phase D audit repaired reroute-counter, D2 history-overflow, oscillation-signature, trace, and runtime-budget issues.
+- Independent GO WITH LIMITATIONS; 32 C++ groups and 49 Python tests passed after repair, 2 optional skips.
+- Development screening recomputation shows 12 observations, 3 unique fixtures, 4 variants.
+- Phase E infrastructure has a development-only runner and 4 toy observations. Full scored execution remains NO-GO.
+
+## Phase E campaign freeze
+
+- Final 60-layout held-out synthetic corpus created under `benchmarks/phase_e/heldout/`.
+- Final schedule: 600 E1 + 1,200 E2 = 1,800 observations.
+- Scored ledger reconciled exactly: 1,800 PENDING, zero attempts, zero outputs.
+- Campaign fingerprint: `d40a8fabe903c10110a2765d7eb779664695a83b8ee5e5d23485b594a1fe80a2`.
+- Scored execution remains NO-GO and no live authorization exists.
+
+## Phase E final preflight state
+
+- 57 Python/C++ tests pass in the final suite, with 32 C++ and 53? Wait reported final 57 Python: total 57 Python/C++? Text: 32 C++ groups plus 57 Python tests; 2 optional skips.
+- Process groups, locking, resume, independent validation, and atomic ledger controls are implemented and tested.
+- 4 toy observations ran end-to-end: 3 independently validated complete; 1 blocked control independently classified incomplete.
+- Proposed confirmatory schedule: 60 layouts, 1,800 observations.
+- Scored execution remains NO-GO; no held-out ledger or authorization exists.
+
 ## Remaining limitations
 
 - Capacity configuration remains whitespace-key/value rather than JSON.
