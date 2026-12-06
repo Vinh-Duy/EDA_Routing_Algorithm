@@ -1,0 +1,14 @@
+{
+  "schema_version": 4,
+  "routing_mode": "physical_capacity",
+  "mode": "hard",
+  "variant": "d1",
+  "algorithm": "negotiated_dijkstra",
+  "success": true,
+  "termination_reason": "success",
+  "dimensions": [1,6,6],
+  "configuration": {"present_alpha":100,"history_beta":50,"max_iterations":3,"runtime_budget_ms":1000,"net_order":"numeric","selective_limit":64},
+  "metrics": {"attempted_iterations":1,"completed_iterations":1,"reroute_attempts":1,"successful_reroutes":1,"failed_reroutes":0,"nodes_expanded":80,"edges_examined":238,"search_count":4,"runtime_ms":0.470438,"initial_quality":{"valid":true,"unrouted":0,"total_overflow":0,"max_overflow":0,"objective":27,"wirelength":11,"vias":0},"final_quality":{"valid":true,"unrouted":0,"total_overflow":0,"max_overflow":0,"objective":27,"wirelength":11,"vias":0},"incumbent_quality":{"valid":true,"unrouted":0,"total_overflow":0,"max_overflow":0,"objective":27,"wirelength":11,"vias":0},"wirelength":11,"via_count":0,"objective":27,"total_overflow":0,"max_overflow":0,"unrouted_nets":0},
+  "nets": [{"name":"Net57","routed":true,"edges":[[{"z":0,"x":5,"y":0},{"z":0,"x":5,"y":1}],[{"z":0,"x":5,"y":1},{"z":0,"x":5,"y":2}],[{"z":0,"x":5,"y":2},{"z":0,"x":5,"y":3}],[{"z":0,"x":5,"y":3},{"z":0,"x":5,"y":4}],[{"z":0,"x":5,"y":4},{"z":0,"x":5,"y":5}],[{"z":0,"x":5,"y":5},{"z":0,"x":4,"y":5}],[{"z":0,"x":4,"y":5},{"z":0,"x":3,"y":5}],[{"z":0,"x":3,"y":5},{"z":0,"x":3,"y":4}],[{"z":0,"x":3,"y":4},{"z":0,"x":2,"y":4}],[{"z":0,"x":2,"y":4},{"z":0,"x":1,"y":4}],[{"z":0,"x":1,"y":4},{"z":0,"x":1,"y":5}]]}],
+  "trace": ["iteration=1 reroutes=1 failed=0 usage=11"]
+}

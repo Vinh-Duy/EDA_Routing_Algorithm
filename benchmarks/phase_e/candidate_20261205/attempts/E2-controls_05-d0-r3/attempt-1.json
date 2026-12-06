@@ -1,0 +1,14 @@
+{
+  "schema_version": 4,
+  "routing_mode": "physical_capacity",
+  "mode": "hard",
+  "variant": "d0",
+  "algorithm": "dijkstra",
+  "success": false,
+  "termination_reason": "iteration_limit",
+  "dimensions": [1,4,7],
+  "configuration": {"present_alpha":100,"history_beta":50,"max_iterations":3,"runtime_budget_ms":1000,"net_order":"numeric","selective_limit":64},
+  "metrics": {"attempted_iterations":0,"completed_iterations":0,"reroute_attempts":0,"successful_reroutes":0,"failed_reroutes":0,"nodes_expanded":1,"edges_examined":0,"search_count":1,"runtime_ms":0.013764,"initial_quality":{"valid":false,"unrouted":1,"total_overflow":0,"max_overflow":0,"objective":0,"wirelength":0,"vias":0},"final_quality":{"valid":false,"unrouted":1,"total_overflow":0,"max_overflow":0,"objective":0,"wirelength":0,"vias":0},"incumbent_quality":{"valid":false,"unrouted":1,"total_overflow":0,"max_overflow":0,"objective":0,"wirelength":0,"vias":0},"wirelength":0,"via_count":0,"objective":0,"total_overflow":0,"max_overflow":0,"unrouted_nets":1},
+  "nets": [{"name":"Net53","routed":false,"edges":[]}],
+  "trace": []
+}

@@ -1,0 +1,4575 @@
+{
+  "E1": {
+    "objective_and_route_equivalence": {
+      "both_complete_pairs": 285,
+      "not_both_complete_pairs": 15,
+      "objective_equal_pairs": 285,
+      "via_equal_pairs": 285,
+      "wirelength_equal_pairs": 285
+    },
+    "paired_contrasts_multisource_minus_repeated": {
+      "nodes_expanded": {
+        "direction": "multisource - repeated",
+        "layout_mean_differences": {
+          "certified_01": -93.0,
+          "certified_02": -116.0,
+          "certified_03": -44.0,
+          "certified_04": -52.0,
+          "certified_05": -44.0,
+          "certified_06": -63.0,
+          "certified_07": -74.0,
+          "certified_08": -23.0,
+          "certified_09": -94.0,
+          "certified_10": -21.0,
+          "certified_11": -23.0,
+          "certified_12": -80.0,
+          "controls_01": -109.0,
+          "controls_02": -98.0,
+          "controls_03": -62.0,
+          "controls_04": -59.0,
+          "controls_05": -2.0,
+          "controls_06": -53.0,
+          "controls_07": -50.0,
+          "controls_08": -166.0,
+          "controls_09": -28.0,
+          "controls_10": -53.0,
+          "controls_11": -54.0,
+          "controls_12": -16.0,
+          "dense_01": -44.0,
+          "dense_02": -38.0,
+          "dense_03": -22.0,
+          "dense_04": -24.0,
+          "dense_05": -235.0,
+          "dense_06": -195.0,
+          "dense_07": -56.0,
+          "dense_08": -18.0,
+          "dense_09": -41.0,
+          "dense_10": -41.0,
+          "dense_11": -15.0,
+          "dense_12": -56.0,
+          "multilayer_01": -21.0,
+          "multilayer_02": -92.0,
+          "multilayer_03": -16.0,
+          "multilayer_04": -88.0,
+          "multilayer_05": -11.0,
+          "multilayer_06": -99.0,
+          "multilayer_07": -19.0,
+          "multilayer_08": -53.0,
+          "multilayer_09": -90.0,
+          "multilayer_10": -20.0,
+          "multilayer_11": -29.0,
+          "multilayer_12": -134.0,
+          "sparse_01": -49.0,
+          "sparse_02": -33.0,
+          "sparse_03": -48.0,
+          "sparse_04": -38.0,
+          "sparse_05": -31.0,
+          "sparse_06": -62.0,
+          "sparse_07": -28.0,
+          "sparse_08": -20.0,
+          "sparse_09": -25.0,
+          "sparse_10": -22.0,
+          "sparse_11": -63.0,
+          "sparse_12": -34.0
+        },
+        "layout_paired_difference": {
+          "ci95": [
+            -68.1,
+            -45.64958333333334
+          ],
+          "mean": -56.45,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "quality_via_count": {
+        "direction": "multisource - repeated",
+        "layout_mean_differences": {
+          "certified_01": 0.0,
+          "certified_02": 0.0,
+          "certified_03": 0.0,
+          "certified_04": 0.0,
+          "certified_05": 0.0,
+          "certified_06": 0.0,
+          "certified_07": 0.0,
+          "certified_08": 0.0,
+          "certified_09": 0.0,
+          "certified_10": 0.0,
+          "certified_11": 0.0,
+          "certified_12": 0.0,
+          "controls_01": 0.0,
+          "controls_02": 0.0,
+          "controls_03": 0.0,
+          "controls_04": 0.0,
+          "controls_06": 0.0,
+          "controls_07": 0.0,
+          "controls_08": 0.0,
+          "controls_09": 0.0,
+          "controls_10": 0.0,
+          "controls_11": 0.0,
+          "controls_12": 0.0,
+          "dense_01": 0.0,
+          "dense_02": 0.0,
+          "dense_03": 0.0,
+          "dense_05": 0.0,
+          "dense_06": 0.0,
+          "dense_07": 0.0,
+          "dense_08": 0.0,
+          "dense_09": 0.0,
+          "dense_10": 0.0,
+          "dense_12": 0.0,
+          "multilayer_01": 0.0,
+          "multilayer_02": 0.0,
+          "multilayer_03": 0.0,
+          "multilayer_04": 0.0,
+          "multilayer_05": 0.0,
+          "multilayer_06": 0.0,
+          "multilayer_07": 0.0,
+          "multilayer_08": 0.0,
+          "multilayer_09": 0.0,
+          "multilayer_10": 0.0,
+          "multilayer_11": 0.0,
+          "multilayer_12": 0.0,
+          "sparse_01": 0.0,
+          "sparse_02": 0.0,
+          "sparse_03": 0.0,
+          "sparse_04": 0.0,
+          "sparse_05": 0.0,
+          "sparse_06": 0.0,
+          "sparse_07": 0.0,
+          "sparse_08": 0.0,
+          "sparse_09": 0.0,
+          "sparse_10": 0.0,
+          "sparse_11": 0.0,
+          "sparse_12": 0.0
+        },
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "quality_weighted_cost": {
+        "direction": "multisource - repeated",
+        "layout_mean_differences": {
+          "certified_01": 0.0,
+          "certified_02": 0.0,
+          "certified_03": 0.0,
+          "certified_04": 0.0,
+          "certified_05": 0.0,
+          "certified_06": 0.0,
+          "certified_07": 0.0,
+          "certified_08": 0.0,
+          "certified_09": 0.0,
+          "certified_10": 0.0,
+          "certified_11": 0.0,
+          "certified_12": 0.0,
+          "controls_01": 0.0,
+          "controls_02": 0.0,
+          "controls_03": 0.0,
+          "controls_04": 0.0,
+          "controls_06": 0.0,
+          "controls_07": 0.0,
+          "controls_08": 0.0,
+          "controls_09": 0.0,
+          "controls_10": 0.0,
+          "controls_11": 0.0,
+          "controls_12": 0.0,
+          "dense_01": 0.0,
+          "dense_02": 0.0,
+          "dense_03": 0.0,
+          "dense_05": 0.0,
+          "dense_06": 0.0,
+          "dense_07": 0.0,
+          "dense_08": 0.0,
+          "dense_09": 0.0,
+          "dense_10": 0.0,
+          "dense_12": 0.0,
+          "multilayer_01": 0.0,
+          "multilayer_02": 0.0,
+          "multilayer_03": 0.0,
+          "multilayer_04": 0.0,
+          "multilayer_05": 0.0,
+          "multilayer_06": 0.0,
+          "multilayer_07": 0.0,
+          "multilayer_08": 0.0,
+          "multilayer_09": 0.0,
+          "multilayer_10": 0.0,
+          "multilayer_11": 0.0,
+          "multilayer_12": 0.0,
+          "sparse_01": 0.0,
+          "sparse_02": 0.0,
+          "sparse_03": 0.0,
+          "sparse_04": 0.0,
+          "sparse_05": 0.0,
+          "sparse_06": 0.0,
+          "sparse_07": 0.0,
+          "sparse_08": 0.0,
+          "sparse_09": 0.0,
+          "sparse_10": 0.0,
+          "sparse_11": 0.0,
+          "sparse_12": 0.0
+        },
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "quality_wirelength": {
+        "direction": "multisource - repeated",
+        "layout_mean_differences": {
+          "certified_01": 0.0,
+          "certified_02": 0.0,
+          "certified_03": 0.0,
+          "certified_04": 0.0,
+          "certified_05": 0.0,
+          "certified_06": 0.0,
+          "certified_07": 0.0,
+          "certified_08": 0.0,
+          "certified_09": 0.0,
+          "certified_10": 0.0,
+          "certified_11": 0.0,
+          "certified_12": 0.0,
+          "controls_01": 0.0,
+          "controls_02": 0.0,
+          "controls_03": 0.0,
+          "controls_04": 0.0,
+          "controls_06": 0.0,
+          "controls_07": 0.0,
+          "controls_08": 0.0,
+          "controls_09": 0.0,
+          "controls_10": 0.0,
+          "controls_11": 0.0,
+          "controls_12": 0.0,
+          "dense_01": 0.0,
+          "dense_02": 0.0,
+          "dense_03": 0.0,
+          "dense_05": 0.0,
+          "dense_06": 0.0,
+          "dense_07": 0.0,
+          "dense_08": 0.0,
+          "dense_09": 0.0,
+          "dense_10": 0.0,
+          "dense_12": 0.0,
+          "multilayer_01": 0.0,
+          "multilayer_02": 0.0,
+          "multilayer_03": 0.0,
+          "multilayer_04": 0.0,
+          "multilayer_05": 0.0,
+          "multilayer_06": 0.0,
+          "multilayer_07": 0.0,
+          "multilayer_08": 0.0,
+          "multilayer_09": 0.0,
+          "multilayer_10": 0.0,
+          "multilayer_11": 0.0,
+          "multilayer_12": 0.0,
+          "sparse_01": 0.0,
+          "sparse_02": 0.0,
+          "sparse_03": 0.0,
+          "sparse_04": 0.0,
+          "sparse_05": 0.0,
+          "sparse_06": 0.0,
+          "sparse_07": 0.0,
+          "sparse_08": 0.0,
+          "sparse_09": 0.0,
+          "sparse_10": 0.0,
+          "sparse_11": 0.0,
+          "sparse_12": 0.0
+        },
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "route_nodes_expanded": {
+        "direction": "multisource - repeated",
+        "layout_mean_differences": {
+          "certified_01": 0.0,
+          "certified_02": 0.0,
+          "certified_03": 0.0,
+          "certified_04": 0.0,
+          "certified_05": 0.0,
+          "certified_06": 0.0,
+          "certified_07": 0.0,
+          "certified_08": 0.0,
+          "certified_09": 0.0,
+          "certified_10": 0.0,
+          "certified_11": 0.0,
+          "certified_12": 0.0,
+          "controls_01": 0.0,
+          "controls_02": 0.0,
+          "controls_03": 0.0,
+          "controls_04": 0.0,
+          "controls_05": 0.0,
+          "controls_06": 0.0,
+          "controls_07": 0.0,
+          "controls_08": 0.0,
+          "controls_09": 0.0,
+          "controls_10": 0.0,
+          "controls_11": 0.0,
+          "controls_12": 0.0,
+          "dense_01": 0.0,
+          "dense_02": 0.0,
+          "dense_03": 0.0,
+          "dense_04": 0.0,
+          "dense_05": 0.0,
+          "dense_06": 0.0,
+          "dense_07": 0.0,
+          "dense_08": 0.0,
+          "dense_09": 0.0,
+          "dense_10": 0.0,
+          "dense_11": 0.0,
+          "dense_12": 0.0,
+          "multilayer_01": 0.0,
+          "multilayer_02": 0.0,
+          "multilayer_03": 0.0,
+          "multilayer_04": 0.0,
+          "multilayer_05": 0.0,
+          "multilayer_06": 0.0,
+          "multilayer_07": 0.0,
+          "multilayer_08": 0.0,
+          "multilayer_09": 0.0,
+          "multilayer_10": 0.0,
+          "multilayer_11": 0.0,
+          "multilayer_12": 0.0,
+          "sparse_01": 0.0,
+          "sparse_02": 0.0,
+          "sparse_03": 0.0,
+          "sparse_04": 0.0,
+          "sparse_05": 0.0,
+          "sparse_06": 0.0,
+          "sparse_07": 0.0,
+          "sparse_08": 0.0,
+          "sparse_09": 0.0,
+          "sparse_10": 0.0,
+          "sparse_11": 0.0,
+          "sparse_12": 0.0
+        },
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "runtime_ms": {
+        "direction": "multisource - repeated",
+        "layout_mean_differences": {
+          "certified_01": -0.0652778,
+          "certified_02": -0.0714164,
+          "certified_03": 0.0003076000000000023,
+          "certified_04": 0.0019526000000000044,
+          "certified_05": -0.0426452,
+          "certified_06": -0.008240799999999996,
+          "certified_07": 0.8198708,
+          "certified_08": -0.027285399999999998,
+          "certified_09": -0.040145799999999995,
+          "certified_10": 0.2783858,
+          "certified_11": -1.2990163999999997,
+          "certified_12": -0.0746124,
+          "controls_01": -0.02517419999999999,
+          "controls_02": -0.16119060000000002,
+          "controls_03": 1.2145367999999999,
+          "controls_04": -1.0604548,
+          "controls_05": 0.04974839999999999,
+          "controls_06": -0.0605876,
+          "controls_07": 0.0006580000000000003,
+          "controls_08": -2.7041792,
+          "controls_09": -0.0881662,
+          "controls_10": -0.7938522,
+          "controls_11": -0.7371820000000001,
+          "controls_12": 0.47577179999999997,
+          "dense_01": -0.018963200000000003,
+          "dense_02": -0.3771592,
+          "dense_03": -0.0741324,
+          "dense_04": 0.0428898,
+          "dense_05": -0.0704636,
+          "dense_06": 0.008266599999999995,
+          "dense_07": 0.05014559999999999,
+          "dense_08": -0.014813399999999996,
+          "dense_09": 0.06898180000000001,
+          "dense_10": -0.026374200000000004,
+          "dense_11": 0.0187056,
+          "dense_12": -0.2207516,
+          "multilayer_01": -0.0391538,
+          "multilayer_02": -0.0300828,
+          "multilayer_03": 0.0117224,
+          "multilayer_04": -1.2321046,
+          "multilayer_05": -0.014901799999999996,
+          "multilayer_06": -0.046954800000000005,
+          "multilayer_07": -0.017562800000000007,
+          "multilayer_08": -0.0370012,
+          "multilayer_09": 0.6057726,
+          "multilayer_10": -0.084546,
+          "multilayer_11": -1.1665092000000001,
+          "multilayer_12": -0.3332888,
+          "sparse_01": -0.012729799999999996,
+          "sparse_02": 0.04201780000000001,
+          "sparse_03": -0.0374858,
+          "sparse_04": -0.006906599999999999,
+          "sparse_05": -0.030867399999999996,
+          "sparse_06": -0.10659460000000001,
+          "sparse_07": -0.024973000000000002,
+          "sparse_08": -0.019814000000000005,
+          "sparse_09": -0.020003799999999995,
+          "sparse_10": -0.014488800000000001,
+          "sparse_11": -0.08387420000000001,
+          "sparse_12": 0.012913400000000005
+        },
+        "layout_paired_difference": {
+          "ci95": [
+            -0.2662303681666666,
+            -0.005184060083333353
+          ],
+          "mean": -0.12865468333333335,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "search_count": {
+        "direction": "multisource - repeated",
+        "layout_mean_differences": {
+          "certified_01": -1.0,
+          "certified_02": -1.0,
+          "certified_03": -1.0,
+          "certified_04": -1.0,
+          "certified_05": -1.0,
+          "certified_06": -1.0,
+          "certified_07": -1.0,
+          "certified_08": -1.0,
+          "certified_09": -1.0,
+          "certified_10": -1.0,
+          "certified_11": -1.0,
+          "certified_12": -1.0,
+          "controls_01": -3.0,
+          "controls_02": -3.0,
+          "controls_03": -1.0,
+          "controls_04": -3.0,
+          "controls_05": -2.0,
+          "controls_06": -3.0,
+          "controls_07": -1.0,
+          "controls_08": -3.0,
+          "controls_09": -1.0,
+          "controls_10": -3.0,
+          "controls_11": -1.0,
+          "controls_12": -1.0,
+          "dense_01": -3.0,
+          "dense_02": -1.0,
+          "dense_03": -1.0,
+          "dense_04": -2.0,
+          "dense_05": -3.0,
+          "dense_06": -3.0,
+          "dense_07": -3.0,
+          "dense_08": -1.0,
+          "dense_09": -3.0,
+          "dense_10": -3.0,
+          "dense_11": -1.0,
+          "dense_12": -1.0,
+          "multilayer_01": -1.0,
+          "multilayer_02": -1.0,
+          "multilayer_03": -1.0,
+          "multilayer_04": -1.0,
+          "multilayer_05": -1.0,
+          "multilayer_06": -3.0,
+          "multilayer_07": -1.0,
+          "multilayer_08": -1.0,
+          "multilayer_09": -1.0,
+          "multilayer_10": -1.0,
+          "multilayer_11": -1.0,
+          "multilayer_12": -3.0,
+          "sparse_01": -1.0,
+          "sparse_02": -1.0,
+          "sparse_03": -1.0,
+          "sparse_04": -1.0,
+          "sparse_05": -1.0,
+          "sparse_06": -1.0,
+          "sparse_07": -1.0,
+          "sparse_08": -1.0,
+          "sparse_09": -1.0,
+          "sparse_10": -1.0,
+          "sparse_11": -1.0,
+          "sparse_12": -1.0
+        },
+        "layout_paired_difference": {
+          "ci95": [
+            -1.7166666666666666,
+            -1.3
+          ],
+          "mean": -1.5,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "selection_settled_vertices": {
+        "direction": "multisource - repeated",
+        "layout_mean_differences": {
+          "certified_01": -93.0,
+          "certified_02": -116.0,
+          "certified_03": -44.0,
+          "certified_04": -52.0,
+          "certified_05": -44.0,
+          "certified_06": -63.0,
+          "certified_07": -74.0,
+          "certified_08": -23.0,
+          "certified_09": -94.0,
+          "certified_10": -21.0,
+          "certified_11": -23.0,
+          "certified_12": -80.0,
+          "controls_01": -109.0,
+          "controls_02": -98.0,
+          "controls_03": -62.0,
+          "controls_04": -59.0,
+          "controls_05": -2.0,
+          "controls_06": -53.0,
+          "controls_07": -50.0,
+          "controls_08": -166.0,
+          "controls_09": -28.0,
+          "controls_10": -53.0,
+          "controls_11": -54.0,
+          "controls_12": -16.0,
+          "dense_01": -44.0,
+          "dense_02": -38.0,
+          "dense_03": -22.0,
+          "dense_04": -24.0,
+          "dense_05": -235.0,
+          "dense_06": -195.0,
+          "dense_07": -56.0,
+          "dense_08": -18.0,
+          "dense_09": -41.0,
+          "dense_10": -41.0,
+          "dense_11": -15.0,
+          "dense_12": -56.0,
+          "multilayer_01": -21.0,
+          "multilayer_02": -92.0,
+          "multilayer_03": -16.0,
+          "multilayer_04": -88.0,
+          "multilayer_05": -11.0,
+          "multilayer_06": -99.0,
+          "multilayer_07": -19.0,
+          "multilayer_08": -53.0,
+          "multilayer_09": -90.0,
+          "multilayer_10": -20.0,
+          "multilayer_11": -29.0,
+          "multilayer_12": -134.0,
+          "sparse_01": -49.0,
+          "sparse_02": -33.0,
+          "sparse_03": -48.0,
+          "sparse_04": -38.0,
+          "sparse_05": -31.0,
+          "sparse_06": -62.0,
+          "sparse_07": -28.0,
+          "sparse_08": -20.0,
+          "sparse_09": -25.0,
+          "sparse_10": -22.0,
+          "sparse_11": -63.0,
+          "sparse_12": -34.0
+        },
+        "layout_paired_difference": {
+          "ci95": [
+            -68.5,
+            -45.78333333333333
+          ],
+          "mean": -56.45,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      }
+    },
+    "selectors": {
+      "multisource": {
+        "complete_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "complete_route_metrics": {
+          "nodes_expanded": {
+            "max": 265.0,
+            "mean": 98.24561403508773,
+            "median": 81.0,
+            "min": 29.0,
+            "n": 285,
+            "p05": 33.400000000000006,
+            "p25": 62.0,
+            "p75": 129.0,
+            "p95": 191.80000000000024,
+            "total": 28000.0
+          },
+          "runtime_ms": {
+            "max": 6.371187,
+            "mean": 0.20279931228070175,
+            "median": 0.117317,
+            "min": 0.066412,
+            "n": 285,
+            "p05": 0.07363900000000001,
+            "p25": 0.098908,
+            "p75": 0.145913,
+            "p95": 0.2686684000000001,
+            "total": 57.79780399999998
+          },
+          "search_count": {
+            "max": 6.0,
+            "mean": 4.491228070175438,
+            "median": 4.0,
+            "min": 4.0,
+            "n": 285,
+            "p05": 4.0,
+            "p25": 4.0,
+            "p75": 4.0,
+            "p95": 6.0,
+            "total": 1280.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 0.8771929824561403,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 285,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 2.0,
+            "total": 250.0
+          },
+          "weighted_cost": {
+            "max": 28.0,
+            "mean": 13.842105263157896,
+            "median": 12.0,
+            "min": 5.0,
+            "n": 285,
+            "p05": 5.200000000000001,
+            "p25": 9.0,
+            "p75": 19.0,
+            "p95": 25.600000000000023,
+            "total": 3945.0
+          },
+          "wirelength": {
+            "max": 16.0,
+            "mean": 8.578947368421053,
+            "median": 9.0,
+            "min": 4.0,
+            "n": 285,
+            "p05": 5.0,
+            "p25": 7.0,
+            "p75": 10.0,
+            "p95": 13.0,
+            "total": 2445.0
+          }
+        },
+        "metrics": {
+          "nodes_expanded": {
+            "max": 265.0,
+            "mean": 94.11666666666666,
+            "median": 78.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 29.950000000000003,
+            "p25": 60.75,
+            "p75": 123.0,
+            "p95": 176.05000000000024,
+            "total": 28235.0
+          },
+          "route_nodes_expanded": {
+            "max": 83.0,
+            "mean": 22.35,
+            "median": 20.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 7.0,
+            "p25": 14.75,
+            "p75": 25.0,
+            "p95": 51.200000000000045,
+            "total": 6705.0
+          },
+          "runtime_ms": {
+            "max": 6.371187,
+            "mean": 0.19855706666666667,
+            "median": 0.115995,
+            "min": 0.04375,
+            "n": 300,
+            "p05": 0.06990535,
+            "p25": 0.09678775,
+            "p75": 0.145895,
+            "p95": 0.29361175,
+            "total": 59.56711999999999
+          },
+          "search_count": {
+            "max": 6.0,
+            "mean": 4.35,
+            "median": 4.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 3.950000000000001,
+            "p25": 4.0,
+            "p75": 4.0,
+            "p95": 6.0,
+            "total": 1305.0
+          },
+          "selection_settled_vertices": {
+            "max": 182.0,
+            "mean": 71.76666666666667,
+            "median": 57.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 21.0,
+            "p25": 42.0,
+            "p75": 99.5,
+            "p95": 141.20000000000005,
+            "total": 21530.0
+          },
+          "unrouted_nets": {
+            "max": 1.0,
+            "mean": 0.05,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.05000000000001137,
+            "total": 15.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 0.8333333333333334,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 2.0,
+            "total": 250.0
+          },
+          "wall_ms": {
+            "max": 568.5133,
+            "mean": 221.98597407333335,
+            "median": 198.189059,
+            "min": 37.136064,
+            "n": 300,
+            "p05": 61.10637285,
+            "p25": 139.54461075,
+            "p75": 304.51615375,
+            "p95": 445.63860015000006,
+            "total": 66595.79222199997
+          },
+          "weighted_cost": {
+            "max": 28.0,
+            "mean": 13.216666666666667,
+            "median": 12.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 4.950000000000001,
+            "p25": 9.0,
+            "p75": 19.0,
+            "p95": 24.100000000000023,
+            "total": 3965.0
+          },
+          "wirelength": {
+            "max": 16.0,
+            "mean": 8.216666666666667,
+            "median": 8.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 4.0,
+            "p25": 7.0,
+            "p75": 10.0,
+            "p95": 13.0,
+            "total": 2465.0
+          }
+        },
+        "scheduled_observations": 300,
+        "semantic_valid_rate": {
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "n": 300,
+          "p05": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 300.0
+        }
+      },
+      "repeated": {
+        "complete_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "complete_route_metrics": {
+          "nodes_expanded": {
+            "max": 381.0,
+            "mean": 156.94736842105263,
+            "median": 119.0,
+            "min": 40.0,
+            "n": 285,
+            "p05": 53.400000000000006,
+            "p25": 98.0,
+            "p75": 209.0,
+            "p95": 350.60000000000014,
+            "total": 44730.0
+          },
+          "runtime_ms": {
+            "max": 6.609517,
+            "mean": 0.34017869473684215,
+            "median": 0.145885,
+            "min": 0.070008,
+            "n": 285,
+            "p05": 0.084659,
+            "p25": 0.117122,
+            "p75": 0.196193,
+            "p95": 0.727834600000002,
+            "total": 96.95092800000003
+          },
+          "search_count": {
+            "max": 9.0,
+            "mean": 5.982456140350878,
+            "median": 5.0,
+            "min": 5.0,
+            "n": 285,
+            "p05": 5.0,
+            "p25": 5.0,
+            "p75": 5.0,
+            "p95": 9.0,
+            "total": 1705.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 0.8771929824561403,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 285,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 2.0,
+            "total": 250.0
+          },
+          "weighted_cost": {
+            "max": 28.0,
+            "mean": 13.842105263157896,
+            "median": 12.0,
+            "min": 5.0,
+            "n": 285,
+            "p05": 5.200000000000001,
+            "p25": 9.0,
+            "p75": 19.0,
+            "p95": 25.600000000000023,
+            "total": 3945.0
+          },
+          "wirelength": {
+            "max": 16.0,
+            "mean": 8.578947368421053,
+            "median": 9.0,
+            "min": 4.0,
+            "n": 285,
+            "p05": 5.0,
+            "p25": 7.0,
+            "p75": 10.0,
+            "p95": 13.0,
+            "total": 2445.0
+          }
+        },
+        "metrics": {
+          "nodes_expanded": {
+            "max": 381.0,
+            "mean": 150.56666666666666,
+            "median": 119.0,
+            "min": 3.0,
+            "n": 300,
+            "p05": 45.7,
+            "p25": 87.5,
+            "p75": 200.75,
+            "p95": 341.60000000000014,
+            "total": 45170.0
+          },
+          "route_nodes_expanded": {
+            "max": 83.0,
+            "mean": 22.35,
+            "median": 20.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 7.0,
+            "p25": 14.75,
+            "p75": 25.0,
+            "p95": 51.200000000000045,
+            "total": 6705.0
+          },
+          "runtime_ms": {
+            "max": 6.609517,
+            "mean": 0.32721175,
+            "median": 0.14395550000000001,
+            "min": 0.046486,
+            "n": 300,
+            "p05": 0.0731711,
+            "p25": 0.11036025,
+            "p75": 0.1931535,
+            "p95": 0.600089350000002,
+            "total": 98.16352500000005
+          },
+          "search_count": {
+            "max": 9.0,
+            "mean": 5.85,
+            "median": 5.0,
+            "min": 3.0,
+            "n": 300,
+            "p05": 4.950000000000001,
+            "p25": 5.0,
+            "p75": 5.0,
+            "p95": 9.0,
+            "total": 1755.0
+          },
+          "selection_settled_vertices": {
+            "max": 356.0,
+            "mean": 128.21666666666667,
+            "median": 103.0,
+            "min": 3.0,
+            "n": 300,
+            "p05": 36.95,
+            "p25": 69.0,
+            "p75": 178.75,
+            "p95": 298.20000000000005,
+            "total": 38465.0
+          },
+          "unrouted_nets": {
+            "max": 1.0,
+            "mean": 0.05,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.05000000000001137,
+            "total": 15.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 0.8333333333333334,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 2.0,
+            "total": 250.0
+          },
+          "wall_ms": {
+            "max": 928.229645,
+            "mean": 234.34186332,
+            "median": 205.84330649999998,
+            "min": 46.452514,
+            "n": 300,
+            "p05": 63.27976495,
+            "p25": 139.68458700000002,
+            "p75": 302.13266075,
+            "p95": 458.7969996000002,
+            "total": 70302.55899600002
+          },
+          "weighted_cost": {
+            "max": 28.0,
+            "mean": 13.216666666666667,
+            "median": 12.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 4.950000000000001,
+            "p25": 9.0,
+            "p75": 19.0,
+            "p95": 24.100000000000023,
+            "total": 3965.0
+          },
+          "wirelength": {
+            "max": 16.0,
+            "mean": 8.216666666666667,
+            "median": 8.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 4.0,
+            "p25": 7.0,
+            "p75": 10.0,
+            "p95": 13.0,
+            "total": 2465.0
+          }
+        },
+        "scheduled_observations": 300,
+        "semantic_valid_rate": {
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "n": 300,
+          "p05": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 300.0
+        }
+      }
+    }
+  },
+  "E2": {
+    "paired_contrasts_against_D0": {
+      "d1:attempted_iterations": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.0,
+            1.1166666666666667
+          ],
+          "mean": 1.05,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d1:complete_zero_overflow_rate": {
+        "direction": "d1 - d0",
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 60
+        },
+        "layouts": 60,
+        "scale": "absolute probability difference"
+      },
+      "d1:completed_iterations": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.0,
+            1.1166666666666667
+          ],
+          "mean": 1.05,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d1:failed_reroutes": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.23333333333333334
+          ],
+          "mean": 0.1,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d1:nodes_expanded": {
+        "layout_paired_difference": {
+          "ci95": [
+            54.666666666666664,
+            77.30083333333332
+          ],
+          "mean": 65.8,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d1:objective": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "d1:reroute_attempts": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.0,
+            1.1166666666666667
+          ],
+          "mean": 1.05,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d1:runtime_ms": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.32795900675,
+            0.6931743250833332
+          ],
+          "mean": 0.49202211,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d1:search_count": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.95,
+            2.183333333333333
+          ],
+          "mean": 2.066666666666667,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d1:successful_reroutes": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.8833333333333333,
+            1.0
+          ],
+          "mean": 0.95,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d1:via_count": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "d1:wirelength": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "d2:attempted_iterations": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.0,
+            1.1166666666666667
+          ],
+          "mean": 1.05,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d2:complete_zero_overflow_rate": {
+        "direction": "d2 - d0",
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 60
+        },
+        "layouts": 60,
+        "scale": "absolute probability difference"
+      },
+      "d2:completed_iterations": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.0,
+            1.1166666666666667
+          ],
+          "mean": 1.05,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d2:failed_reroutes": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.23333333333333334
+          ],
+          "mean": 0.1,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d2:nodes_expanded": {
+        "layout_paired_difference": {
+          "ci95": [
+            55.05,
+            77.21749999999999
+          ],
+          "mean": 65.8,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d2:objective": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "d2:reroute_attempts": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.0,
+            1.1166666666666667
+          ],
+          "mean": 1.05,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d2:runtime_ms": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.45098577875,
+            0.7569527411666666
+          ],
+          "mean": 0.59274905,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d2:search_count": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.95,
+            2.183333333333333
+          ],
+          "mean": 2.066666666666667,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d2:successful_reroutes": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.8833333333333333,
+            1.0
+          ],
+          "mean": 0.95,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d2:via_count": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "d2:wirelength": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "d3:attempted_iterations": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.0,
+            1.1166666666666667
+          ],
+          "mean": 1.05,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d3:complete_zero_overflow_rate": {
+        "direction": "d3 - d0",
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 60
+        },
+        "layouts": 60,
+        "scale": "absolute probability difference"
+      },
+      "d3:completed_iterations": {
+        "layout_paired_difference": {
+          "ci95": [
+            1.0,
+            1.1166666666666667
+          ],
+          "mean": 1.05,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d3:failed_reroutes": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.23333333333333334
+          ],
+          "mean": 0.1,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d3:nodes_expanded": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            2.3333333333333335
+          ],
+          "mean": 0.9333333333333333,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d3:objective": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "d3:reroute_attempts": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.23333333333333334
+          ],
+          "mean": 0.1,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d3:runtime_ms": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.06308005208333334,
+            0.22379743383333328
+          ],
+          "mean": 0.13889875000000002,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d3:search_count": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.23333333333333334
+          ],
+          "mean": 0.1,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d3:successful_reroutes": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 60
+        },
+        "layouts": 60
+      },
+      "d3:via_count": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      },
+      "d3:wirelength": {
+        "layout_paired_difference": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_layouts": 57
+        },
+        "layouts": 57
+      }
+    },
+    "variants": {
+      "d0": {
+        "complete_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "complete_zero_overflow_metrics": {
+          "objective": {
+            "max": 45.0,
+            "mean": 23.771929824561404,
+            "median": 24.0,
+            "min": 9.0,
+            "n": 285,
+            "p05": 9.400000000000002,
+            "p25": 17.0,
+            "p75": 29.0,
+            "p95": 37.60000000000002,
+            "total": 6775.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0526315789473684,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 285,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 300.0
+          },
+          "wirelength": {
+            "max": 15.0,
+            "mean": 9.228070175438596,
+            "median": 9.0,
+            "min": 5.0,
+            "n": 285,
+            "p05": 5.0,
+            "p25": 8.0,
+            "p75": 11.0,
+            "p95": 13.0,
+            "total": 2630.0
+          }
+        },
+        "complete_zero_overflow_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "metrics": {
+          "attempted_iterations": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "completed_iterations": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "edges_examined": {
+            "max": 948.0,
+            "mean": 239.46666666666667,
+            "median": 167.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 28.0,
+            "p25": 90.0,
+            "p75": 349.0,
+            "p95": 601.2000000000005,
+            "total": 71840.0
+          },
+          "failed_reroutes": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "max_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "nodes_expanded": {
+            "max": 210.0,
+            "mean": 65.33333333333333,
+            "median": 50.5,
+            "min": 1.0,
+            "n": 300,
+            "p05": 11.900000000000002,
+            "p25": 31.75,
+            "p75": 94.0,
+            "p95": 150.15000000000003,
+            "total": 19600.0
+          },
+          "objective": {
+            "max": 45.0,
+            "mean": 22.583333333333332,
+            "median": 23.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 8.55000000000001,
+            "p25": 16.0,
+            "p75": 29.0,
+            "p95": 36.10000000000002,
+            "total": 6775.0
+          },
+          "reroute_attempts": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "runtime_ms": {
+            "max": 4.47595,
+            "mean": 0.2635359166666667,
+            "median": 0.19341599999999998,
+            "min": 0.013423,
+            "n": 300,
+            "p05": 0.042685549999999996,
+            "p25": 0.1152555,
+            "p75": 0.283236,
+            "p95": 0.6806772500000005,
+            "total": 79.06077499999995
+          },
+          "search_count": {
+            "max": 3.0,
+            "mean": 2.0166666666666666,
+            "median": 2.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 2.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 605.0
+          },
+          "successful_reroutes": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "total_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "unrouted_nets": {
+            "max": 1.0,
+            "mean": 0.05,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.05000000000001137,
+            "total": 15.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 300.0
+          },
+          "wirelength": {
+            "max": 15.0,
+            "mean": 8.766666666666667,
+            "median": 9.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 4.750000000000005,
+            "p25": 7.0,
+            "p75": 11.0,
+            "p95": 13.0,
+            "total": 2630.0
+          }
+        },
+        "scheduled_observations": 300,
+        "semantic_valid_rate": {
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "n": 300,
+          "p05": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 300.0
+        },
+        "termination_reason_counts": {
+          "iteration_limit": 15,
+          "success": 285
+        },
+        "wall_ms": {
+          "max": 1102.126483,
+          "mean": 226.7093491266667,
+          "median": 191.4491265,
+          "min": 36.721324,
+          "n": 300,
+          "p05": 64.63746365,
+          "p25": 139.41938725,
+          "p75": 300.0733965,
+          "p95": 434.5476110000001,
+          "total": 68012.80473799996
+        }
+      },
+      "d1": {
+        "complete_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "complete_zero_overflow_metrics": {
+          "objective": {
+            "max": 45.0,
+            "mean": 23.771929824561404,
+            "median": 24.0,
+            "min": 9.0,
+            "n": 285,
+            "p05": 9.400000000000002,
+            "p25": 17.0,
+            "p75": 29.0,
+            "p95": 37.60000000000002,
+            "total": 6775.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0526315789473684,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 285,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 300.0
+          },
+          "wirelength": {
+            "max": 15.0,
+            "mean": 9.228070175438596,
+            "median": 9.0,
+            "min": 5.0,
+            "n": 285,
+            "p05": 5.0,
+            "p25": 8.0,
+            "p75": 11.0,
+            "p95": 13.0,
+            "total": 2630.0
+          }
+        },
+        "complete_zero_overflow_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2.0,
+            "mean": 1.05,
+            "median": 1.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0500000000000114,
+            "total": 315.0
+          },
+          "completed_iterations": {
+            "max": 2.0,
+            "mean": 1.05,
+            "median": 1.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0500000000000114,
+            "total": 315.0
+          },
+          "edges_examined": {
+            "max": 1896.0,
+            "mean": 480.03333333333336,
+            "median": 334.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 71.20000000000002,
+            "p25": 180.0,
+            "p75": 698.0,
+            "p95": 1202.400000000001,
+            "total": 144010.0
+          },
+          "failed_reroutes": {
+            "max": 2.0,
+            "mean": 0.1,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.10000000000002274,
+            "total": 30.0
+          },
+          "max_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "nodes_expanded": {
+            "max": 420.0,
+            "mean": 131.13333333333333,
+            "median": 101.0,
+            "min": 3.0,
+            "n": 300,
+            "p05": 25.700000000000006,
+            "p25": 63.5,
+            "p75": 188.0,
+            "p95": 300.30000000000007,
+            "total": 39340.0
+          },
+          "objective": {
+            "max": 45.0,
+            "mean": 22.583333333333332,
+            "median": 23.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 8.55000000000001,
+            "p25": 16.0,
+            "p75": 29.0,
+            "p95": 36.10000000000002,
+            "total": 6775.0
+          },
+          "reroute_attempts": {
+            "max": 2.0,
+            "mean": 1.05,
+            "median": 1.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0500000000000114,
+            "total": 315.0
+          },
+          "runtime_ms": {
+            "max": 9.54477,
+            "mean": 0.7555580266666666,
+            "median": 0.4619675,
+            "min": 0.033796,
+            "n": 300,
+            "p05": 0.12898865,
+            "p25": 0.26698325,
+            "p75": 0.69201025,
+            "p95": 2.187986000000003,
+            "total": 226.6674080000001
+          },
+          "search_count": {
+            "max": 6.0,
+            "mean": 4.083333333333333,
+            "median": 4.0,
+            "min": 2.0,
+            "n": 300,
+            "p05": 2.0,
+            "p25": 4.0,
+            "p75": 4.0,
+            "p95": 6.0,
+            "total": 1225.0
+          },
+          "successful_reroutes": {
+            "max": 1.0,
+            "mean": 0.95,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.9500000000000011,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 285.0
+          },
+          "total_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "unrouted_nets": {
+            "max": 1.0,
+            "mean": 0.05,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.05000000000001137,
+            "total": 15.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 300.0
+          },
+          "wirelength": {
+            "max": 15.0,
+            "mean": 8.766666666666667,
+            "median": 9.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 4.750000000000005,
+            "p25": 7.0,
+            "p75": 11.0,
+            "p95": 13.0,
+            "total": 2630.0
+          }
+        },
+        "scheduled_observations": 300,
+        "semantic_valid_rate": {
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "n": 300,
+          "p05": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 300.0
+        },
+        "termination_reason_counts": {
+          "oscillation": 15,
+          "success": 285
+        },
+        "wall_ms": {
+          "max": 501.195102,
+          "mean": 225.19087290666667,
+          "median": 199.6377115,
+          "min": 39.985068,
+          "n": 300,
+          "p05": 59.3382844,
+          "p25": 141.78379175,
+          "p75": 311.95140875,
+          "p95": 433.6165598,
+          "total": 67557.26187199997
+        }
+      },
+      "d2": {
+        "complete_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "complete_zero_overflow_metrics": {
+          "objective": {
+            "max": 45.0,
+            "mean": 23.771929824561404,
+            "median": 24.0,
+            "min": 9.0,
+            "n": 285,
+            "p05": 9.400000000000002,
+            "p25": 17.0,
+            "p75": 29.0,
+            "p95": 37.60000000000002,
+            "total": 6775.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0526315789473684,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 285,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 300.0
+          },
+          "wirelength": {
+            "max": 15.0,
+            "mean": 9.228070175438596,
+            "median": 9.0,
+            "min": 5.0,
+            "n": 285,
+            "p05": 5.0,
+            "p25": 8.0,
+            "p75": 11.0,
+            "p95": 13.0,
+            "total": 2630.0
+          }
+        },
+        "complete_zero_overflow_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2.0,
+            "mean": 1.05,
+            "median": 1.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0500000000000114,
+            "total": 315.0
+          },
+          "completed_iterations": {
+            "max": 2.0,
+            "mean": 1.05,
+            "median": 1.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0500000000000114,
+            "total": 315.0
+          },
+          "edges_examined": {
+            "max": 1896.0,
+            "mean": 480.03333333333336,
+            "median": 334.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 71.20000000000002,
+            "p25": 180.0,
+            "p75": 698.0,
+            "p95": 1202.400000000001,
+            "total": 144010.0
+          },
+          "failed_reroutes": {
+            "max": 2.0,
+            "mean": 0.1,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.10000000000002274,
+            "total": 30.0
+          },
+          "max_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "nodes_expanded": {
+            "max": 420.0,
+            "mean": 131.13333333333333,
+            "median": 101.0,
+            "min": 3.0,
+            "n": 300,
+            "p05": 25.700000000000006,
+            "p25": 63.5,
+            "p75": 188.0,
+            "p95": 300.30000000000007,
+            "total": 39340.0
+          },
+          "objective": {
+            "max": 45.0,
+            "mean": 22.583333333333332,
+            "median": 23.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 8.55000000000001,
+            "p25": 16.0,
+            "p75": 29.0,
+            "p95": 36.10000000000002,
+            "total": 6775.0
+          },
+          "reroute_attempts": {
+            "max": 2.0,
+            "mean": 1.05,
+            "median": 1.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0500000000000114,
+            "total": 315.0
+          },
+          "runtime_ms": {
+            "max": 8.08595,
+            "mean": 0.8562849666666666,
+            "median": 0.511768,
+            "min": 0.036709,
+            "n": 300,
+            "p05": 0.11784445,
+            "p25": 0.2922185,
+            "p75": 0.86308175,
+            "p95": 3.2583785000000014,
+            "total": 256.8854900000002
+          },
+          "search_count": {
+            "max": 6.0,
+            "mean": 4.083333333333333,
+            "median": 4.0,
+            "min": 2.0,
+            "n": 300,
+            "p05": 2.0,
+            "p25": 4.0,
+            "p75": 4.0,
+            "p95": 6.0,
+            "total": 1225.0
+          },
+          "successful_reroutes": {
+            "max": 1.0,
+            "mean": 0.95,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.9500000000000011,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 285.0
+          },
+          "total_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "unrouted_nets": {
+            "max": 1.0,
+            "mean": 0.05,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.05000000000001137,
+            "total": 15.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 300.0
+          },
+          "wirelength": {
+            "max": 15.0,
+            "mean": 8.766666666666667,
+            "median": 9.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 4.750000000000005,
+            "p25": 7.0,
+            "p75": 11.0,
+            "p95": 13.0,
+            "total": 2630.0
+          }
+        },
+        "scheduled_observations": 300,
+        "semantic_valid_rate": {
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "n": 300,
+          "p05": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 300.0
+        },
+        "termination_reason_counts": {
+          "oscillation": 15,
+          "success": 285
+        },
+        "wall_ms": {
+          "max": 725.387482,
+          "mean": 234.25259633333334,
+          "median": 199.68389200000001,
+          "min": 38.082061,
+          "n": 300,
+          "p05": 61.55949685,
+          "p25": 143.210361,
+          "p75": 317.89924575,
+          "p95": 478.1369023000001,
+          "total": 70275.77889999998
+        }
+      },
+      "d3": {
+        "complete_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "complete_zero_overflow_metrics": {
+          "objective": {
+            "max": 45.0,
+            "mean": 23.771929824561404,
+            "median": 24.0,
+            "min": 9.0,
+            "n": 285,
+            "p05": 9.400000000000002,
+            "p25": 17.0,
+            "p75": 29.0,
+            "p95": 37.60000000000002,
+            "total": 6775.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0526315789473684,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 285,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 300.0
+          },
+          "wirelength": {
+            "max": 15.0,
+            "mean": 9.228070175438596,
+            "median": 9.0,
+            "min": 5.0,
+            "n": 285,
+            "p05": 5.0,
+            "p25": 8.0,
+            "p75": 11.0,
+            "p95": 13.0,
+            "total": 2630.0
+          }
+        },
+        "complete_zero_overflow_rate": {
+          "max": 1.0,
+          "mean": 0.95,
+          "median": 1.0,
+          "min": 0.0,
+          "n": 300,
+          "p05": 0.9500000000000011,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 285.0
+        },
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2.0,
+            "mean": 1.05,
+            "median": 1.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0500000000000114,
+            "total": 315.0
+          },
+          "completed_iterations": {
+            "max": 2.0,
+            "mean": 1.05,
+            "median": 1.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p75": 1.0,
+            "p95": 1.0500000000000114,
+            "total": 315.0
+          },
+          "edges_examined": {
+            "max": 948.0,
+            "mean": 241.66666666666666,
+            "median": 167.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 35.60000000000001,
+            "p25": 90.75,
+            "p75": 349.0,
+            "p95": 601.2000000000005,
+            "total": 72500.0
+          },
+          "failed_reroutes": {
+            "max": 2.0,
+            "mean": 0.1,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.10000000000002274,
+            "total": 30.0
+          },
+          "max_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "nodes_expanded": {
+            "max": 210.0,
+            "mean": 66.26666666666667,
+            "median": 50.5,
+            "min": 3.0,
+            "n": 300,
+            "p05": 12.850000000000003,
+            "p25": 34.5,
+            "p75": 94.0,
+            "p95": 150.15000000000003,
+            "total": 19880.0
+          },
+          "objective": {
+            "max": 45.0,
+            "mean": 22.583333333333332,
+            "median": 23.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 8.55000000000001,
+            "p25": 16.0,
+            "p75": 29.0,
+            "p95": 36.10000000000002,
+            "total": 6775.0
+          },
+          "reroute_attempts": {
+            "max": 2.0,
+            "mean": 0.1,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.10000000000002274,
+            "total": 30.0
+          },
+          "runtime_ms": {
+            "max": 7.08255,
+            "mean": 0.40243466666666666,
+            "median": 0.2372165,
+            "min": 0.040837,
+            "n": 300,
+            "p05": 0.09112150000000001,
+            "p25": 0.13695374999999999,
+            "p75": 0.42087325,
+            "p95": 0.90303205,
+            "total": 120.73039999999999
+          },
+          "search_count": {
+            "max": 3.0,
+            "mean": 2.1166666666666667,
+            "median": 2.0,
+            "min": 1.0,
+            "n": 300,
+            "p05": 1.0,
+            "p25": 2.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 635.0
+          },
+          "successful_reroutes": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "total_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "unrouted_nets": {
+            "max": 1.0,
+            "mean": 0.05,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.05000000000001137,
+            "total": 15.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 300,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 300.0
+          },
+          "wirelength": {
+            "max": 15.0,
+            "mean": 8.766666666666667,
+            "median": 9.0,
+            "min": 0.0,
+            "n": 300,
+            "p05": 4.750000000000005,
+            "p25": 7.0,
+            "p75": 11.0,
+            "p95": 13.0,
+            "total": 2630.0
+          }
+        },
+        "scheduled_observations": 300,
+        "semantic_valid_rate": {
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "n": 300,
+          "p05": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "p95": 1.0,
+          "total": 300.0
+        },
+        "termination_reason_counts": {
+          "oscillation": 15,
+          "zero_overflow": 285
+        },
+        "wall_ms": {
+          "max": 696.647864,
+          "mean": 236.24562604000002,
+          "median": 216.8942735,
+          "min": 40.814766,
+          "n": 300,
+          "p05": 66.81172255,
+          "p25": 152.95360649999998,
+          "p75": 319.15928875,
+          "p95": 434.71831235000013,
+          "total": 70873.68781200002
+        }
+      }
+    }
+  },
+  "analysis_protocol": "Phase E frozen primary analysis; layout is the resampling unit",
+  "attempts": 1800,
+  "campaign_fingerprint": "7c5709055610849860d4c70f22ba2275b7b503163af6a0d3d711453767e94eb6",
+  "independent_validation": {
+    "semantic_valid_observations": 1800,
+    "validator_error_observations": 0
+  },
+  "ledger_status_counts": {
+    "COMPLETED_COMPLETE": 1710,
+    "COMPLETED_INCOMPLETE": 90
+  },
+  "limitations": [
+    "All layouts are synthetic and selected from a bounded small-grid design.",
+    "The frozen generator produced one net per layout, so D0-D3 results do not test negotiated congestion between multiple nets.",
+    "Feasibility labels are UNKNOWN_FEASIBILITY; observed unrouted cases do not establish mathematical infeasibility.",
+    "No global optimality or industrial-router comparison is supported by this campaign.",
+    "Ninety incomplete observations are retained as outcomes, not dropped or reclassified as infrastructure errors.",
+    "The 941 observations in the aborted campaign are excluded from this confirmatory analysis."
+  ],
+  "method": {
+    "bootstrap": "10,000 percentile replicates over layouts; seed 2026120507",
+    "layout_is_independent_unit": true,
+    "multiple_comparison_adjustment": "none; intervals are descriptive, not a significance gate",
+    "paired_repeats_aggregated_within_layout": true,
+    "timing_repetitions_reported_as_observations_but_inference_clustered_by_layout": true
+  },
+  "scalability_descriptive": {
+    "E1": {
+      "multisource": {
+        "1_layers": {
+          "grid_vertices_per_layout": {
+            "max": 42.0,
+            "mean": 29.9,
+            "median": 30.0,
+            "min": 20.0,
+            "n": 30,
+            "p05": 24.0,
+            "p25": 28.0,
+            "p75": 30.0,
+            "p95": 39.29999999999998,
+            "total": 897.0
+          },
+          "layouts": 30,
+          "nodes_expanded": {
+            "ci95": [
+              48.1325,
+              64.13333333333334
+            ],
+            "mean": 56.1,
+            "n_layouts": 30
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.11122234916666666,
+              0.18634948299999998
+            ],
+            "mean": 0.14288714,
+            "n_layouts": 30
+          }
+        },
+        "2_layers": {
+          "grid_vertices_per_layout": {
+            "max": 84.0,
+            "mean": 61.333333333333336,
+            "median": 60.0,
+            "min": 48.0,
+            "n": 12,
+            "p05": 48.0,
+            "p25": 50.0,
+            "p75": 63.0,
+            "p95": 84.0,
+            "total": 736.0
+          },
+          "layouts": 12,
+          "nodes_expanded": {
+            "ci95": [
+              82.83333333333333,
+              111.33541666666663
+            ],
+            "mean": 95.33333333333333,
+            "n_layouts": 12
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.122353065,
+              0.4256175929166667
+            ],
+            "mean": 0.24520843333333334,
+            "n_layouts": 12
+          }
+        },
+        "3_layers": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 91.0,
+            "median": 97.5,
+            "min": 60.0,
+            "n": 18,
+            "p05": 60.0,
+            "p25": 72.0,
+            "p75": 105.0,
+            "p95": 110.69999999999997,
+            "total": 1638.0
+          },
+          "layouts": 18,
+          "nodes_expanded": {
+            "ci95": [
+              138.66666666666666,
+              177.5569444444444
+            ],
+            "mean": 156.66666666666666,
+            "n_layouts": 18
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.14777223222222222,
+              0.43312774833333334
+            ],
+            "mean": 0.26023936666666664,
+            "n_layouts": 18
+          }
+        },
+        "all": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 54.516666666666666,
+            "median": 45.0,
+            "min": 20.0,
+            "n": 60,
+            "p05": 24.0,
+            "p25": 30.0,
+            "p75": 72.0,
+            "p95": 108.0,
+            "total": 3271.0
+          },
+          "layouts": 60,
+          "nodes_expanded": {
+            "ci95": [
+              80.88291666666667,
+              107.86708333333333
+            ],
+            "mean": 94.11666666666666,
+            "n_layouts": 60
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.14634457291666667,
+              0.26269696149999994
+            ],
+            "mean": 0.19855706666666664,
+            "n_layouts": 60
+          }
+        }
+      },
+      "repeated": {
+        "1_layers": {
+          "grid_vertices_per_layout": {
+            "max": 42.0,
+            "mean": 29.9,
+            "median": 30.0,
+            "min": 20.0,
+            "n": 30,
+            "p05": 24.0,
+            "p25": 28.0,
+            "p75": 30.0,
+            "p95": 39.29999999999998,
+            "total": 897.0
+          },
+          "layouts": 30,
+          "nodes_expanded": {
+            "ci95": [
+              73.6,
+              100.93416666666666
+            ],
+            "mean": 86.56666666666666,
+            "n_layouts": 30
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.15701656733333333,
+              0.4177881778333333
+            ],
+            "mean": 0.2740256933333333,
+            "n_layouts": 30
+          }
+        },
+        "2_layers": {
+          "grid_vertices_per_layout": {
+            "max": 84.0,
+            "mean": 61.333333333333336,
+            "median": 60.0,
+            "min": 48.0,
+            "n": 12,
+            "p05": 48.0,
+            "p25": 50.0,
+            "p75": 63.0,
+            "p95": 84.0,
+            "total": 736.0
+          },
+          "layouts": 12,
+          "nodes_expanded": {
+            "ci95": [
+              131.24791666666667,
+              178.33333333333334
+            ],
+            "mean": 153.25,
+            "n_layouts": 12
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.15716751791666667,
+              0.5285003387499997
+            ],
+            "mean": 0.30097036666666666,
+            "n_layouts": 12
+          }
+        },
+        "3_layers": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 91.0,
+            "median": 97.5,
+            "min": 60.0,
+            "n": 18,
+            "p05": 60.0,
+            "p25": 72.0,
+            "p75": 105.0,
+            "p95": 110.69999999999997,
+            "total": 1638.0
+          },
+          "layouts": 18,
+          "nodes_expanded": {
+            "ci95": [
+              223.27777777777777,
+              289.05555555555554
+            ],
+            "mean": 255.44444444444446,
+            "n_layouts": 18
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.20058565416666668,
+              0.7902530788888888
+            ],
+            "mean": 0.4333494333333333,
+            "n_layouts": 18
+          }
+        },
+        "all": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 54.516666666666666,
+            "median": 45.0,
+            "min": 20.0,
+            "n": 60,
+            "p05": 24.0,
+            "p25": 30.0,
+            "p75": 72.0,
+            "p95": 108.0,
+            "total": 3271.0
+          },
+          "layouts": 60,
+          "nodes_expanded": {
+            "ci95": [
+              128.29958333333335,
+              173.65041666666667
+            ],
+            "mean": 150.56666666666666,
+            "n_layouts": 60
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.22178099483333333,
+              0.4582102371666666
+            ],
+            "mean": 0.32721175,
+            "n_layouts": 60
+          }
+        }
+      }
+    },
+    "E2": {
+      "d0": {
+        "1_layers": {
+          "grid_vertices_per_layout": {
+            "max": 42.0,
+            "mean": 29.9,
+            "median": 30.0,
+            "min": 20.0,
+            "n": 30,
+            "p05": 24.0,
+            "p25": 28.0,
+            "p75": 30.0,
+            "p95": 39.29999999999998,
+            "total": 897.0
+          },
+          "layouts": 30,
+          "nodes_expanded": {
+            "ci95": [
+              26.766666666666666,
+              38.70083333333332
+            ],
+            "mean": 32.63333333333333,
+            "n_layouts": 30
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.10814049916666667,
+              0.15989485383333332
+            ],
+            "mean": 0.13239723333333334,
+            "n_layouts": 30
+          }
+        },
+        "2_layers": {
+          "grid_vertices_per_layout": {
+            "max": 84.0,
+            "mean": 61.333333333333336,
+            "median": 60.0,
+            "min": 48.0,
+            "n": 12,
+            "p05": 48.0,
+            "p25": 50.0,
+            "p75": 63.0,
+            "p95": 84.0,
+            "total": 736.0
+          },
+          "layouts": 12,
+          "nodes_expanded": {
+            "ci95": [
+              52.666666666666664,
+              74.91666666666667
+            ],
+            "mean": 63.666666666666664,
+            "n_layouts": 12
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.18256840958333334,
+              0.27288051958333337
+            ],
+            "mean": 0.22348791666666667,
+            "n_layouts": 12
+          }
+        },
+        "3_layers": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 91.0,
+            "median": 97.5,
+            "min": 60.0,
+            "n": 18,
+            "p05": 60.0,
+            "p25": 72.0,
+            "p75": 105.0,
+            "p95": 110.69999999999997,
+            "total": 1638.0
+          },
+          "layouts": 18,
+          "nodes_expanded": {
+            "ci95": [
+              107.16527777777779,
+              136.72222222222223
+            ],
+            "mean": 120.94444444444444,
+            "n_layouts": 18
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.4083801197222222,
+              0.6230279508333332
+            ],
+            "mean": 0.5087990555555556,
+            "n_layouts": 18
+          }
+        },
+        "all": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 54.516666666666666,
+            "median": 45.0,
+            "min": 20.0,
+            "n": 60,
+            "p05": 24.0,
+            "p25": 30.0,
+            "p75": 72.0,
+            "p95": 108.0,
+            "total": 3271.0
+          },
+          "layouts": 60,
+          "nodes_expanded": {
+            "ci95": [
+              54.25,
+              76.88375
+            ],
+            "mean": 65.33333333333333,
+            "n_layouts": 60
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.21200678741666668,
+              0.3218177463333334
+            ],
+            "mean": 0.2635359166666667,
+            "n_layouts": 60
+          }
+        }
+      },
+      "d1": {
+        "1_layers": {
+          "grid_vertices_per_layout": {
+            "max": 42.0,
+            "mean": 29.9,
+            "median": 30.0,
+            "min": 20.0,
+            "n": 30,
+            "p05": 24.0,
+            "p25": 28.0,
+            "p75": 30.0,
+            "p95": 39.29999999999998,
+            "total": 897.0
+          },
+          "layouts": 30,
+          "nodes_expanded": {
+            "ci95": [
+              54.69916666666667,
+              78.1
+            ],
+            "mean": 66.2,
+            "n_layouts": 30
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.3204559183333333,
+              0.5825785705000001
+            ],
+            "mean": 0.4399663466666667,
+            "n_layouts": 30
+          }
+        },
+        "2_layers": {
+          "grid_vertices_per_layout": {
+            "max": 84.0,
+            "mean": 61.333333333333336,
+            "median": 60.0,
+            "min": 48.0,
+            "n": 12,
+            "p05": 48.0,
+            "p25": 50.0,
+            "p75": 63.0,
+            "p95": 84.0,
+            "total": 736.0
+          },
+          "layouts": 12,
+          "nodes_expanded": {
+            "ci95": [
+              105.33333333333333,
+              149.83333333333334
+            ],
+            "mean": 127.33333333333333,
+            "n_layouts": 12
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.46783943750000007,
+              0.9140896675
+            ],
+            "mean": 0.6692912999999999,
+            "n_layouts": 12
+          }
+        },
+        "3_layers": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 91.0,
+            "median": 97.5,
+            "min": 60.0,
+            "n": 18,
+            "p05": 60.0,
+            "p25": 72.0,
+            "p75": 105.0,
+            "p95": 110.69999999999997,
+            "total": 1638.0
+          },
+          "layouts": 18,
+          "nodes_expanded": {
+            "ci95": [
+              214.33055555555558,
+              273.44444444444446
+            ],
+            "mean": 241.88888888888889,
+            "n_layouts": 18
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.8868128961111111,
+              1.8808380516666667
+            ],
+            "mean": 1.3390553111111112,
+            "n_layouts": 18
+          }
+        },
+        "all": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 54.516666666666666,
+            "median": 45.0,
+            "min": 20.0,
+            "n": 60,
+            "p05": 24.0,
+            "p25": 30.0,
+            "p75": 72.0,
+            "p95": 108.0,
+            "total": 3271.0
+          },
+          "layouts": 60,
+          "nodes_expanded": {
+            "ci95": [
+              109.15,
+              154.1675
+            ],
+            "mean": 131.13333333333333,
+            "n_layouts": 60
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.5769141803333334,
+              0.9656891899166664
+            ],
+            "mean": 0.7555580266666666,
+            "n_layouts": 60
+          }
+        }
+      },
+      "d2": {
+        "1_layers": {
+          "grid_vertices_per_layout": {
+            "max": 42.0,
+            "mean": 29.9,
+            "median": 30.0,
+            "min": 20.0,
+            "n": 30,
+            "p05": 24.0,
+            "p25": 28.0,
+            "p75": 30.0,
+            "p95": 39.29999999999998,
+            "total": 897.0
+          },
+          "layouts": 30,
+          "nodes_expanded": {
+            "ci95": [
+              54.69916666666667,
+              78.1
+            ],
+            "mean": 66.2,
+            "n_layouts": 30
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.4125232148333334,
+              0.8243130121666665
+            ],
+            "mean": 0.59702428,
+            "n_layouts": 30
+          }
+        },
+        "2_layers": {
+          "grid_vertices_per_layout": {
+            "max": 84.0,
+            "mean": 61.333333333333336,
+            "median": 60.0,
+            "min": 48.0,
+            "n": 12,
+            "p05": 48.0,
+            "p25": 50.0,
+            "p75": 63.0,
+            "p95": 84.0,
+            "total": 736.0
+          },
+          "layouts": 12,
+          "nodes_expanded": {
+            "ci95": [
+              105.33333333333333,
+              149.83333333333334
+            ],
+            "mean": 127.33333333333333,
+            "n_layouts": 12
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.5212250820833334,
+              0.83993063375
+            ],
+            "mean": 0.6760945833333333,
+            "n_layouts": 12
+          }
+        },
+        "3_layers": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 91.0,
+            "median": 97.5,
+            "min": 60.0,
+            "n": 18,
+            "p05": 60.0,
+            "p25": 72.0,
+            "p75": 105.0,
+            "p95": 110.69999999999997,
+            "total": 1638.0
+          },
+          "layouts": 18,
+          "nodes_expanded": {
+            "ci95": [
+              214.33055555555558,
+              273.44444444444446
+            ],
+            "mean": 241.88888888888889,
+            "n_layouts": 18
+          },
+          "runtime_ms": {
+            "ci95": [
+              1.1174800152777777,
+              1.7548933652777776
+            ],
+            "mean": 1.4085130333333333,
+            "n_layouts": 18
+          }
+        },
+        "all": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 54.516666666666666,
+            "median": 45.0,
+            "min": 20.0,
+            "n": 60,
+            "p05": 24.0,
+            "p25": 30.0,
+            "p75": 72.0,
+            "p95": 108.0,
+            "total": 3271.0
+          },
+          "layouts": 60,
+          "nodes_expanded": {
+            "ci95": [
+              109.15,
+              154.1675
+            ],
+            "mean": 131.13333333333333,
+            "n_layouts": 60
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.6921155469999999,
+              1.0345706463333333
+            ],
+            "mean": 0.8562849666666666,
+            "n_layouts": 60
+          }
+        }
+      },
+      "d3": {
+        "1_layers": {
+          "grid_vertices_per_layout": {
+            "max": 42.0,
+            "mean": 29.9,
+            "median": 30.0,
+            "min": 20.0,
+            "n": 30,
+            "p05": 24.0,
+            "p25": 28.0,
+            "p75": 30.0,
+            "p95": 39.29999999999998,
+            "total": 897.0
+          },
+          "layouts": 30,
+          "nodes_expanded": {
+            "ci95": [
+              28.833333333333332,
+              40.334166666666654
+            ],
+            "mean": 34.5,
+            "n_layouts": 30
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.17824146366666668,
+              0.30584223699999996
+            ],
+            "mean": 0.23511896,
+            "n_layouts": 30
+          }
+        },
+        "2_layers": {
+          "grid_vertices_per_layout": {
+            "max": 84.0,
+            "mean": 61.333333333333336,
+            "median": 60.0,
+            "min": 48.0,
+            "n": 12,
+            "p05": 48.0,
+            "p25": 50.0,
+            "p75": 63.0,
+            "p95": 84.0,
+            "total": 736.0
+          },
+          "layouts": 12,
+          "nodes_expanded": {
+            "ci95": [
+              52.666666666666664,
+              74.91666666666667
+            ],
+            "mean": 63.666666666666664,
+            "n_layouts": 12
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.25078523541666664,
+              0.5004374091666667
+            ],
+            "mean": 0.36752868333333333,
+            "n_layouts": 12
+          }
+        },
+        "3_layers": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 91.0,
+            "median": 97.5,
+            "min": 60.0,
+            "n": 18,
+            "p05": 60.0,
+            "p25": 72.0,
+            "p75": 105.0,
+            "p95": 110.69999999999997,
+            "total": 1638.0
+          },
+          "layouts": 18,
+          "nodes_expanded": {
+            "ci95": [
+              107.16527777777779,
+              136.72222222222223
+            ],
+            "mean": 120.94444444444444,
+            "n_layouts": 18
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.4925901177777778,
+              0.952154036388889
+            ],
+            "mean": 0.7045648333333333,
+            "n_layouts": 18
+          }
+        },
+        "all": {
+          "grid_vertices_per_layout": {
+            "max": 126.0,
+            "mean": 54.516666666666666,
+            "median": 45.0,
+            "min": 20.0,
+            "n": 60,
+            "p05": 24.0,
+            "p25": 30.0,
+            "p75": 72.0,
+            "p95": 108.0,
+            "total": 3271.0
+          },
+          "layouts": 60,
+          "nodes_expanded": {
+            "ci95": [
+              55.35,
+              77.58375
+            ],
+            "mean": 66.26666666666667,
+            "n_layouts": 60
+          },
+          "runtime_ms": {
+            "ci95": [
+              0.3147815543333333,
+              0.5063640665833332
+            ],
+            "mean": 0.40243466666666666,
+            "n_layouts": 60
+          }
+        }
+      }
+    },
+    "spearman_grid_vertices": {
+      "E1:multisource:nodes_expanded": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.8865874880857424
+      },
+      "E1:multisource:runtime_ms": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.518578408237777
+      },
+      "E1:repeated:nodes_expanded": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.8461178013254596
+      },
+      "E1:repeated:runtime_ms": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.5111266868557477
+      },
+      "E2:d0:nodes_expanded": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.8627772019080534
+      },
+      "E2:d0:runtime_ms": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.8334485229645733
+      },
+      "E2:d1:nodes_expanded": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.865375000823845
+      },
+      "E2:d1:runtime_ms": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.6467926705188355
+      },
+      "E2:d2:nodes_expanded": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.865375000823845
+      },
+      "E2:d2:runtime_ms": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.6139716055552907
+      },
+      "E2:d3:nodes_expanded": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.8714282485961921
+      },
+      "E2:d3:runtime_ms": {
+        "interpretation": "descriptive only; geometry, layer count, and obstacle strata are confounded",
+        "layouts": 60,
+        "rho": 0.6461786710042113
+      }
+    }
+  },
+  "scheduled_observations": 1800,
+  "strata": {
+    "certified": {
+      "E1:COMPLETED_COMPLETE": 120,
+      "E2:COMPLETED_COMPLETE": 240,
+      "E2:zero_overflow_complete": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "n": 240,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "total": 240.0
+      },
+      "descriptive_metric_means": {
+        "E1": {
+          "nodes_expanded": {
+            "max": 381.0,
+            "mean": 158.04166666666666,
+            "median": 147.5,
+            "min": 39.0,
+            "n": 120,
+            "p05": 61.0,
+            "p25": 80.25,
+            "p75": 206.5,
+            "p95": 276.0,
+            "total": 18965.0
+          },
+          "runtime_ms": {
+            "max": 6.530054,
+            "mean": 0.240946075,
+            "median": 0.13278099999999998,
+            "min": 0.066673,
+            "n": 120,
+            "p05": 0.0770143,
+            "p25": 0.1052335,
+            "p75": 0.16906525,
+            "p95": 0.2710612999999999,
+            "total": 28.913529000000008
+          },
+          "search_count": {
+            "max": 5.0,
+            "mean": 4.5,
+            "median": 4.5,
+            "min": 4.0,
+            "n": 120,
+            "p05": 4.0,
+            "p25": 4.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "total": 540.0
+          },
+          "via_count": {
+            "max": 2.0,
+            "mean": 1.25,
+            "median": 1.5,
+            "min": 0.0,
+            "n": 120,
+            "p05": 0.0,
+            "p25": 0.75,
+            "p75": 2.0,
+            "p95": 2.0,
+            "total": 150.0
+          },
+          "weighted_cost": {
+            "max": 24.0,
+            "mean": 15.416666666666666,
+            "median": 16.5,
+            "min": 5.0,
+            "n": 120,
+            "p05": 5.0,
+            "p25": 12.0,
+            "p75": 19.5,
+            "p95": 24.0,
+            "total": 1850.0
+          },
+          "wirelength": {
+            "max": 12.0,
+            "mean": 7.916666666666667,
+            "median": 7.5,
+            "min": 5.0,
+            "n": 120,
+            "p05": 5.0,
+            "p25": 7.0,
+            "p75": 9.0,
+            "p95": 12.0,
+            "total": 950.0
+          }
+        },
+        "E2": {
+          "max_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "nodes_expanded": {
+            "max": 420.0,
+            "mean": 135.875,
+            "median": 122.5,
+            "min": 13.0,
+            "n": 240,
+            "p05": 22.0,
+            "p25": 72.0,
+            "p75": 193.5,
+            "p95": 254.0,
+            "total": 32610.0
+          },
+          "objective": {
+            "max": 35.0,
+            "mean": 22.333333333333332,
+            "median": 22.5,
+            "min": 9.0,
+            "n": 240,
+            "p05": 9.0,
+            "p25": 18.75,
+            "p75": 28.0,
+            "p95": 35.0,
+            "total": 5360.0
+          },
+          "reroute_attempts": {
+            "max": 1.0,
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 120.0
+          },
+          "runtime_ms": {
+            "max": 6.21622,
+            "mean": 0.6432821291666666,
+            "median": 0.43782750000000004,
+            "min": 0.047369,
+            "n": 240,
+            "p05": 0.1070347,
+            "p25": 0.2475725,
+            "p75": 0.7276635,
+            "p95": 1.8671554999999997,
+            "total": 154.387711
+          },
+          "search_count": {
+            "max": 4.0,
+            "mean": 2.875,
+            "median": 2.0,
+            "min": 1.0,
+            "n": 240,
+            "p05": 2.0,
+            "p25": 2.0,
+            "p75": 4.0,
+            "p95": 4.0,
+            "total": 690.0
+          },
+          "successful_reroutes": {
+            "max": 1.0,
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 120.0
+          },
+          "total_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "unrouted_nets": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.5,
+            "median": 2.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.75,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 360.0
+          },
+          "wirelength": {
+            "max": 13.0,
+            "mean": 9.083333333333334,
+            "median": 9.5,
+            "min": 5.0,
+            "n": 240,
+            "p05": 5.0,
+            "p25": 7.0,
+            "p75": 10.0,
+            "p95": 13.0,
+            "total": 2180.0
+          }
+        }
+      }
+    },
+    "controls": {
+      "E1:COMPLETED_COMPLETE": 110,
+      "E1:COMPLETED_INCOMPLETE": 10,
+      "E2:COMPLETED_COMPLETE": 220,
+      "E2:COMPLETED_INCOMPLETE": 20,
+      "E2:zero_overflow_complete": {
+        "max": 1.0,
+        "mean": 0.9166666666666666,
+        "median": 1.0,
+        "min": 0.0,
+        "n": 240,
+        "p05": 0.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "total": 220.0
+      },
+      "descriptive_metric_means": {
+        "E1": {
+          "nodes_expanded": {
+            "max": 341.0,
+            "mean": 118.16666666666667,
+            "median": 105.0,
+            "min": 1.0,
+            "n": 120,
+            "p05": 3.0,
+            "p25": 65.25,
+            "p75": 156.75,
+            "p95": 217.0,
+            "total": 14180.0
+          },
+          "runtime_ms": {
+            "max": 6.609517,
+            "mean": 0.49368380833333336,
+            "median": 0.143978,
+            "min": 0.046486,
+            "n": 120,
+            "p05": 0.058993649999999995,
+            "p25": 0.12200425000000001,
+            "p75": 0.20143175,
+            "p95": 2.4927624499999954,
+            "total": 59.24205700000001
+          },
+          "search_count": {
+            "max": 9.0,
+            "mean": 5.791666666666667,
+            "median": 5.5,
+            "min": 1.0,
+            "n": 120,
+            "p05": 3.0,
+            "p25": 4.0,
+            "p75": 6.75,
+            "p95": 9.0,
+            "total": 695.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 0.8333333333333334,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 120,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.25,
+            "p95": 3.0,
+            "total": 100.0
+          },
+          "weighted_cost": {
+            "max": 28.0,
+            "mean": 14.0,
+            "median": 13.0,
+            "min": 0.0,
+            "n": 120,
+            "p05": 0.0,
+            "p25": 8.75,
+            "p75": 19.25,
+            "p95": 28.0,
+            "total": 1680.0
+          },
+          "wirelength": {
+            "max": 16.0,
+            "mean": 9.0,
+            "median": 9.0,
+            "min": 0.0,
+            "n": 120,
+            "p05": 0.0,
+            "p25": 8.0,
+            "p75": 10.0,
+            "p95": 16.0,
+            "total": 1080.0
+          }
+        },
+        "E2": {
+          "max_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "nodes_expanded": {
+            "max": 286.0,
+            "mean": 88.20833333333333,
+            "median": 70.5,
+            "min": 1.0,
+            "n": 240,
+            "p05": 3.0,
+            "p25": 36.75,
+            "p75": 134.75,
+            "p95": 200.0,
+            "total": 21170.0
+          },
+          "objective": {
+            "max": 41.0,
+            "mean": 24.166666666666668,
+            "median": 25.5,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 15.75,
+            "p75": 29.75,
+            "p95": 41.0,
+            "total": 5800.0
+          },
+          "reroute_attempts": {
+            "max": 2.0,
+            "mean": 0.5833333333333334,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 2.0,
+            "total": 140.0
+          },
+          "runtime_ms": {
+            "max": 8.40839,
+            "mean": 0.68279635,
+            "median": 0.3419265,
+            "min": 0.013423,
+            "n": 240,
+            "p05": 0.0406769,
+            "p25": 0.16532825,
+            "p75": 0.52381,
+            "p95": 2.752366999999992,
+            "total": 163.87112400000007
+          },
+          "search_count": {
+            "max": 6.0,
+            "mean": 3.3333333333333335,
+            "median": 3.0,
+            "min": 1.0,
+            "n": 240,
+            "p05": 2.0,
+            "p25": 2.0,
+            "p75": 4.0,
+            "p95": 6.0,
+            "total": 800.0
+          },
+          "successful_reroutes": {
+            "max": 1.0,
+            "mean": 0.4583333333333333,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 110.0
+          },
+          "total_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "unrouted_nets": {
+            "max": 1.0,
+            "mean": 0.08333333333333333,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 1.0,
+            "total": 20.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0833333333333333,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 260.0
+          },
+          "wirelength": {
+            "max": 15.0,
+            "mean": 9.25,
+            "median": 10.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 7.75,
+            "p75": 11.25,
+            "p95": 15.0,
+            "total": 2220.0
+          }
+        }
+      }
+    },
+    "dense": {
+      "E1:COMPLETED_COMPLETE": 100,
+      "E1:COMPLETED_INCOMPLETE": 20,
+      "E2:COMPLETED_COMPLETE": 200,
+      "E2:COMPLETED_INCOMPLETE": 40,
+      "E2:zero_overflow_complete": {
+        "max": 1.0,
+        "mean": 0.8333333333333334,
+        "median": 1.0,
+        "min": 0.0,
+        "n": 240,
+        "p05": 0.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "total": 200.0
+      },
+      "descriptive_metric_means": {
+        "E1": {
+          "nodes_expanded": {
+            "max": 375.0,
+            "mean": 106.29166666666667,
+            "median": 81.0,
+            "min": 12.0,
+            "n": 120,
+            "p05": 34.0,
+            "p25": 56.5,
+            "p75": 123.75,
+            "p95": 353.0,
+            "total": 12755.0
+          },
+          "runtime_ms": {
+            "max": 1.488168,
+            "mean": 0.16419620833333332,
+            "median": 0.1223885,
+            "min": 0.04375,
+            "n": 120,
+            "p05": 0.0660827,
+            "p25": 0.09793450000000001,
+            "p75": 0.16975800000000002,
+            "p95": 0.3254227999999999,
+            "total": 19.703545
+          },
+          "search_count": {
+            "max": 9.0,
+            "mean": 5.708333333333333,
+            "median": 5.5,
+            "min": 1.0,
+            "n": 120,
+            "p05": 3.0,
+            "p25": 4.0,
+            "p75": 6.75,
+            "p95": 9.0,
+            "total": 685.0
+          },
+          "via_count": {
+            "max": 2.0,
+            "mean": 0.5833333333333334,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 120,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.25,
+            "p95": 2.0,
+            "total": 70.0
+          },
+          "weighted_cost": {
+            "max": 21.0,
+            "mean": 11.083333333333334,
+            "median": 10.0,
+            "min": 0.0,
+            "n": 120,
+            "p05": 0.0,
+            "p25": 8.75,
+            "p75": 14.0,
+            "p95": 21.0,
+            "total": 1330.0
+          },
+          "wirelength": {
+            "max": 12.0,
+            "mean": 7.583333333333333,
+            "median": 8.5,
+            "min": 0.0,
+            "n": 120,
+            "p05": 0.0,
+            "p25": 7.0,
+            "p75": 9.25,
+            "p95": 12.0,
+            "total": 910.0
+          }
+        },
+        "E2": {
+          "max_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "nodes_expanded": {
+            "max": 300.0,
+            "mean": 81.875,
+            "median": 59.0,
+            "min": 12.0,
+            "n": 240,
+            "p05": 29.0,
+            "p25": 36.0,
+            "p75": 89.5,
+            "p95": 210.0,
+            "total": 19650.0
+          },
+          "objective": {
+            "max": 36.0,
+            "mean": 21.0,
+            "median": 24.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 14.75,
+            "p75": 29.5,
+            "p95": 36.0,
+            "total": 5040.0
+          },
+          "reroute_attempts": {
+            "max": 2.0,
+            "mean": 0.6666666666666666,
+            "median": 1.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 2.0,
+            "total": 160.0
+          },
+          "runtime_ms": {
+            "max": 7.01246,
+            "mean": 0.4591480083333333,
+            "median": 0.22832000000000002,
+            "min": 0.026568,
+            "n": 240,
+            "p05": 0.0726485,
+            "p25": 0.12215925,
+            "p75": 0.43700475,
+            "p95": 1.1396579999999998,
+            "total": 110.19552200000001
+          },
+          "search_count": {
+            "max": 6.0,
+            "mean": 3.4166666666666665,
+            "median": 3.0,
+            "min": 1.0,
+            "n": 240,
+            "p05": 2.0,
+            "p25": 2.0,
+            "p75": 4.0,
+            "p95": 6.0,
+            "total": 820.0
+          },
+          "successful_reroutes": {
+            "max": 1.0,
+            "mean": 0.4166666666666667,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 100.0
+          },
+          "total_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "unrouted_nets": {
+            "max": 1.0,
+            "mean": 0.16666666666666666,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 1.0,
+            "total": 40.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 0.6666666666666666,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.25,
+            "p95": 3.0,
+            "total": 160.0
+          },
+          "wirelength": {
+            "max": 12.0,
+            "mean": 7.916666666666667,
+            "median": 9.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 7.25,
+            "p75": 11.0,
+            "p95": 12.0,
+            "total": 1900.0
+          }
+        }
+      }
+    },
+    "geometry": {
+      "grid_vertex_distribution": {
+        "20": 1,
+        "24": 3,
+        "25": 3,
+        "28": 6,
+        "30": 10,
+        "35": 2,
+        "36": 3,
+        "42": 2,
+        "48": 2,
+        "50": 2,
+        "60": 7,
+        "72": 5,
+        "75": 1,
+        "84": 2,
+        "90": 2,
+        "105": 5,
+        "108": 3,
+        "126": 1
+      },
+      "layers_distribution": {
+        "1": 30,
+        "2": 12,
+        "3": 18
+      },
+      "layout_count": 60,
+      "net_count_distribution": {
+        "1": 60
+      },
+      "note": "The frozen candidate generator produced one net per layout; E2 cannot estimate multi-net congestion behavior.",
+      "terminal_count_distribution": {
+        "3": 44,
+        "4": 16
+      }
+    },
+    "multilayer": {
+      "E1:COMPLETED_COMPLETE": 120,
+      "E2:COMPLETED_COMPLETE": 240,
+      "E2:zero_overflow_complete": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "n": 240,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "total": 240.0
+      },
+      "descriptive_metric_means": {
+        "E1": {
+          "nodes_expanded": {
+            "max": 320.0,
+            "mean": 125.66666666666667,
+            "median": 92.0,
+            "min": 29.0,
+            "n": 120,
+            "p05": 30.0,
+            "p25": 67.25,
+            "p75": 177.0,
+            "p95": 255.0,
+            "total": 15080.0
+          },
+          "runtime_ms": {
+            "max": 5.943504,
+            "mean": 0.27654941666666666,
+            "median": 0.1282185,
+            "min": 0.066412,
+            "n": 120,
+            "p05": 0.0708497,
+            "p25": 0.09508425,
+            "p75": 0.16041375000000002,
+            "p95": 0.44815279999999996,
+            "total": 33.18593
+          },
+          "search_count": {
+            "max": 9.0,
+            "mean": 5.0,
+            "median": 5.0,
+            "min": 4.0,
+            "n": 120,
+            "p05": 4.0,
+            "p25": 4.0,
+            "p75": 5.0,
+            "p95": 9.0,
+            "total": 600.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 0.8333333333333334,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 120,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "total": 100.0
+          },
+          "weighted_cost": {
+            "max": 28.0,
+            "mean": 13.333333333333334,
+            "median": 12.5,
+            "min": 5.0,
+            "n": 120,
+            "p05": 5.0,
+            "p25": 8.5,
+            "p75": 19.0,
+            "p95": 28.0,
+            "total": 1600.0
+          },
+          "wirelength": {
+            "max": 13.0,
+            "mean": 8.333333333333334,
+            "median": 7.5,
+            "min": 5.0,
+            "n": 120,
+            "p05": 5.0,
+            "p25": 6.75,
+            "p75": 9.25,
+            "p95": 13.0,
+            "total": 1000.0
+          }
+        },
+        "E2": {
+          "max_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "nodes_expanded": {
+            "max": 314.0,
+            "mean": 105.875,
+            "median": 78.0,
+            "min": 10.0,
+            "n": 240,
+            "p05": 15.0,
+            "p25": 36.5,
+            "p75": 154.0,
+            "p95": 306.0,
+            "total": 25410.0
+          },
+          "objective": {
+            "max": 45.0,
+            "mean": 24.166666666666668,
+            "median": 25.0,
+            "min": 9.0,
+            "n": 240,
+            "p05": 9.0,
+            "p25": 16.25,
+            "p75": 31.0,
+            "p95": 45.0,
+            "total": 5800.0
+          },
+          "reroute_attempts": {
+            "max": 1.0,
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 120.0
+          },
+          "runtime_ms": {
+            "max": 9.54477,
+            "mean": 0.5860887666666666,
+            "median": 0.326816,
+            "min": 0.042283,
+            "n": 240,
+            "p05": 0.0926324,
+            "p25": 0.16018,
+            "p75": 0.54636825,
+            "p95": 1.3197809999999983,
+            "total": 140.6613040000001
+          },
+          "search_count": {
+            "max": 6.0,
+            "mean": 3.0,
+            "median": 2.5,
+            "min": 1.0,
+            "n": 240,
+            "p05": 1.0,
+            "p25": 2.0,
+            "p75": 4.0,
+            "p95": 6.0,
+            "total": 720.0
+          },
+          "successful_reroutes": {
+            "max": 1.0,
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 120.0
+          },
+          "total_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "unrouted_nets": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 1.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 2.25,
+            "p95": 3.0,
+            "total": 240.0
+          },
+          "wirelength": {
+            "max": 13.0,
+            "mean": 8.666666666666666,
+            "median": 8.5,
+            "min": 5.0,
+            "n": 240,
+            "p05": 5.0,
+            "p25": 7.5,
+            "p75": 10.0,
+            "p95": 13.0,
+            "total": 2080.0
+          }
+        }
+      }
+    },
+    "sparse": {
+      "E1:COMPLETED_COMPLETE": 120,
+      "E2:COMPLETED_COMPLETE": 240,
+      "E2:zero_overflow_complete": {
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "n": 240,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "total": 240.0
+      },
+      "descriptive_metric_means": {
+        "E1": {
+          "nodes_expanded": {
+            "max": 194.0,
+            "mean": 103.54166666666667,
+            "median": 101.5,
+            "min": 32.0,
+            "n": 120,
+            "p05": 50.0,
+            "p25": 78.0,
+            "p75": 117.5,
+            "p95": 179.0,
+            "total": 12425.0
+          },
+          "runtime_ms": {
+            "max": 0.7619,
+            "mean": 0.13904653333333333,
+            "median": 0.124245,
+            "min": 0.078512,
+            "n": 120,
+            "p05": 0.08522495,
+            "p25": 0.10057475,
+            "p75": 0.15596100000000002,
+            "p95": 0.2137587,
+            "total": 16.685584
+          },
+          "search_count": {
+            "max": 5.0,
+            "mean": 4.5,
+            "median": 4.5,
+            "min": 4.0,
+            "n": 120,
+            "p05": 4.0,
+            "p25": 4.0,
+            "p75": 5.0,
+            "p95": 5.0,
+            "total": 540.0
+          },
+          "via_count": {
+            "max": 2.0,
+            "mean": 0.6666666666666666,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 120,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 2.0,
+            "total": 80.0
+          },
+          "weighted_cost": {
+            "max": 21.0,
+            "mean": 12.25,
+            "median": 11.5,
+            "min": 5.0,
+            "n": 120,
+            "p05": 5.0,
+            "p25": 10.75,
+            "p75": 14.25,
+            "p95": 21.0,
+            "total": 1470.0
+          },
+          "wirelength": {
+            "max": 11.0,
+            "mean": 8.25,
+            "median": 8.5,
+            "min": 5.0,
+            "n": 120,
+            "p05": 5.0,
+            "p25": 6.0,
+            "p75": 10.25,
+            "p95": 11.0,
+            "total": 990.0
+          }
+        },
+        "E2": {
+          "max_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "nodes_expanded": {
+            "max": 206.0,
+            "mean": 80.5,
+            "median": 76.5,
+            "min": 10.0,
+            "n": 240,
+            "p05": 20.0,
+            "p25": 49.25,
+            "p75": 104.25,
+            "p95": 168.0,
+            "total": 19320.0
+          },
+          "objective": {
+            "max": 31.0,
+            "mean": 21.25,
+            "median": 21.0,
+            "min": 9.0,
+            "n": 240,
+            "p05": 9.0,
+            "p25": 16.0,
+            "p75": 26.0,
+            "p95": 31.0,
+            "total": 5100.0
+          },
+          "reroute_attempts": {
+            "max": 1.0,
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 120.0
+          },
+          "runtime_ms": {
+            "max": 8.08595,
+            "mean": 0.4759517166666667,
+            "median": 0.30781000000000003,
+            "min": 0.042468,
+            "n": 240,
+            "p05": 0.08317235,
+            "p25": 0.1882795,
+            "p75": 0.51432725,
+            "p95": 1.269489999999998,
+            "total": 114.22841200000003
+          },
+          "search_count": {
+            "max": 4.0,
+            "mean": 2.75,
+            "median": 2.0,
+            "min": 1.0,
+            "n": 240,
+            "p05": 1.0,
+            "p25": 2.0,
+            "p75": 4.0,
+            "p95": 4.0,
+            "total": 660.0
+          },
+          "successful_reroutes": {
+            "max": 1.0,
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "total": 120.0
+          },
+          "total_overflow": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "unrouted_nets": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "total": 0.0
+          },
+          "via_count": {
+            "max": 3.0,
+            "mean": 0.75,
+            "median": 0.5,
+            "min": 0.0,
+            "n": 240,
+            "p05": 0.0,
+            "p25": 0.0,
+            "p75": 1.0,
+            "p95": 3.0,
+            "total": 180.0
+          },
+          "wirelength": {
+            "max": 13.0,
+            "mean": 8.916666666666666,
+            "median": 8.5,
+            "min": 5.0,
+            "n": 240,
+            "p05": 5.0,
+            "p25": 7.75,
+            "p75": 10.25,
+            "p95": 13.0,
+            "total": 2140.0
+          }
+        }
+      }
+    }
+  }
+}
