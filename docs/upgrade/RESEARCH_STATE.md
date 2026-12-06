@@ -1,77 +1,56 @@
 # Research State
 
-## Baseline implementation
+## Implementation and prior phases
 
-- C++17 graph search in `src/Search3D.hpp`.
-- A* and Dijkstra share a weighted search; BFS uses unit edge cost.
-- Tree growth is in `src/RoutingEngine.hpp`.
-- Independent route validation is in `src/RouteValidation.hpp`.
-- Layout parsing and legal-neighbor constraints are in `src/LayoutIO.hpp` and `src/IRouter3D.hpp`.
-- Historical measurement and evidence scripts are under `benchmarks/`.
+- C++17 graph search is in `src/Search3D.hpp`; route growth and independent validation are in `src/RoutingEngine.hpp` and `src/RouteValidation.hpp`.
+- Repeated and multisource nearest-terminal selectors are implemented and differentially tested.
+- Capacity-mode Dijkstra routing and D0-D3 congestion variants are implemented behind the physical routing interface. D1 uses present congestion, D2 adds bounded history, and D3 selectively reroutes conflict nets.
+- The bounded exact oracle covers tiny one-net cases only.
+- Phase B-D baselines, independent audits, and screening results remain in their corresponding reports and build evidence. Screening is not a superiority claim.
 
-## Verified baseline
+## Phase E integration closure
 
-- HEAD: `94adcb6`.
-- Local baseline: 26 C++ test groups passed; 36 Python tests ran, 34 passed and 2 optional Plotly tests skipped.
-- ASan/UBSan: 26 C++ groups passed.
-- CLI smoke: 24 routing cases and 30 benchmark observations, zero execution/validation errors.
-- Evidence verifier: 840 observations in each of three suites verified; 14 source differences in each historical suite correctly reported as source-snapshot differences, not current-source measurements.
+- The old campaign `530ad38553d0988a9231e3d562f4d99068f45ca4703a23a7d8647eeeb15b4958` is preserved as `ABORTED_VALIDATION_INTEGRATION_FAILURE`; it must never be resumed.
+- All 941 old attempt artifacts remain preserved. The old ledger classification remains 939 `VALIDATION_ERROR`, 2 `INTERRUPTED`, 859 `PENDING`, and zero `RUNNING`.
+- Offline forensic revalidation found 320 complete structurally valid E1 routes and 621 complete zero-overflow E2 routes. The two historically interrupted observations had outputs and are included in the 621. These are forensic results, separate from the new campaign.
+- The physical validator accepts the complete frozen configuration schema while rejecting unknown or malformed keys. The legacy validator supports `tree_edges` with an empty serialized `path`. Systemic validator failures stop the campaign; SIGINT/SIGTERM cancellation prevents further observations from launching.
+- The complete generated schema, all six production-equivalent end-to-end paths, and fresh-corpus separation passed acceptance.
 
-## Nearest-terminal state
+## Fresh owner-authorized confirmatory campaign
 
-The starting working tree already contains `Repeated` and `MultiSource` selectors. The legacy repeated implementation invokes one weighted tree search per candidate terminal. The multi-source implementation performs one Dijkstra traversal rooted at all current tree vertices and applies the existing coordinate-and-index tie key.
+- Exact fingerprint: `7c5709055610849860d4c70f22ba2275b7b503163af6a0d3d711453767e94eb6`.
+- Dataset seed `2026120507`; 60 fresh layouts; 600 E1 and 1,200 E2 observations.
+- Live owner authorization was created and successfully verified against the exact fingerprint.
+- Execution ran from `2026-12-05T09:19:11Z` to `2026-12-05T09:52:51Z` (2,020 seconds).
+- The final ledger reconciles all 1,800 schedule entries and attempt outputs exactly once: 1,710 `COMPLETED_COMPLETE`, 90 `COMPLETED_INCOMPLETE`, zero infrastructure errors, validator errors, timeouts, interruptions, or missing outputs.
+- All 1,800 outputs passed independent semantic validation. Protected runner, validator, and executable fingerprints matched during campaign verification.
+- Full regression after the process-control test race fix: 32 C++ groups and 73 Python tests passed, with 2 optional skips. ASan/UBSan passed 32 C++ groups.
 
-## Completed during feedback cycle
+## Confirmatory findings and boundaries
 
-- Added 200-case full-route repeated/multisource differential coverage.
-- Paired 6-layout repeated/multisource benchmark evidence is recorded in `build/phase-b/`.
-- Added opt-in capacity-mode Dijkstra routing, capacity/direction/VIA configuration, independent validator, exact bounded oracle, and known fixtures.
-- Phase D was intentionally not implemented.
+- E1: multisource expanded 28,235 nodes versus 45,170 for repeated (37.5% fewer) and averaged 4.35 versus 5.85 searches per observation. Both selectors completed 285/300 routes and produced equal wirelength, VIA count, and weighted objective across all 285 paired complete outcomes. The absolute runtime difference is small.
+- E2: D0-D3 each completed 285/300 routes with zero overflow. All complete routes had identical mean wirelength (9.228), VIA count (1.053), and static objective (23.772). D1/D2 added reroute/search work and runtime without changing completion or quality; D3 showed no observed benefit.
+- Every one of the 60 layouts has exactly one net. Thus E2 does not test inter-net contention and cannot support broad negotiated-congestion claims. The observed zero overflow is not a multi-net congestion result.
+- Grid sizes cover only 20-126 vertices and are synthetic. No industrial scalability or router-comparability conclusion is supported.
+- Corpus feasibility remains `UNKNOWN_FEASIBILITY`; there is no mathematical infeasibility proof or global-optimality claim.
+- Paired uncertainty intervals resample layouts (10,000 bootstrap replicates); five repetitions are averaged within each layout, never counted as independent layouts. Intervals are descriptive and unadjusted for multiple comparisons.
 
-## Independent Phase C audit
+Operational Phase E acceptance is PASS. E1 is accepted only within its synthetic single-net scope. Broad E2 negotiated-congestion acceptance is LIMITED/NO-GO. Phase F/G is not ready for broad congestion or industrial-router claims pending a separately designed and reviewed multi-net confirmatory study.
 
-- Phase B raw means were recomputed: 36.833 repeated vs 30.167 multisource total nodes, 18.099% reduction.
-- Found and repaired transactional usage, planar canonicalization, foreign-terminal, strict-config, and validator defects.
-- 44 Python/C++ tests passed with 2 optional skips.
-- ASan/UBSan, CLI smoke, and evidence verification passed.
-- Independent verdict: GO WITH EXPLICIT LIMITATIONS; production Phase D not authorized.
+See [PHASE_E_CONFIRMATORY_RESULTS.md](./PHASE_E_CONFIRMATORY_RESULTS.md), [PHASE_E_FINAL_ACCEPTANCE_MATRIX.json](./PHASE_E_FINAL_ACCEPTANCE_MATRIX.json), and [EVIDENCE_REGISTER.md](./EVIDENCE_REGISTER.md).
 
-## Phase D implementation state
+## Supplementary multi-net corpus state
 
-- D0-D3 variants are implemented behind `--congestion`.
-- D1 uses present congestion; D2 adds bounded persistent history; D3 selectively reroutes conflict nets.
-- Transaction snapshots and rollback are in `src/NegotiatedRouting.hpp`.
-- 31 C++ groups and 49 Python tests passed in the latest full gate; 2 Plotly tests remained optional skips.
-- ASan/UBSan passed 31 C++ groups.
-- CLI smoke passed 24 routing cases and 30 observations after rebuilding.
-- Bounded screening: 3 fixtures x 4 variants, 12 observations. No superiority claim.
+The failed 48-layout campaign `57754...` is preserved as aborted diagnostic evidence. The replacement campaign `674e2ef65791b274d9ea1fd94de8cd1485f5e6c95ed3f46ef13ad07c7ebf3866` completed 960 observations with 780 complete and 180 incomplete outcomes. It has 48 parser-compatible layouts, 36 witnesses, 6 infeasible controls, and 6 unknown cases.
 
-## Independent Phase D and Phase E preflight
+Primary certified-feasible completion was 100% for D0-D3; layout-bootstrap paired effects were zero for D1-D0, D2-D1, and D3-D2. D1/D2 approximately doubled node expansion and rerouted without quality benefit; D3 matched D0 work on feasible layouts. Unknown layouts reached 50% empirical completion; certified infeasible layouts remained incomplete.
 
-- Independent Phase D audit repaired reroute-counter, D2 history-overflow, oscillation-signature, trace, and runtime-budget issues.
-- Independent GO WITH LIMITATIONS; 32 C++ groups and 49 Python tests passed after repair, 2 optional skips.
-- Development screening recomputation shows 12 observations, 3 unique fixtures, 4 variants.
-- Phase E infrastructure has a development-only runner and 4 toy observations. Full scored execution remains NO-GO.
+This supports a rigorously negative/conservative multi-net finding and does not establish congestion-method superiority. No additional campaign is required. Phase F/G engineering and portfolio completion may proceed without broad congestion claims.
 
-## Phase E campaign freeze
+## Engineering closure state
 
-- Final 60-layout held-out synthetic corpus created under `benchmarks/phase_e/heldout/`.
-- Final schedule: 600 E1 + 1,200 E2 = 1,800 observations.
-- Scored ledger reconciled exactly: 1,800 PENDING, zero attempts, zero outputs.
-- Campaign fingerprint: `d40a8fabe903c10110a2765d7eb779664695a83b8ee5e5d23485b594a1fe80a2`.
-- Scored execution remains NO-GO and no live authorization exists.
+README, visualization, architecture/algorithm/reproduction docs, technical report, portfolio guide, changelog, release checklist, and local CI targets are prepared. The implementation behavior remains unchanged except the runner's systemic failure fail-fast and documented parser coverage. Historical campaign artifacts remain preserved.
 
-## Phase E final preflight state
+## Phase H independent release audit
 
-- 57 Python/C++ tests pass in the final suite, with 32 C++ and 53? Wait reported final 57 Python: total 57 Python/C++? Text: 32 C++ groups plus 57 Python tests; 2 optional skips.
-- Process groups, locking, resume, independent validation, and atomic ledger controls are implemented and tested.
-- 4 toy observations ran end-to-end: 3 independently validated complete; 1 blocked control independently classified incomplete.
-- Proposed confirmatory schedule: 60 layouts, 1,800 observations.
-- Scored execution remains NO-GO; no held-out ledger or authorization exists.
-
-## Remaining limitations
-
-- Capacity configuration remains whitespace-key/value rather than JSON.
-- The exact oracle is bounded to one-net tiny layouts.
-- Randomized scale testing and public benchmark adaptation remain future work.
-- Multi-source runtime measurements show work reduction but only a very small wall-time mean difference.
+Final independent verification passed with one blocking defect set repaired: `make clean`, legacy validator CLI syntax, and process-control test timing. Clean build, 82 Python tests, 32 C++ groups, 32 sanitizer groups, `make ci`, CLI smoke, clean-source reproduction, campaign verification, visualization, and documentation-link checks pass. No license was selected and hosted CI was not executed. The project is ready for owner-approved release with documented limitations.

@@ -1,20 +1,87 @@
 {
-  "campaign_reconciles": "PASS",
-  "e1_legacy_infrastructure": "PASS",
-  "e2_negotiated_infrastructure": "PASS",
-  "e3_embedded_scalability": "PASS_DEVELOPMENT_SCOPE",
-  "e4_exact_scope": "PARTIAL_UNKNOWN_FEASIBILITY",
-  "sigint_router_recovery": "PASS_REAL_PROCESS",
-  "sigkill_resume_recovery": "PASS_REAL_PROCESS",
-  "lock_resume": "PASS_SINGLE_WORKER",
-  "authorization_disposable": "PASS",
-  "live_authorization": "NOT_CREATED",
-  "analysis_known_answer": "PASS",
-  "full_regression": "PASS_32_CPP_64_PYTHON_2_SKIP",
-  "sanitizer": "PASS",
-  "historical_evidence": "PASS",
-  "all_pending_scored_ledger": "PASS",
-  "public_benchmark": "EXCLUDED_SYNTHETIC_ONLY",
-  "technical_readiness": "GO_WITH_LIMITATIONS",
-  "execution_authorization": "NOT_AUTHORIZED"
+  "phase": "E",
+  "campaign_fingerprint": "7c5709055610849860d4c70f22ba2275b7b503163af6a0d3d711453767e94eb6",
+  "multi_net_supplement": {
+    "campaign_fingerprint": "674e2ef65791b274d9ea1fd94de8cd1485f5e6c95ed3f46ef13ad07c7ebf3866",
+    "execution_status": "COMPLETED",
+    "scheduled_attempted_outputs": 960,
+    "ledger_status_counts": {"COMPLETED_COMPLETE": 780, "COMPLETED_INCOMPLETE": 180},
+    "certified_feasible_primary": {"d0": 1.0, "d1": 1.0, "d2": 1.0, "d3": 1.0},
+    "paired_effects": "zero for D1-D0, D2-D1, and D3-D2",
+    "scientific_verdict": "SUPPORTED_NEGATIVE_NO_BENEFIT_FINDING",
+    "aborted_first_multi_net_campaign": "PRESERVED_SEPARATE_57754..."
+  },
+  "authorization": {
+    "status": "VERIFIED",
+    "mode": "live-owner-authorized",
+    "artifact": "build/phase-e-candidate-20261205/owner-authorization.json",
+    "verification_command": "python3 benchmarks/scored_authorization.py verify --campaign docs/upgrade/evidence/phase-e-candidate-20261205/campaign.json --authorization build/phase-e-candidate-20261205/owner-authorization.json"
+  },
+  "technical_acceptance": {
+    "physical_validator_full_configuration_schema": "PASS",
+    "legacy_validator_tree_edges_serialization": "PASS",
+    "systemic_validator_failure_stops_campaign": "PASS",
+    "sigint_sigterm_cancel_active_process_and_prevent_next_launch": "PASS",
+    "six_production_equivalent_variant_paths": "PASS",
+    "fresh_corpus_distinct_from_aborted_and_development_corpora": "PASS",
+    "frozen_schedule_and_fingerprint": "PASS",
+    "campaign_verifier": "PASS_COMPLETED",
+    "independent_output_validation": "PASS_1800_VALID_ZERO_SEMANTIC_ERRORS",
+    "full_regression": "PASS_32_CPP_73_PYTHON_2_OPTIONAL_SKIPS",
+    "sanitizer": "PASS_32_CPP_GROUPS"
+  },
+  "aborted_campaign": {
+    "fingerprint": "530ad38553d0988a9231e3d562f4d99068f45ca4703a23a7d8647eeeb15b4958",
+    "classification": "ABORTED_VALIDATION_INTEGRATION_FAILURE",
+    "original_attempts_preserved": 941,
+    "original_ledger_classifications_preserved": {
+      "VALIDATION_ERROR": 939,
+      "INTERRUPTED": 2,
+      "PENDING": 859,
+      "RUNNING": 0
+    },
+    "offline_revalidation": {
+      "E1_complete_structurally_valid_outputs": 320,
+      "E2_complete_zero_overflow_outputs": 621,
+      "historical_interrupted_outputs_included_in_E2_revalidation": 2
+    },
+    "resumable": false
+  },
+  "scored_execution": {
+    "status": "COMPLETED",
+    "dataset_seed": 2026120507,
+    "layouts": 60,
+    "scheduled_observations": 1800,
+    "attempts": 1800,
+    "route_outputs": 1800,
+    "attempts_per_observation": 1,
+    "ledger_statuses": {
+      "COMPLETED_COMPLETE": 1710,
+      "COMPLETED_INCOMPLETE": 90
+    },
+    "infrastructure_errors": 0,
+    "timeouts": 0,
+    "interruptions": 0,
+    "missing_outputs": 0,
+    "validator_errors": 0,
+    "complete_zero_overflow_rate_per_E2_variant": "285/300"
+  },
+  "analysis": {
+    "primary_analysis_completed": true,
+    "layout_level_pairing": true,
+    "bootstrap_replicates": 10000,
+    "bootstrap_resampling_unit": "layout",
+    "multiple_comparison_adjustment": false,
+    "one_net_per_layout": true,
+    "inter_net_congestion_conclusion": "NOT_SUPPORTED"
+  },
+  "final_verdict": {
+    "operational_campaign_acceptance": "PASS",
+    "E1_selector_comparison": "SUPPORTED_WITH_SYNTHETIC_SINGLE_NET_SCOPE",
+    "E2_negotiated_congestion_comparison": "LIMITED_NO_GO_FOR_INTER_NET_CONGESTION_CLAIMS",
+    "phase_F_G_readiness": "NOT_READY_FOR_BROAD_CONGESTION_OR_INDUSTRIAL_ROUTER_CLAIMS"
+  },
+  "primary_results": "docs/upgrade/PHASE_E_CONFIRMATORY_RESULTS.md",
+  "execution_summary": "docs/upgrade/evidence/phase-e-candidate-20261205/execution-summary.json",
+  "analysis_directory": "benchmarks/phase_e/candidate_20261205/analysis/"
 }

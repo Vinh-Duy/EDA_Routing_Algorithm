@@ -1,8 +1,10 @@
 # Phase E — Frozen Campaign Report
 
-## Status
+> **Status update:** this report records the original freeze of campaign `530ad38553d0988a9231e3d562f4d99068f45ca4703a23a7d8647eeeb15b4958`. That campaign later aborted and must not be resumed. A separate fresh campaign, fingerprint `7c5709055610849860d4c70f22ba2275b7b503163af6a0d3d711453767e94eb6`, was owner-authorized and completed; see [PHASE_E_CONFIRMATORY_RESULTS.md](./PHASE_E_CONFIRMATORY_RESULTS.md).
 
-The synthetic campaign is frozen and verified. Live scored execution remains NO-GO and no held-out observation has been executed.
+## Status at original freeze (historical)
+
+At this report's original freeze, the synthetic campaign was verified with 1,800 PENDING observations and no attempts or route outputs. This is the authorization-time snapshot, not the final ledger state.
 
 ## Exact campaign
 
@@ -20,7 +22,7 @@ The synthetic campaign is frozen and verified. Live scored execution remains NO-
 
 ## Provenance
 
-The campaign fingerprint is `d40a8fabe903c10110a2765d7eb779664695a83b8ee5e5d23485b594a1fe80a2`. It is verifiable with `python3 benchmarks/verify_phase_e_campaign.py`. The ledger contains exactly 1,800 PENDING observations, no attempts, and no route outputs.
+The original campaign fingerprint is `530ad38553d0988a9231e3d562f4d99068f45ca4703a23a7d8647eeeb15b4958`. Its initial all-PENDING state is preserved in the original freeze evidence. Its live execution later failed on validator/config integration and it is not resumable.
 
 ## Pilot estimate
 
