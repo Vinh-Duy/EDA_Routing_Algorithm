@@ -1,0 +1,44 @@
+{
+  "campaign_fingerprint": "674e2ef65791b274d9ea1fd94de8cd1485f5e6c95ed3f46ef13ad07c7ebf3866",
+  "authorization": "VERIFIED_LIVE_OWNER_AUTHORIZATION",
+  "execution_status": "COMPLETED",
+  "scheduled_observations": 960,
+  "attempted_observations": 960,
+  "route_output_files": 960,
+  "ledger_status_counts": {
+    "COMPLETED_COMPLETE": 780,
+    "COMPLETED_INCOMPLETE": 180,
+    "COMPLETED_OVERFLOW": 0,
+    "TIMEOUT": 0,
+    "PROCESS_ERROR": 0,
+    "VALIDATION_ERROR": 0,
+    "INFRASTRUCTURE_ERROR": 0,
+    "INTERRUPTED": 0,
+    "MISSING_OUTPUT": 0,
+    "INVALID_RESULT": 0,
+    "PENDING": 0,
+    "RUNNING": 0
+  },
+  "independent_validation": {
+    "eligible": 960,
+    "completed_complete_valid": 780,
+    "legitimate_incomplete_valid_outputs": 180,
+    "semantic_validation_errors": 0
+  },
+  "operational_execution_acceptance": "PASS",
+  "independent_route_validity_acceptance": "PASS",
+  "certified_feasible_primary_rate": {"d0": 1.0, "d1": 1.0, "d2": 1.0, "d3": 1.0},
+  "primary_contrasts": {
+    "d1_minus_d0": {"absolute": 0.0, "ci95": [0.0, 0.0]},
+    "d2_minus_d1": {"absolute": 0.0, "ci95": [0.0, 0.0]},
+    "d3_minus_d2": {"absolute": 0.0, "ci95": [0.0, 0.0]}
+  },
+  "certified_infeasible": {"complete_zero_overflow": 0.0, "heuristic_failure_only": true},
+  "unknown_feasibility": {"complete_zero_overflow": 0.5, "interpretation": "descriptive only"},
+  "all_layout_empirical_rate": {"d0": 0.8125, "d1": 0.8125, "d2": 0.8125, "d3": 0.8125},
+  "main_supported_conclusion": "No routing-feasibility or route-quality benefit was observed under inter-net contention; D1/D2 added reroute work and D1/D2/D3 had no zero-overflow benefit over D0 in the primary population.",
+  "previous_completed_campaign": "PRESERVED_7c5709055610849860d4c70f22ba2275b7b503163af6a0d3d711453767e94eb6",
+  "aborted_campaigns": ["PRESERVED_57754ddb56e3d39946a133bfbebaafd1bdd19c4bac4807eb796271abe41de4f6"],
+  "phase_e_verdict": "SUPPORTED_NEGATIVE_MULTI_NET_FINDING_OPERATIONALLY_COMPLETE",
+  "next_readiness": "Combined Phase F/G engineering and portfolio completion; no additional routing algorithms or campaigns"
+}

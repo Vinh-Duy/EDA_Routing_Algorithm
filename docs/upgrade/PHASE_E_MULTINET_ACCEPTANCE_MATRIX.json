@@ -1,0 +1,88 @@
+{
+  "phase": "E-MULTINET-SUPPLEMENTARY-CORPUS-REPAIR",
+  "failed_campaign_fingerprint": "57754ddb56e3d39946a133bfbebaafd1bdd19c4bac4807eb796271abe41de4f6",
+  "replacement_campaign_fingerprint": "674e2ef65791b274d9ea1fd94de8cd1485f5e6c95ed3f46ef13ad07c7ebf3866",
+  "replacement_seed": 2026121208,
+  "campaign_fingerprint": "674e2ef65791b274d9ea1fd94de8cd1485f5e6c95ed3f46ef13ad07c7ebf3866",
+  "parent_campaign_fingerprint": "7c5709055610849860d4c70f22ba2275b7b503163af6a0d3d711453767e94eb6",
+  "scoped_execution": "REPLACEMENT_COMPLETED_960_OF_960",
+  "execution_status": "COMPLETED",
+  "ledger_status_counts": {"COMPLETED_COMPLETE": 780, "COMPLETED_INCOMPLETE": 180},
+  "workload": {
+    "unique_layouts": 48,
+    "variants": ["d0", "d1", "d2", "d3"],
+    "repetitions": 5,
+    "scheduled_observations": 960,
+    "allocation": {
+      "low_feasible": 12,
+      "feasible_competing": 12,
+      "feasible_high_contention": 12,
+      "infeasible_control": 6,
+      "unknown_stress": 6
+    }
+  },
+  "root_cause": {
+    "completed_campaign_net_count_limit": "EXCLUSIVE_SINGLE_NET_LAYOUTS",
+    "missing_checks": [
+      "manifest minimum distinct net count",
+      "layout parser net-ID population check",
+      "independent held-out corpus net-count invariant",
+      "preflight contention/overlap acceptance",
+      "feasibility witness and certificate denominators",
+      "duplicate identity policy for multi-net layouts"
+    ]
+  },
+  "feasibility": {
+    "certified_feasible": 36,
+    "witnesses_validated_by_independent_physical_validator": 36,
+    "certified_infeasible": 6,
+    "unknown_feasibility": 6
+  },
+  "net_count_distribution": {"2": 7, "3": 17, "4": 18, "5": 4, "6": 2},
+  "technical_acceptance": {
+    "generator_and_schema": "PASS",
+    "independent_duplicate_policy": "PASS",
+    "minimum_two_distinct_nets": "PASS",
+    "physical_validator_witness_acceptance": "PASS",
+    "infeasible_structural_certificate": "PASS",
+    "unknown_feasibility_labels": "PASS",
+    "scheduled_observation_count": "PASS_960",
+    "ledger_all_pending_zero_attempts": "PASS",
+    "fresh_authorization_present": "NO_NOT_CREATED",
+    "held_out_production_execution": "NONE"
+  },
+  "development_pilots": {
+    "layouts": 10,
+    "observations": 40,
+    "complete_zero_overflow_d0": "8/10",
+    "complete_zero_overflow_d1": "8/10",
+    "complete_zero_overflow_d2": "8/10",
+    "complete_zero_overflow_d3": "8/10",
+    "mean_nodes_by_variant": {"d0": 276.7, "d1": 560.7, "d2": 560.7, "d3": 287.3},
+    "mean_production_runtime_ms_by_variant": {"d0": 1.641, "d1": 2.843, "d2": 2.559, "d3": 1.403},
+    "scope": "DEVELOPMENT_ONLY_NOT_HELD_OUT_SCORED_EVIDENCE"
+  },
+  "regression": {
+    "make_test_cpp_groups": 32,
+    "make_test_python_tests": 73,
+    "optional_skips": 2,
+    "sanitizer_cpp_groups": 32,
+    "status": "PASS"
+  },
+  "primary_endpoint": "independently_validated_complete_zero_overflow_rate_on_36_certified_feasible_layouts",
+  "secondary_endpoints": ["all_layout_success", "overflow", "unrouted_nets", "wirelength", "VIA_count", "objective", "reroutes", "nodes", "searches", "iterations", "runtime", "termination_reason"],
+  "statistical_unit": "layout",
+  "confirmation_contrasts": ["D1-D0", "D2-D1", "D3-D2"],
+  "estimated_execution_requirements": {
+    "development_observation_wall_median_order": "around 10 ms including process launch",
+    "conservative_previous_pipeline_extrapolation_seconds": "900-1200",
+    "basis": "fresh completed 1,800-observation Phase E took 2020 seconds; not used as a promise"
+  },
+  "final_verdict": "SUPPORTED_NEGATIVE_MULTI_NET_FINDING_PHASE_E_CLOSED",
+  "preservation": {
+    "completed_phase_e_campaign": "PRESENT",
+    "aborted_campaign": "PRESENT_NOT_RESUMABLE",
+    "existing_user_modifications": "PRESERVED",
+    "held_out_layout_execution": "NONE"
+  }
+}
