@@ -1,0 +1,391 @@
+{
+  "frozen_config_count": 60,
+  "frozen_configs": [
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_01.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_02.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_03.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_04.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_05.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_06.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_07.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_08.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_09.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_10.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_11.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/certified_12.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_01.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_02.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_03.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_04.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_05.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_06.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_07.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_08.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_09.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_10.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_11.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/controls_12.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_01.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_02.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_03.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_04.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_05.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_06.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_07.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_08.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_09.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_10.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_11.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/dense_12.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_01.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_02.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_03.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_04.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_05.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_06.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_07.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_08.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_09.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_10.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_11.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/multilayer_12.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_01.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_02.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_03.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_04.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_05.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_06.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_07.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_08.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_09.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_10.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_11.cfg"
+    },
+    {
+      "congestion_variant": "d0",
+      "mode": "hard",
+      "parsed": true,
+      "path": "benchmarks/phase_e/heldout/configs/sparse_12.cfg"
+    }
+  ],
+  "supported_keys": {
+    "BLOCKED": "blocked vertex",
+    "CONGESTION_ALPHA": "present congestion coefficient",
+    "CONGESTION_BETA": "history congestion coefficient",
+    "CONGESTION_MAX_ITERATIONS": "termination budget",
+    "CONGESTION_NET_ORDER": "numeric/reverse",
+    "CONGESTION_RUNTIME_MS": "runtime budget",
+    "CONGESTION_SELECTIVE_LIMIT": "D3 reroute limit",
+    "CONGESTION_VARIANT": "search variant d0-d3",
+    "DEFAULT_CAPACITY": "resource capacity fallback",
+    "DIRECTION": "mandatory per layer",
+    "EDGE": "explicit resource capacity",
+    "LAYERS": "mandatory",
+    "MODE": "hard or soft",
+    "NONPREFERRED_PENALTY": "static directional penalty",
+    "PLANAR_HORIZONTAL_COST": "static planar cost",
+    "PLANAR_VERTICAL_COST": "static planar cost",
+    "SOFT_OVERFLOW_PENALTY": "soft overflow objective",
+    "VIA_COST": "static via cost"
+  },
+  "variant_contract": {
+    "d0": "D0 static baseline",
+    "d1": "present congestion",
+    "d2": "present plus bounded history",
+    "d3": "selective reroute"
+  }
+}

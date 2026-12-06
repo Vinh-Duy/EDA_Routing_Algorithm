@@ -1,0 +1,3238 @@
+{
+  "counts": {
+    "PROCESS_2: {\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost": 10,
+    "PROCESS_2: {\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"v": 10,
+    "PROCESS_2: {\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost": 10,
+    "PROCESS_2: {\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost": 10,
+    "PROCESS_2: {\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost": 10,
+    "PROCESS_2: {\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"v": 10,
+    "PROCESS_2: {\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost": 10,
+    "PROCESS_2: {\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"": 10,
+    "PROCESS_2: {\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"v": 10,
+    "PROCESS_2: {\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\"": 10,
+    "PROCESS_2: {\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"v": 10,
+    "PROCESS_2: {\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"v": 10,
+    "PROCESS_2: {\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\"": 10,
+    "PROCESS_2: {\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"v": 10,
+    "PROCESS_2: {\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\"": 10
+  },
+  "rows": [
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net1: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_01-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net2: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_02-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net3: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_03-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net4: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_04-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net5: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_05-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net6: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_06-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net7: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_07-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net8: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_08-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net9: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_09-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net10: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_10-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net11: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_11-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net12: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-certified_12-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net13: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_01-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net14: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_02-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net15: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_03-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net16: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_04-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net17: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_05-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net18: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_06-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net19: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_07-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net20: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_08-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net21: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_09-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net22: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_10-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net23: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_11-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net24: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-sparse_12-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net25: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_01-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net26: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_02-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net27: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_03-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net28: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_04-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net29: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_05-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net30: empty route\", \"metric mismatch wirelength\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_06-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net31: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_07-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-repeated-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-repeated-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-repeated-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-repeated-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-repeated-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-multisource-r1",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-multisource-r2",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-multisource-r3",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-multisource-r4",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    },
+    {
+      "attempt": 1,
+      "direct_validator_exit": 2,
+      "direct_validator_output": "{\"errors\": [\"Net32: empty route\", \"metric mismatch wirelength\", \"metric mismatch via_count\", \"metric mismatch weighted_cost\"], \"metrics\": {\"unrouted_nets\": 0, \"via_count\": 0, \"weighted_cost\": 0, \"wirelength\": 0}, \"success\": false}",
+      "experiment": "E1",
+      "observation_id": "E1-dense_08-multisource-r5",
+      "original_validation_status": "VALIDATION_ERROR",
+      "output_available": true,
+      "process_exit": 0
+    }
+  ]
+}

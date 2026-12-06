@@ -1,0 +1,17 @@
+{
+  "analysis_version": "phase-e-analysis-v1",
+  "campaign_fingerprint": "c4d37de71d81ee0588447c45fc313e925ff9c45417d5a7a22f173d3c41f3febd",
+  "dataset_manifest": "benchmarks/phase_e/heldout/dataset-manifest.json",
+  "dataset_manifest_sha256": "83d3f71ce7d04498ac7e9a309de8d94ef807a221c64aed396b5af7c51f1c83f9",
+  "executable_sha256": "39091e1becb2a864ca6b525f3d23bc82f10e41f6a8f01c9bef4a43d3880f101d",
+  "expected_observations": 1800,
+  "ledger": "benchmarks/phase_e/heldout/scored-ledger.json",
+  "ledger_sha256": "b38369e92fa37c414a89a3cdadeb63204c1f1c6e71adadb266e144d8cc3633d8",
+  "legacy_validator_sha256": "7104cb23ee734ad4b8517a38a8cea6013d6eb3500af229923812e0e8add3ea9e",
+  "physical_validator_sha256": "7f00e2bae1c65ec4330fec70773864e1b341d113dc22524a962167eec2069031",
+  "protocol_version": "phase-e-v1",
+  "runner_sha256": "4a4aa1fefb40a6cb2a7540b0a2d482d69e4748d9286cfca32725bce5850ba532",
+  "schedule": "benchmarks/phase_e/heldout/observation-schedule.json",
+  "schedule_sha256": "e2ae0003b11e8b3ea6b97e5975956c45aac27c3296eb0b020487d60498df68b0",
+  "source_snapshot": "70c9875b7955c0fe20ad15dcf76a635daf46031cfa47e9a6f841e7017f750602"
+}

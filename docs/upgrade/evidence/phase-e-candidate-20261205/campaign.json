@@ -1,0 +1,19 @@
+{
+  "analysis_version": "phase-e-analysis-v1",
+  "campaign_classification": "CANDIDATE_NOT_AUTHORIZED",
+  "campaign_fingerprint": "7c5709055610849860d4c70f22ba2275b7b503163af6a0d3d711453767e94eb6",
+  "dataset_manifest": "benchmarks/phase_e/candidate_20261205/dataset-manifest.json",
+  "dataset_manifest_sha256": "5c9c40ab1f36da01a830244931c3559b52cd18ec33cfa83c80a5b93ef5f2b67d",
+  "executable_sha256": "39091e1becb2a864ca6b525f3d23bc82f10e41f6a8f01c9bef4a43d3880f101d",
+  "expected_observations": 1800,
+  "ledger": "benchmarks/phase_e/candidate_20261205/scored-ledger.json",
+  "ledger_sha256": "ddabba47283482617290b925146217d1680c95bd6a0e443b0ef150069f857819",
+  "legacy_validator_sha256": "9e4cf36938442cd7a463192f7bb26646d637ab61a7612db9023b9191a6eab51c",
+  "parent_aborted_campaign": "530ad38553d0988a9231e3d562f4d99068f45ca4703a23a7d8647eeeb15b4958",
+  "physical_validator_sha256": "04bf4953bfcfce35c5359576fab0278abcc5ac2e28ccf4537c95e084dbe5bcd3",
+  "protocol_version": "phase-e-v1",
+  "runner_sha256": "bf9044193abe6b63f2ad50a5da6ede85bee124fe66f4f5b6e386d3258ac45ebc",
+  "schedule": "benchmarks/phase_e/candidate_20261205/observation-schedule.json",
+  "schedule_sha256": "e8210ed9dfd2317e3871aa4e34687e7e76b2dd213b28e9c8c82d0dfeb4bb8d5f",
+  "source_snapshot": "70c9875b7955c0fe20ad15dcf76a635daf46031cfa47e9a6f841e7017f750602"
+}

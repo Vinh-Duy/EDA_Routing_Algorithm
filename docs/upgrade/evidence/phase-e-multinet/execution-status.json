@@ -1,0 +1,30 @@
+{
+  "campaign_fingerprint": "57754ddb56e3d39946a133bfbebaafd1bdd19c4bac4807eb796271abe41de4f6",
+  "authorization_verified": true,
+  "authorization_artifact": "build/phase-e-multinet/owner-authorization.json",
+  "execution_status": "STOPPED_MANDATORY_BLOCKER",
+  "start_time": "2026-12-05T18:26:04.395048+07:00",
+  "stop_time": "2026-12-05T18:30:43.518376+07:00",
+  "wall_clock_seconds": 279.123328,
+  "scheduled_observations": 960,
+  "attempted_observations": 909,
+  "route_output_files": 889,
+  "status_counts": {
+    "COMPLETED_COMPLETE": 760,
+    "COMPLETED_INCOMPLETE": 128,
+    "INTERRUPTED": 1,
+    "PENDING": 51,
+    "PROCESS_ERROR": 20
+  },
+  "blocker": {
+    "layout": "benchmarks/phase_e_multinet/layouts/infeasible_control_05.txt",
+    "case_id": "infeasible_control_05",
+    "failure": "Layout needs at least one complete source/target pair",
+    "affected_observations": 20,
+    "root_cause": "Generated layout contains S1 but no T1 and has overlapping/degenerated terminal serialization.",
+    "action": "STOPPED_BEFORE_RESUME_PENDING_CORPUS_FREEZE_CORRECTION_AND_FRESH_AUTHORIZATION"
+  },
+  "processes_remaining": false,
+  "confirmatory_analysis_status": "NOT_PERFORMED_PARTIAL_LEDGER_NOT_CONFIRMATORY",
+  "previous_campaigns_mixed": false
+}

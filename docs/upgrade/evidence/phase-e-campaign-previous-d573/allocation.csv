@@ -1,0 +1,5 @@
+experiment,family,unique_layouts,variants,repetitions,observations,purpose
+E1,legacy,60,2,5,600,nearest-terminal optimization
+E2,physical,60,4,5,1200,negotiated congestion
+E3,scalability,0,0,0,0,covered by E1/E2 strata
+E4,exact,12,0,0,0,certification witnesses; no separate scored observations

@@ -1,0 +1,11 @@
+{
+  "attempts": 0,
+  "campaign_fingerprint": "7c5709055610849860d4c70f22ba2275b7b503163af6a0d3d711453767e94eb6",
+  "live_authorization": false,
+  "observations": 1800,
+  "route_outputs": 0,
+  "seed": 2026120507,
+  "statuses": {
+    "PENDING": 1800
+  }
+}

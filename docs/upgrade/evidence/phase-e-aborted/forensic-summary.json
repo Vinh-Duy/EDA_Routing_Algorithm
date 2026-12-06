@@ -1,0 +1,11 @@
+{
+  "attempt_artifacts": 941,
+  "campaign_fingerprint": "530ad38553d0988a9231e3d562f4d99068f45ca4703a23a7d8647eeeb15b4958",
+  "classification": "ABORTED_VALIDATION_INTEGRATION_FAILURE",
+  "do_not_resume": true,
+  "ledger_status_counts": {
+    "INTERRUPTED": 2,
+    "PENDING": 859,
+    "VALIDATION_ERROR": 939
+  }
+}

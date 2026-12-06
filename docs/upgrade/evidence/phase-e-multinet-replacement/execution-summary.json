@@ -1,0 +1,18 @@
+{
+  "fingerprint": "674e2ef65791b274d9ea1fd94de8cd1485f5e6c95ed3f46ef13ad07c7ebf3866",
+  "authorization_verified": true,
+  "start_time": "2026-12-05T19:21:35.851709+07:00",
+  "end_time": "2026-12-05T19:35:24.598076+07:00",
+  "wall_clock_seconds": 828.746367,
+  "scheduled": 960,
+  "attempts": 960,
+  "route_outputs": 960,
+  "ledger_status_counts": {"COMPLETED_COMPLETE": 780, "COMPLETED_INCOMPLETE": 180},
+  "timeouts": 0,
+  "process_errors": 0,
+  "infrastructure_errors": 0,
+  "validator_errors": 0,
+  "pending": 0,
+  "running": 0,
+  "independent_validation": {"valid_complete": 780, "legitimate_incomplete": 180, "semantic_errors": 0}
+}

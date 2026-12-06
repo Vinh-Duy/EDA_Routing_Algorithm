@@ -1,0 +1,613 @@
+{
+  "families": {
+    "certified": 12,
+    "controls": 12,
+    "dense": 12,
+    "multilayer": 12,
+    "sparse": 12
+  },
+  "layouts": [
+    {
+      "case_id": "certified_01",
+      "config": "benchmarks/phase_e/heldout/configs/certified_01.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_01.txt",
+      "layout_sha256": "58e36f74b42863df16ed942092c72dd90908244f250a36cc97771d89baea719c",
+      "seed": 2026120400000
+    },
+    {
+      "case_id": "certified_02",
+      "config": "benchmarks/phase_e/heldout/configs/certified_02.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_02.txt",
+      "layout_sha256": "0292b798c9e7316db0b6106f5fb794cd0291463f25378306a8add72b7039ffd4",
+      "seed": 2026120401010
+    },
+    {
+      "case_id": "certified_03",
+      "config": "benchmarks/phase_e/heldout/configs/certified_03.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_03.txt",
+      "layout_sha256": "6fc2b0eeb066be4d4a1c57075d31aca936b03ac8dc683d6dabf159ce73a48eac",
+      "seed": 2026120402020
+    },
+    {
+      "case_id": "certified_04",
+      "config": "benchmarks/phase_e/heldout/configs/certified_04.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_04.txt",
+      "layout_sha256": "d3c116d34c5520a2376876092637544f5fe7c54df2d96fa0369c01fe1ab31ad0",
+      "seed": 2026120403030
+    },
+    {
+      "case_id": "certified_05",
+      "config": "benchmarks/phase_e/heldout/configs/certified_05.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_05.txt",
+      "layout_sha256": "9ebb547e667a29007481f5e1f55158cb6ace7d2dd5a8877ef3f463a9b2bf62ae",
+      "seed": 2026120404040
+    },
+    {
+      "case_id": "certified_06",
+      "config": "benchmarks/phase_e/heldout/configs/certified_06.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_06.txt",
+      "layout_sha256": "5196e6f3b501360d54f529044e1018a8093372617a6111a923c1df2258c1192b",
+      "seed": 2026120405050
+    },
+    {
+      "case_id": "certified_07",
+      "config": "benchmarks/phase_e/heldout/configs/certified_07.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_07.txt",
+      "layout_sha256": "932417a2a10015e9645e78a83a6cf3b26eeceb8e5f10d24ff5617ba923fa18dc",
+      "seed": 2026120406060
+    },
+    {
+      "case_id": "certified_08",
+      "config": "benchmarks/phase_e/heldout/configs/certified_08.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_08.txt",
+      "layout_sha256": "f75c46a4d44712c74e4dc1fe0505d217d81fc11e27ff4d2890bc788ac736d7c4",
+      "seed": 2026120407070
+    },
+    {
+      "case_id": "certified_09",
+      "config": "benchmarks/phase_e/heldout/configs/certified_09.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_09.txt",
+      "layout_sha256": "ad409ff44502723606997306cbed12044976a50ab1d90d13a919f820410f2595",
+      "seed": 2026120408080
+    },
+    {
+      "case_id": "certified_10",
+      "config": "benchmarks/phase_e/heldout/configs/certified_10.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_10.txt",
+      "layout_sha256": "34bf0178d074049447d9b0ab30d7233d716d1a533a55bfc026c9757ce3577ce0",
+      "seed": 2026120409090
+    },
+    {
+      "case_id": "certified_11",
+      "config": "benchmarks/phase_e/heldout/configs/certified_11.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_11.txt",
+      "layout_sha256": "1ebda7246978e1662bd747da06939e2be0d52d3f6a01617567108910ddad55d1",
+      "seed": 2026120410100
+    },
+    {
+      "case_id": "certified_12",
+      "config": "benchmarks/phase_e/heldout/configs/certified_12.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "certified",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/certified_12.txt",
+      "layout_sha256": "6a8f2d5367f5f68fdca16e31161f0972e3373836aa0c741181798c95f6274119",
+      "seed": 2026120411110
+    },
+    {
+      "case_id": "sparse_01",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_01.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_01.txt",
+      "layout_sha256": "2db4e2d84d8e910219f202b1702d7ea2a03a321a2550380230565c2e30faa9e6",
+      "seed": 2026120412108
+    },
+    {
+      "case_id": "sparse_02",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_02.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_02.txt",
+      "layout_sha256": "2654aa910f3f3bf6b1f4ffac5570960df74c76d3e8d315636404b0f313d9e1f9",
+      "seed": 2026120413118
+    },
+    {
+      "case_id": "sparse_03",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_03.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_03.txt",
+      "layout_sha256": "944d72d09d5fc3dbf474a03c8bcd0c2951ebb34d8133f0ab81802b9cc6d820b3",
+      "seed": 2026120414128
+    },
+    {
+      "case_id": "sparse_04",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_04.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_04.txt",
+      "layout_sha256": "616f0a2b08a638c98cfe92b7d5497d7147f918f2766124b1315762b44d7625c4",
+      "seed": 2026120415138
+    },
+    {
+      "case_id": "sparse_05",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_05.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_05.txt",
+      "layout_sha256": "0187d1b2932c5d370d86b3a8fd462e7ec261ae5017c9a01c86db634fada49e39",
+      "seed": 2026120416148
+    },
+    {
+      "case_id": "sparse_06",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_06.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_06.txt",
+      "layout_sha256": "0439dc59d31145d6446f560869a55ae0d3ad8cad807f4967c94f13652303a5b4",
+      "seed": 2026120417158
+    },
+    {
+      "case_id": "sparse_07",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_07.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_07.txt",
+      "layout_sha256": "43004806b24d20d62bb3a48a4d82fa813fcfabcbbc182302eb9b593c7a7d80ce",
+      "seed": 2026120418168
+    },
+    {
+      "case_id": "sparse_08",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_08.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_08.txt",
+      "layout_sha256": "7acdd6a7f38b085bb7e5953b22c72c3ca70e642cca0a95d227da970f8ec1c656",
+      "seed": 2026120419178
+    },
+    {
+      "case_id": "sparse_09",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_09.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_09.txt",
+      "layout_sha256": "b800cb7184651a5a9738638de9ba8891150204f72e7c19cc61a813b27f0744a6",
+      "seed": 2026120420188
+    },
+    {
+      "case_id": "sparse_10",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_10.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_10.txt",
+      "layout_sha256": "5a9e461d3423475d0419f00fa9bbcc293584154616e169baf034b304f9d1d72d",
+      "seed": 2026120421198
+    },
+    {
+      "case_id": "sparse_11",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_11.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_11.txt",
+      "layout_sha256": "557bdfabcc6273c57c30daeba481f9fe1de02b14fd62ec8036f077552984cf1e",
+      "seed": 2026120422208
+    },
+    {
+      "case_id": "sparse_12",
+      "config": "benchmarks/phase_e/heldout/configs/sparse_12.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "sparse",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/sparse_12.txt",
+      "layout_sha256": "c8d36ea1244963e590ae659f42ed0b7402bc609fc0d9869c49e1a71b6bca26a9",
+      "seed": 2026120423218
+    },
+    {
+      "case_id": "dense_01",
+      "config": "benchmarks/phase_e/heldout/configs/dense_01.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_01.txt",
+      "layout_sha256": "8cf4242494529916a2ca08ce9c8cbae622d9adb5882b5b7a4917746557115ce4",
+      "seed": 2026120424216
+    },
+    {
+      "case_id": "dense_02",
+      "config": "benchmarks/phase_e/heldout/configs/dense_02.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_02.txt",
+      "layout_sha256": "5e4461be0a0838f950f6bc731cd17d7d0876da0321d42c0ccfd13a133ae7ddb5",
+      "seed": 2026120425226
+    },
+    {
+      "case_id": "dense_03",
+      "config": "benchmarks/phase_e/heldout/configs/dense_03.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_03.txt",
+      "layout_sha256": "038db99f5ffd0f2521a6d5a288e09f021d19a9053e7f5055579b4fd798c9c4c4",
+      "seed": 2026120426236
+    },
+    {
+      "case_id": "dense_04",
+      "config": "benchmarks/phase_e/heldout/configs/dense_04.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_04.txt",
+      "layout_sha256": "9f6ae84454f4a7ea3974a1677d8ab218b46272031d688def8592d869e41fccef",
+      "seed": 2026120427246
+    },
+    {
+      "case_id": "dense_05",
+      "config": "benchmarks/phase_e/heldout/configs/dense_05.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_05.txt",
+      "layout_sha256": "4a72b3c3892b92bd7926afa07b911d057b05eb9e9c2a429629eae137d2ecd8a6",
+      "seed": 2026120428256
+    },
+    {
+      "case_id": "dense_06",
+      "config": "benchmarks/phase_e/heldout/configs/dense_06.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_06.txt",
+      "layout_sha256": "788ed55c4118a5f98a2ff8773d8424f5d27d5aa7bb144a4cdcd35735704b9578",
+      "seed": 2026120429266
+    },
+    {
+      "case_id": "dense_07",
+      "config": "benchmarks/phase_e/heldout/configs/dense_07.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_07.txt",
+      "layout_sha256": "d783311a0bd4bcf6913042035179f7ed06cf420f054f16e1a34ecdfb73bcd19d",
+      "seed": 2026120430276
+    },
+    {
+      "case_id": "dense_08",
+      "config": "benchmarks/phase_e/heldout/configs/dense_08.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_08.txt",
+      "layout_sha256": "c616527ab747e159b7b12ee2be6765bb5edcd5ac6f4c652b584974217f5c2420",
+      "seed": 2026120431286
+    },
+    {
+      "case_id": "dense_09",
+      "config": "benchmarks/phase_e/heldout/configs/dense_09.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_09.txt",
+      "layout_sha256": "2c801dabb243dc260fb3b0d10ce52cdf8e7a4c0e09da9b63121682a74dcc6daa",
+      "seed": 2026120432296
+    },
+    {
+      "case_id": "dense_10",
+      "config": "benchmarks/phase_e/heldout/configs/dense_10.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_10.txt",
+      "layout_sha256": "49ee20d8778d9125d77f9fbd2bdd0a151da7cce1112f52777f928f1b0174f1e2",
+      "seed": 2026120433306
+    },
+    {
+      "case_id": "dense_11",
+      "config": "benchmarks/phase_e/heldout/configs/dense_11.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_11.txt",
+      "layout_sha256": "3d0dd95e0fd0eb2c000999123027c7be1716dee0fab0a72bfbc035999899816e",
+      "seed": 2026120434316
+    },
+    {
+      "case_id": "dense_12",
+      "config": "benchmarks/phase_e/heldout/configs/dense_12.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "dense",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/dense_12.txt",
+      "layout_sha256": "c1e479493a1e8069448b26fae52f506c776a8baa3e7fbaf5093aead1d30ff602",
+      "seed": 2026120435326
+    },
+    {
+      "case_id": "multilayer_01",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_01.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_01.txt",
+      "layout_sha256": "18bba00f5dbe4b70cb3bc0f62270d6fc5716069ef45886be06aa47e320231cb6",
+      "seed": 2026120436324
+    },
+    {
+      "case_id": "multilayer_02",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_02.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_02.txt",
+      "layout_sha256": "ddfb45f8d3d6f8cbb49efa8aa7f1b45c973d66f1e26e370749eddb475d27c6b7",
+      "seed": 2026120437334
+    },
+    {
+      "case_id": "multilayer_03",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_03.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_03.txt",
+      "layout_sha256": "0da99ef0ca40f188a3aca275fec12e25cc3258ab666ec564e67bb12d82533857",
+      "seed": 2026120438344
+    },
+    {
+      "case_id": "multilayer_04",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_04.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_04.txt",
+      "layout_sha256": "84d48f9ee7c030e8cf7219cd218fad35e045b3b0c8e8864240393b19598614ee",
+      "seed": 2026120439354
+    },
+    {
+      "case_id": "multilayer_05",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_05.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_05.txt",
+      "layout_sha256": "f44f2428d8c22c3e51eb27f42238c742bc535e69ca20e937099cc7c2a6a45934",
+      "seed": 2026120440364
+    },
+    {
+      "case_id": "multilayer_06",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_06.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_06.txt",
+      "layout_sha256": "c957d1e06cf7a321d23513efd5265fe2060fb4ad400bb9fc370b4468e5942330",
+      "seed": 2026120441374
+    },
+    {
+      "case_id": "multilayer_07",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_07.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_07.txt",
+      "layout_sha256": "c27b2d3864b9e5010e039abeece6c5ceea42c93cffcff02f1743d95e9e9bf4d7",
+      "seed": 2026120442384
+    },
+    {
+      "case_id": "multilayer_08",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_08.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_08.txt",
+      "layout_sha256": "48fab862240f804699ee38a1e90fbed1902d3f51ebd981056b763fc406eac2d0",
+      "seed": 2026120443394
+    },
+    {
+      "case_id": "multilayer_09",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_09.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_09.txt",
+      "layout_sha256": "61db73e2f9815d2b9b70e6d91002d8011d4d6888a7efb4af8dec4b9907da8814",
+      "seed": 2026120444404
+    },
+    {
+      "case_id": "multilayer_10",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_10.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_10.txt",
+      "layout_sha256": "1679c93c3cbba3249618f4ecc983960a60040bfdac88148cbb59485a1eba29b3",
+      "seed": 2026120445414
+    },
+    {
+      "case_id": "multilayer_11",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_11.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_11.txt",
+      "layout_sha256": "85f434101b6ed229c2455b7f40764021eafd0cf4c8867cf94635df1b93671fd3",
+      "seed": 2026120446424
+    },
+    {
+      "case_id": "multilayer_12",
+      "config": "benchmarks/phase_e/heldout/configs/multilayer_12.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "multilayer",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/multilayer_12.txt",
+      "layout_sha256": "e659c304bdefb9cd473d3c15c59b2bf8d1773f87b33b48c95aec979a1da0a07e",
+      "seed": 2026120447434
+    },
+    {
+      "case_id": "controls_01",
+      "config": "benchmarks/phase_e/heldout/configs/controls_01.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_01.txt",
+      "layout_sha256": "c02088ed5b0fc776c4aa841f72ba922fdece3e6cd6f75724f99fc3b75d65698c",
+      "seed": 2026120448432
+    },
+    {
+      "case_id": "controls_02",
+      "config": "benchmarks/phase_e/heldout/configs/controls_02.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_02.txt",
+      "layout_sha256": "7110b0776ff767a3c65841c57ee77fa3cf38ed4017e83ae2887ff4419e57e00d",
+      "seed": 2026120449442
+    },
+    {
+      "case_id": "controls_03",
+      "config": "benchmarks/phase_e/heldout/configs/controls_03.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_03.txt",
+      "layout_sha256": "6658512fe449a3f935c25f207b7dddcf4354856d8c049965d77d0556e7b22845",
+      "seed": 2026120450452
+    },
+    {
+      "case_id": "controls_04",
+      "config": "benchmarks/phase_e/heldout/configs/controls_04.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_04.txt",
+      "layout_sha256": "b7562eb9f2b3869ff3977b77ee221e616381f4fbd98e051e3ca6b9ff4b632ec2",
+      "seed": 2026120451462
+    },
+    {
+      "case_id": "controls_05",
+      "config": "benchmarks/phase_e/heldout/configs/controls_05.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_05.txt",
+      "layout_sha256": "775e7698f6f8a4360ecd47306d0d9ef3848ef00a6bfcbd94bb49f73072505df2",
+      "seed": 2026120452472
+    },
+    {
+      "case_id": "controls_06",
+      "config": "benchmarks/phase_e/heldout/configs/controls_06.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_06.txt",
+      "layout_sha256": "b9879214448a41950353743bb2664de57cda6c150b2b2b2f429925324ec42c11",
+      "seed": 2026120453482
+    },
+    {
+      "case_id": "controls_07",
+      "config": "benchmarks/phase_e/heldout/configs/controls_07.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_07.txt",
+      "layout_sha256": "6dbad4e6d183d5be8d821c09a74ca1917d78159ef676f302bb484dd12b791dec",
+      "seed": 2026120454492
+    },
+    {
+      "case_id": "controls_08",
+      "config": "benchmarks/phase_e/heldout/configs/controls_08.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_08.txt",
+      "layout_sha256": "8b99484fcd1e58296f8f951c78e23c92ebc7bd65707012471c98c94d78b8904f",
+      "seed": 2026120455502
+    },
+    {
+      "case_id": "controls_09",
+      "config": "benchmarks/phase_e/heldout/configs/controls_09.cfg",
+      "config_sha256": "f7e175eb6a21233227f9776877f3855cce2b26403f5d5c18d69a1f5a9d33cb03",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_09.txt",
+      "layout_sha256": "2a42c7558637024dc2909efb786aba3cfea0789d541111505d3c1bef2819a1c6",
+      "seed": 2026120456512
+    },
+    {
+      "case_id": "controls_10",
+      "config": "benchmarks/phase_e/heldout/configs/controls_10.cfg",
+      "config_sha256": "a812c589abeeee8ca6c331d4db1f9a912f88e08cd39bbf598350590dc966db2f",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_10.txt",
+      "layout_sha256": "73cf3ebb96f5d2662c474fe208506919bc86e8a128a7efd60d8ec1e12d39f4cd",
+      "seed": 2026120457522
+    },
+    {
+      "case_id": "controls_11",
+      "config": "benchmarks/phase_e/heldout/configs/controls_11.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_11.txt",
+      "layout_sha256": "6b71a3996aeb060b9fd0abc2a5ac482bcc0ebc7eda47ddfb221dd41fbfefbcd7",
+      "seed": 2026120458532
+    },
+    {
+      "case_id": "controls_12",
+      "config": "benchmarks/phase_e/heldout/configs/controls_12.cfg",
+      "config_sha256": "fdca52a37a44d21c3c981e6aa5cc85d4dad8d83acb6f8e8dc91a96cd7c72039d",
+      "family": "controls",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "layout": "benchmarks/phase_e/heldout/layouts/controls_12.txt",
+      "layout_sha256": "e9a733658ad93236a87a1f14d65d7aaa5a725aaa1125bbb9f88063174c6f6e8c",
+      "seed": 2026120459542
+    }
+  ],
+  "protocol_version": "phase-e-v1",
+  "seed": 20261204
+}
