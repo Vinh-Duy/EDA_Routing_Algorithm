@@ -1,0 +1,1332 @@
+{
+  "layouts": [
+    {
+      "case_id": "low_feasible_01",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_01.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 1,
+        "rows": 5
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_01.txt",
+      "layout_sha256": "a22c732d3bb5800df3d2c42c845cecc2cd77f4b58ccfeb5e84f00c7eeadcfdb5",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120800791,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 8,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_01.json",
+      "witness_sha256": "53a96b02aa57c879868d6f9e258157f969aa8c865b9a46b01e993023af690ff3"
+    },
+    {
+      "case_id": "low_feasible_02",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_02.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 1,
+        "rows": 5
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_02.txt",
+      "layout_sha256": "b4ac57dea379aea68227739ecec0fc69b61bd6f9076348684c9086312955427e",
+      "net_count": 2,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120801817,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 4,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_02.json",
+      "witness_sha256": "ec03cc6435f77e85110762da4a9f9e635f253859adaf4fa580eec82b6582859f"
+    },
+    {
+      "case_id": "low_feasible_03",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_03.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 1,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_03.txt",
+      "layout_sha256": "e4717f86da4054d4133be29eac2d8af532be32957fc821e25224cd3943450a01",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120802843,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 6,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_03.json",
+      "witness_sha256": "8a9ca897d7f94b918f68e613c4c99a071ec140c7ec375d05590c3ca59437f0c9"
+    },
+    {
+      "case_id": "low_feasible_04",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_04.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 1,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_04.txt",
+      "layout_sha256": "b819e987006d1d67fe30870ebf04d71a765af3f13d05566b34d573d1b13c2cb4",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120803869,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 8,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_04.json",
+      "witness_sha256": "53a96b02aa57c879868d6f9e258157f969aa8c865b9a46b01e993023af690ff3"
+    },
+    {
+      "case_id": "low_feasible_05",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_05.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 6,
+        "layers": 1,
+        "rows": 5
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_05.txt",
+      "layout_sha256": "5c917ab2444d568aca39656628f01898d336dc5cd94ed5ed23595b43f25f81d6",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120804895,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 8,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_05.json",
+      "witness_sha256": "1aadc8bb4155cafef415258d9f754976b10ac342b02b285e4136b4010e7250e2"
+    },
+    {
+      "case_id": "low_feasible_06",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_06.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 6,
+        "layers": 1,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_06.txt",
+      "layout_sha256": "0c330a3032a20dd76a57fbc586b4fc747ba9a7f8ae1fc74d0a83caa5e2112bae",
+      "net_count": 2,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120805921,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 4,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_06.json",
+      "witness_sha256": "f0b61bee4b1835a962fb7ba471ad4ade4660015874c424fd5cdadd44918182de"
+    },
+    {
+      "case_id": "low_feasible_07",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_07.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 1,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_07.txt",
+      "layout_sha256": "8df6268c924fa6fe53a1ffe525c45a4c0ab612177cdfed9edfb71043d745328f",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120806947,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 8,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_07.json",
+      "witness_sha256": "53a96b02aa57c879868d6f9e258157f969aa8c865b9a46b01e993023af690ff3"
+    },
+    {
+      "case_id": "low_feasible_08",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_08.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 1,
+        "rows": 5
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_08.txt",
+      "layout_sha256": "30afc340bea673b922352d4ac4b43f613b28d2af35961d42b83468b71293e35d",
+      "net_count": 2,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120807973,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 4,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_08.json",
+      "witness_sha256": "5d67e6cc5643a2df28792da367955dc1416aebf8f97d1ffaf4ef402b319da2bc"
+    },
+    {
+      "case_id": "low_feasible_09",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_09.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 1,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_09.txt",
+      "layout_sha256": "d8b2bfc990e2ade4044d612e266a3d60c5d771a6c8d03f4f3d2a13f216a037e0",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120808999,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 6,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_09.json",
+      "witness_sha256": "9bc79281908f6f377cf08382460b7160afc4ae45552c2500c20b57e18fbbc03c"
+    },
+    {
+      "case_id": "low_feasible_10",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_10.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 6,
+        "layers": 1,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_10.txt",
+      "layout_sha256": "0d8533963d60e6e92eebaba608bc304aeb08be37816f850004406ca3893545df",
+      "net_count": 2,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120810025,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 4,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_10.json",
+      "witness_sha256": "f0b61bee4b1835a962fb7ba471ad4ade4660015874c424fd5cdadd44918182de"
+    },
+    {
+      "case_id": "low_feasible_11",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_11.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 1,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_11.txt",
+      "layout_sha256": "e2d667947a250221de21ccbd52568b6d24360fb71af1cbdcd0b2995addf374ff",
+      "net_count": 2,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120811051,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 4,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_11.json",
+      "witness_sha256": "5d67e6cc5643a2df28792da367955dc1416aebf8f97d1ffaf4ef402b319da2bc"
+    },
+    {
+      "case_id": "low_feasible_12",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/low_feasible_12.cfg",
+      "config_sha256": "3a55bae69961288ea9651517794c97062626179a68a46c242fe42ad6e011d0db",
+      "family": "low_feasible",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 6,
+        "layers": 1,
+        "rows": 5
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/low_feasible_12.txt",
+      "layout_sha256": "768b22dfaee73eda0ad98c2ea48e3142a9abe6df6dbf7720b060612598199b24",
+      "net_count": 2,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120814450,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 4,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/low_feasible_12.json",
+      "witness_sha256": "f0b61bee4b1835a962fb7ba471ad4ade4660015874c424fd5cdadd44918182de"
+    },
+    {
+      "case_id": "feasible_competing_01",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_01.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_01.txt",
+      "layout_sha256": "33db94cddd751b2558115672b38bc22693583d2e9462516c542c8df4738e9724",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 4,
+        "3": 3
+      },
+      "obstacle_count": 5,
+      "pairwise_shortest_overlap_max": 0.266667,
+      "seed": 202612120812899,
+      "shared_bottleneck_resource_count": 6,
+      "terminal_count": 10,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_01.json",
+      "witness_sha256": "7c4d7377b9463889789ea6a113bccc99ab57776766a4caae5342150895c2678c"
+    },
+    {
+      "case_id": "feasible_competing_02",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_02.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 1,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_02.txt",
+      "layout_sha256": "839f74c129a0d58fa3ba35b10457d89824fac248a3c895199bfcbd5bacb135c2",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 4
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0.5,
+      "seed": 202612120814716,
+      "shared_bottleneck_resource_count": 5,
+      "terminal_count": 10,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_02.json",
+      "witness_sha256": "5a6c148c1772ac568079cc508b6cbe525c5f2f63a71cacf09c7a929cd7352a3d"
+    },
+    {
+      "case_id": "feasible_competing_03",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_03.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_03.txt",
+      "layout_sha256": "ee908fca0313a837196cc7dcade69817a9519204d17f0f06d17941858fc9bdab",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 4,
+        "3": 3,
+        "4": 3
+      },
+      "obstacle_count": 2,
+      "pairwise_shortest_overlap_max": 0.307692,
+      "seed": 202612120822070,
+      "shared_bottleneck_resource_count": 4,
+      "terminal_count": 13,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_03.json",
+      "witness_sha256": "1c3eeada74e2858751b95ecfcd08a9a214ee0cb12f73cf3ebddda6f446958a77"
+    },
+    {
+      "case_id": "feasible_competing_04",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_04.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 1,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_04.txt",
+      "layout_sha256": "bb90f8952a1b9dd9ea3bcb07d09130f9dba84b789d660928db46a38b012a13a5",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 3
+      },
+      "obstacle_count": 4,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120823887,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 9,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_04.json",
+      "witness_sha256": "544cc456ee6f211559d37a9259298e3bd6a26b78ea20db14abf5b9bc7c393b63"
+    },
+    {
+      "case_id": "feasible_competing_05",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_05.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 1,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_05.txt",
+      "layout_sha256": "4578df2ac41871e0472866f311db0f1aa6603fda37a2366f253ec16f01198655",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 3
+      },
+      "obstacle_count": 2,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120820958,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 11,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_05.json",
+      "witness_sha256": "28a9ed0d682b3ab1f2201c7b059e1a797086f089b16b137335fc4686d619bd78"
+    },
+    {
+      "case_id": "feasible_competing_06",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_06.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 1,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_06.txt",
+      "layout_sha256": "f33476e0d1b5eb8615fdafc694791e835ed981b9320d0412c9cec9bb83f6befd",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 3
+      },
+      "obstacle_count": 3,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120821193,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 9,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_06.json",
+      "witness_sha256": "e93a32e78bd0f20197c8c4597c7befd5091f419cfe9339fb781ec85f2cbe1398"
+    },
+    {
+      "case_id": "feasible_competing_07",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_07.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_07.txt",
+      "layout_sha256": "514d0233a696eea5cb7301a2b5b17d7f28ca99578a5e9cf9b1f12e790ad0fd66",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 3
+      },
+      "obstacle_count": 0,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120819846,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 11,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_07.json",
+      "witness_sha256": "80f24a5f4bde00ce4d3a65e8a067ac2a4ca34d92355cca2d6ef3ed501d1d6930"
+    },
+    {
+      "case_id": "feasible_competing_08",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_08.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 2,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_08.txt",
+      "layout_sha256": "afa7933f620e7da60040b23c59114e68480d18aee004bea8243329fbb5df739c",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 3,
+        "3": 3
+      },
+      "obstacle_count": 2,
+      "pairwise_shortest_overlap_max": 0.545455,
+      "seed": 202612120823245,
+      "shared_bottleneck_resource_count": 6,
+      "terminal_count": 10,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_08.json",
+      "witness_sha256": "3b42b3b65430c2a4f30e4bfbbda1a071e41904334509a89c3fe2c757619450e9"
+    },
+    {
+      "case_id": "feasible_competing_09",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_09.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_09.txt",
+      "layout_sha256": "dc47cf1ea67820bbf4afeae08630c3bf492ff0bbf56f1ea2fc6befc0789ebfa3",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 3
+      },
+      "obstacle_count": 3,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120821898,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 11,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_09.json",
+      "witness_sha256": "e2d185824dbee64bcbca5738deb71f372b45feddd6ee746dc4acf8034ccc7211"
+    },
+    {
+      "case_id": "feasible_competing_10",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_10.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 2,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_10.txt",
+      "layout_sha256": "1477948141bb08357f2224161bff34b59ef09819ecb6331238fecba5c6d0eecb",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 4
+      },
+      "obstacle_count": 5,
+      "pairwise_shortest_overlap_max": 0.142857,
+      "seed": 202612120830834,
+      "shared_bottleneck_resource_count": 2,
+      "terminal_count": 10,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_10.json",
+      "witness_sha256": "09d5caa79f4d97557550ab1f6c256f22b7719db709b2cc0d4386798818c8238b"
+    },
+    {
+      "case_id": "feasible_competing_11",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_11.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_11.txt",
+      "layout_sha256": "ff3c87c74f547e145aeeb51c2d1a22d66930ca2cba603267bac9844c46f2fe2b",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 4,
+        "4": 4
+      },
+      "obstacle_count": 4,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120825532,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 14,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_11.json",
+      "witness_sha256": "df4d2a05ceca733a4c39cb325023324498f306c840d96787986c3e557a063e6d"
+    },
+    {
+      "case_id": "feasible_competing_12",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_competing_12.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "feasible_competing",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_competing_12.txt",
+      "layout_sha256": "8cd8566f53b037c1313d31308666c4a6b4cefa424ca3794d20ca886ee0d539fb",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 3
+      },
+      "obstacle_count": 3,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120824185,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 12,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_competing_12.json",
+      "witness_sha256": "afaf77ee8301008a54d208f3e50251a2a0f2a119e4c53b9ecf7fcb35af045b4e"
+    },
+    {
+      "case_id": "feasible_high_contention_01",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_01.cfg",
+      "config_sha256": "4fa895c628bbbf2387a2856e3eeff024b34fb136719ed45443a3a2671ce8726b",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 3,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_01.txt",
+      "layout_sha256": "5ba40942c6b47cedc1edb77b883f1fdb8fb79446b183b0c82549a631de32ad63",
+      "net_count": 5,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 4,
+        "3": 3,
+        "4": 3,
+        "5": 3
+      },
+      "obstacle_count": 9,
+      "pairwise_shortest_overlap_max": 0.333333,
+      "seed": 202612120832126,
+      "shared_bottleneck_resource_count": 4,
+      "terminal_count": 16,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_01.json",
+      "witness_sha256": "fdbb717197c48da8b82b46a3ef7e352b10a1819d79331563df89ad11644ac938"
+    },
+    {
+      "case_id": "feasible_high_contention_02",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_02.cfg",
+      "config_sha256": "2f26987529e90828fbde49841e7a766648a7e438216c84beb23b6ba7a94b121e",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_02.txt",
+      "layout_sha256": "114c3aa542c556d96997483c990cb527fb5c807cd62528cf2630fa5870aada99",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 4
+      },
+      "obstacle_count": 2,
+      "pairwise_shortest_overlap_max": 0.166667,
+      "seed": 202612120830779,
+      "shared_bottleneck_resource_count": 4,
+      "terminal_count": 14,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_02.json",
+      "witness_sha256": "a76a84afac1d99cd50842f545847188d39f5a4c0c831c531a7179a3c72e7cecc"
+    },
+    {
+      "case_id": "feasible_high_contention_03",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_03.cfg",
+      "config_sha256": "d4f76016edc7ef201a25e22c29e45939b416e60bd2025e6c1bf72b08f1b09dcc",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_03.txt",
+      "layout_sha256": "90ed69d33f2b3f125296e44a5987226767a0be0e9b7e96d643e00e2c1655c95f",
+      "net_count": 5,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 4,
+        "5": 4
+      },
+      "obstacle_count": 3,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120843670,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 17,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_03.json",
+      "witness_sha256": "5de4d2b4b9c00cd0c06adda0d65c21c6b3a17aa76d00d555e00b0902079b1b1e"
+    },
+    {
+      "case_id": "feasible_high_contention_04",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_04.cfg",
+      "config_sha256": "927ae7461cf1a9a3ca9366f623feb330cd7b428785bb7f5691dd5997c5d9b05d",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 3,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_04.txt",
+      "layout_sha256": "59d414e77a7c85f80cc8c6fffd75f03f53b366e2b3cd700887c7bc14272c3b0c",
+      "net_count": 5,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 4,
+        "4": 3,
+        "5": 3
+      },
+      "obstacle_count": 10,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120843114,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 16,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_04.json",
+      "witness_sha256": "d12e3ae49d216142fcfd9a416b0c6035d4219c3a4012ffe63d4344056f219bb2"
+    },
+    {
+      "case_id": "feasible_high_contention_05",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_05.cfg",
+      "config_sha256": "795412fa1bc2f0b4999b272fe10e093de5717ad59369c831da3c31006d0a8957",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 3,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_05.txt",
+      "layout_sha256": "74b0889bb353804d350f9275eb32a36d4d5ef5776c6201d57cbfa1a1c88a92f4",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 3,
+        "4": 4
+      },
+      "obstacle_count": 13,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120856005,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 15,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_05.json",
+      "witness_sha256": "a47095fc5c716d6f448280ea2faff9049d14273c981ba12adbe0ddf125c20bfc"
+    },
+    {
+      "case_id": "feasible_high_contention_06",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_06.cfg",
+      "config_sha256": "2f26987529e90828fbde49841e7a766648a7e438216c84beb23b6ba7a94b121e",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_06.txt",
+      "layout_sha256": "61b50d816f41dec42b70e1319bc6a44da336cbcc13b9fcb7473fa8b5c9a45b61",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 4,
+        "3": 4,
+        "4": 3
+      },
+      "obstacle_count": 5,
+      "pairwise_shortest_overlap_max": 0.285714,
+      "seed": 202612120845166,
+      "shared_bottleneck_resource_count": 4,
+      "terminal_count": 14,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_06.json",
+      "witness_sha256": "3b086e2b2ddd29ff7b7e53475aa1fd15883d4e82e6f4644f8e12346beb75ae20"
+    },
+    {
+      "case_id": "feasible_high_contention_07",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_07.cfg",
+      "config_sha256": "8f179dfbcdfd94732aed96e9f564bc4a28140d0de986a56292c305946c29869d",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 2,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_07.txt",
+      "layout_sha256": "867f8e5affbf79eab194d0d36262ad53f0fad69659b5fab3134664a756506821",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 4
+      },
+      "obstacle_count": 11,
+      "pairwise_shortest_overlap_max": 0.307692,
+      "seed": 202612120846192,
+      "shared_bottleneck_resource_count": 7,
+      "terminal_count": 13,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_07.json",
+      "witness_sha256": "895e646ada69245b1a288c90fa249eef405d8dca90c1e79436e979f2331f6d51"
+    },
+    {
+      "case_id": "feasible_high_contention_08",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_08.cfg",
+      "config_sha256": "70f17c198086acaafc309abbf767568206fb13108bbcb6fbff01dc22b8e1dbcd",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 3,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_08.txt",
+      "layout_sha256": "be6f206d0eb23c52bbee97b9be9ea114f6d29d8815d95ae165b243ea654015c0",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3
+      },
+      "obstacle_count": 10,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120832189,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 13,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_08.json",
+      "witness_sha256": "7477cef758d57b656cb540388dcf4c65f0c51d59e6edc78a716703aab03f0881"
+    },
+    {
+      "case_id": "feasible_high_contention_09",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_09.cfg",
+      "config_sha256": "2187d4394e2cb20438e456829d0e4eef488968ae57b74e3b89b8e887fef0f62f",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 3,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_09.txt",
+      "layout_sha256": "92461aa41f56c7d92be4d67eb23478d29b56e6d1a98b1277550733605d6b83f6",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 4
+      },
+      "obstacle_count": 16,
+      "pairwise_shortest_overlap_max": 0.285714,
+      "seed": 202612120836379,
+      "shared_bottleneck_resource_count": 4,
+      "terminal_count": 13,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_09.json",
+      "witness_sha256": "9766cd88c125aa138304df83923065caacba2face8f606aa8b788aafb99c00e6"
+    },
+    {
+      "case_id": "feasible_high_contention_10",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_10.cfg",
+      "config_sha256": "0f21cd7d6744412d4be181ee56cac45918aee0410a71f855856b176144f8fd20",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_10.txt",
+      "layout_sha256": "df57d4004cdcc34681c0d7699c061bd950da182ee7ab47ac40587e351d4b4fc6",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 3,
+        "4": 4
+      },
+      "obstacle_count": 7,
+      "pairwise_shortest_overlap_max": 0.666667,
+      "seed": 202612120840569,
+      "shared_bottleneck_resource_count": 12,
+      "terminal_count": 15,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_10.json",
+      "witness_sha256": "50bddce5a48b080a3308b02bf37161d819c5e562c468b6b0046853ff387b491a"
+    },
+    {
+      "case_id": "feasible_high_contention_11",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_11.cfg",
+      "config_sha256": "9ff4919b6c01291b7ed5cd4c65b50113dbca23525e8471181acc41e62523eeaf",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 3,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_11.txt",
+      "layout_sha256": "47f56a4df775d748f323a423e4473f24312296d724a1a06db180bbd5b6896aea",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 4,
+        "3": 3,
+        "4": 3
+      },
+      "obstacle_count": 11,
+      "pairwise_shortest_overlap_max": 0.055556,
+      "seed": 202612120851087,
+      "shared_bottleneck_resource_count": 1,
+      "terminal_count": 13,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_11.json",
+      "witness_sha256": "9deeeca6e59ae1fc72b9f590815f2c08fc2ac233dccca919d7bafc1eec6ccde7"
+    },
+    {
+      "case_id": "feasible_high_contention_12",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/feasible_high_contention_12.cfg",
+      "config_sha256": "8af27ded5a2fc15ba44ce52df2b897864bbf49989e7118d5ef6355b04f7375df",
+      "family": "feasible_high_contention",
+      "feasibility": "CERTIFIED_FEASIBLE",
+      "grid": {
+        "cols": 8,
+        "layers": 3,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/feasible_high_contention_12.txt",
+      "layout_sha256": "010646144374a98c4063043d41ea9754cd2b1c077660c6ac65e7656fa1501c06",
+      "net_count": 6,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 4,
+        "4": 3,
+        "5": 3,
+        "6": 3
+      },
+      "obstacle_count": 11,
+      "pairwise_shortest_overlap_max": 0.545455,
+      "seed": 202612120889290,
+      "shared_bottleneck_resource_count": 12,
+      "terminal_count": 19,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/feasible_high_contention_12.json",
+      "witness_sha256": "b30e5a75f90f245ad946be20514d41b2effd4fe7d1f7602966eca82d0ecc93a4"
+    },
+    {
+      "case_id": "infeasible_control_01",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/infeasible_control_01.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "infeasible_control",
+      "feasibility": "CERTIFIED_INFEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 1,
+        "rows": 5
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/infeasible_control_01.txt",
+      "layout_sha256": "78ade58b4b5f7ed94bcd0f88aed1cb32dd7ecd479773cd027648444fb2b5f71b",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 2
+      },
+      "obstacle_count": 5,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120837115,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 6,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/infeasible_control_01.json",
+      "witness_sha256": "302cb28860df8128bc78c69b4edf014cb23ab1bb1860b3bc1ce6d27cb5d19bf6"
+    },
+    {
+      "case_id": "infeasible_control_02",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/infeasible_control_02.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "infeasible_control",
+      "feasibility": "CERTIFIED_INFEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 1,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/infeasible_control_02.txt",
+      "layout_sha256": "d4ae7683a645daff1be576a386280264a9260d7e7894c38403c486de972b2f6e",
+      "net_count": 2,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "obstacle_count": 6,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120838932,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 4,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/infeasible_control_02.json",
+      "witness_sha256": "5842d5281790070b0fb04013d0c735e937191dfc5c226b8a89e10959ae560981"
+    },
+    {
+      "case_id": "infeasible_control_03",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/infeasible_control_03.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "infeasible_control",
+      "feasibility": "CERTIFIED_INFEASIBLE",
+      "grid": {
+        "cols": 6,
+        "layers": 1,
+        "rows": 5
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/infeasible_control_03.txt",
+      "layout_sha256": "51f2d552986b57597f83d0eefd271a84ddb20394a96a09adefd7d2cb5f2aaf26",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "obstacle_count": 5,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120839167,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 8,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/infeasible_control_03.json",
+      "witness_sha256": "d0eeddecdb24fbce7c638e7b7b172db48e4343ddd569ddf78e5555b78169eee1"
+    },
+    {
+      "case_id": "infeasible_control_04",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/infeasible_control_04.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "infeasible_control",
+      "feasibility": "CERTIFIED_INFEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 1,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/infeasible_control_04.txt",
+      "layout_sha256": "eef52648f9df3189e147dd258b9226f78c79567c8c25379f0a998f712488e1c1",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 2
+      },
+      "obstacle_count": 6,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120840193,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 6,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/infeasible_control_04.json",
+      "witness_sha256": "179708d94b651d09d29d18c3b2809a00a6e238008ae0bfc3a51a9188d63ab0d0"
+    },
+    {
+      "case_id": "infeasible_control_05",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/infeasible_control_05.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "infeasible_control",
+      "feasibility": "CERTIFIED_INFEASIBLE",
+      "grid": {
+        "cols": 6,
+        "layers": 1,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/infeasible_control_05.txt",
+      "layout_sha256": "2a327ea69dae0dc204a0a164b389f24490447f03f7c4272eaa7f10a3f2e510a0",
+      "net_count": 2,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "obstacle_count": 6,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120841219,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 4,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/infeasible_control_05.json",
+      "witness_sha256": "a91738896c6ce8d32a1c6b1a1150f1bc769027ed0bf3bcd7e24a345ad5fd7644"
+    },
+    {
+      "case_id": "infeasible_control_06",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/infeasible_control_06.cfg",
+      "config_sha256": "edf501dab6326150560b6b91839566e55a2ce1ce441f35fbcf6841f1e2a5206c",
+      "family": "infeasible_control",
+      "feasibility": "CERTIFIED_INFEASIBLE",
+      "grid": {
+        "cols": 7,
+        "layers": 1,
+        "rows": 5
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/infeasible_control_06.txt",
+      "layout_sha256": "549f013e0c53e87ed47b3aa217affe82cfb47a514bd7cc705e8be9f0697e797c",
+      "net_count": 2,
+      "net_terminal_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "obstacle_count": 5,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120842245,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 4,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/infeasible_control_06.json",
+      "witness_sha256": "921f13d48fc0b88df82efa499f13662876241ded246acea361f72b8b783b2cc0"
+    },
+    {
+      "case_id": "unknown_stress_01",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/unknown_stress_01.cfg",
+      "config_sha256": "c27ffd4433be75913da8ca47604c7931c21a45045a7fb7fdfbd8ec982481f035",
+      "family": "unknown_stress",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "grid": {
+        "cols": 8,
+        "layers": 3,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/unknown_stress_01.txt",
+      "layout_sha256": "8f9274ce83729550e9111e046155523f033f8be3d439614307549d862f76e57b",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 4
+      },
+      "obstacle_count": 14,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120843169,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 14,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/unknown_stress_01.json",
+      "witness_sha256": "50d26fdb04cf322423b22f1436897c137fd9ab37287b2fe498898dee62259f47"
+    },
+    {
+      "case_id": "unknown_stress_02",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/unknown_stress_02.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "unknown_stress",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/unknown_stress_02.txt",
+      "layout_sha256": "d02e8407a38079c2cdb5eafbf17708f62f83a13d7c3c29bda8f1884480412560",
+      "net_count": 3,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 3
+      },
+      "obstacle_count": 12,
+      "pairwise_shortest_overlap_max": 0.625,
+      "seed": 202612120844195,
+      "shared_bottleneck_resource_count": 5,
+      "terminal_count": 9,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/unknown_stress_02.json",
+      "witness_sha256": "50d26fdb04cf322423b22f1436897c137fd9ab37287b2fe498898dee62259f47"
+    },
+    {
+      "case_id": "unknown_stress_03",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/unknown_stress_03.cfg",
+      "config_sha256": "c27ffd4433be75913da8ca47604c7931c21a45045a7fb7fdfbd8ec982481f035",
+      "family": "unknown_stress",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "grid": {
+        "cols": 8,
+        "layers": 3,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/unknown_stress_03.txt",
+      "layout_sha256": "40c0abfb9d5e0f4a47102e63125412c4f4e8dcfacc8a6bbb8e5b148255baa746",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 4,
+        "4": 4
+      },
+      "obstacle_count": 23,
+      "pairwise_shortest_overlap_max": 0,
+      "seed": 202612120845221,
+      "shared_bottleneck_resource_count": 0,
+      "terminal_count": 14,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/unknown_stress_03.json",
+      "witness_sha256": "50d26fdb04cf322423b22f1436897c137fd9ab37287b2fe498898dee62259f47"
+    },
+    {
+      "case_id": "unknown_stress_04",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/unknown_stress_04.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "unknown_stress",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "grid": {
+        "cols": 8,
+        "layers": 2,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/unknown_stress_04.txt",
+      "layout_sha256": "a1b5b05ab401b2c985643472c23645149259c95eebd54c6dc76b4b7b8f895d5c",
+      "net_count": 5,
+      "net_terminal_counts": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3
+      },
+      "obstacle_count": 15,
+      "pairwise_shortest_overlap_max": 0.461538,
+      "seed": 202612120846247,
+      "shared_bottleneck_resource_count": 7,
+      "terminal_count": 15,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/unknown_stress_04.json",
+      "witness_sha256": "50d26fdb04cf322423b22f1436897c137fd9ab37287b2fe498898dee62259f47"
+    },
+    {
+      "case_id": "unknown_stress_05",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/unknown_stress_05.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "unknown_stress",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 7
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/unknown_stress_05.txt",
+      "layout_sha256": "28fa8e98ef4ca14cd9eba27b642632cfc54f49e9bcaa475fff54ffaa66bfbdc5",
+      "net_count": 5,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 4
+      },
+      "obstacle_count": 21,
+      "pairwise_shortest_overlap_max": 0.25,
+      "seed": 202612120847273,
+      "shared_bottleneck_resource_count": 4,
+      "terminal_count": 17,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/unknown_stress_05.json",
+      "witness_sha256": "50d26fdb04cf322423b22f1436897c137fd9ab37287b2fe498898dee62259f47"
+    },
+    {
+      "case_id": "unknown_stress_06",
+      "config": "benchmarks/phase_e_multinet_replacement/configs/unknown_stress_06.cfg",
+      "config_sha256": "0d447d6bebd5af05d76719bb2f4861c5131fbfb511f268eadcf631ff63978290",
+      "family": "unknown_stress",
+      "feasibility": "UNKNOWN_FEASIBILITY",
+      "grid": {
+        "cols": 7,
+        "layers": 2,
+        "rows": 6
+      },
+      "layout": "benchmarks/phase_e_multinet_replacement/layouts/unknown_stress_06.txt",
+      "layout_sha256": "ee8a257c2d5162359f75d644355cca167a95cf8aea39a003d89d7d763574c02d",
+      "net_count": 4,
+      "net_terminal_counts": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 4
+      },
+      "obstacle_count": 16,
+      "pairwise_shortest_overlap_max": 0.25,
+      "seed": 202612120848299,
+      "shared_bottleneck_resource_count": 5,
+      "terminal_count": 14,
+      "witness": "benchmarks/phase_e_multinet_replacement/witnesses/unknown_stress_06.json",
+      "witness_sha256": "50d26fdb04cf322423b22f1436897c137fd9ab37287b2fe498898dee62259f47"
+    }
+  ],
+  "protocol_version": "phase-e-multinet-replacement-v1",
+  "seed": 2026121208,
+  "strata": {
+    "feasible_competing": 12,
+    "feasible_high_contention": 12,
+    "infeasible_control": 6,
+    "low_feasible": 12,
+    "unknown_stress": 6
+  }
+}

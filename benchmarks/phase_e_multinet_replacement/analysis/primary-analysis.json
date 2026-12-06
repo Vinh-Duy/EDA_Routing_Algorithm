@@ -1,0 +1,2759 @@
+{
+  "campaign_fingerprint": "674e2ef65791b274d9ea1fd94de8cd1485f5e6c95ed3f46ef13ad07c7ebf3866",
+  "execution": {
+    "attempts": 960,
+    "ledger_status_counts": {
+      "COMPLETED_COMPLETE": 780,
+      "COMPLETED_INCOMPLETE": 180
+    },
+    "route_outputs": 960,
+    "scheduled": 960
+  },
+  "method": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_unit": "layout",
+    "layout_is_independent_unit": true,
+    "multiplicity": "descriptive intervals; no multiplicity adjustment",
+    "repetitions_aggregated_within_layout": true
+  },
+  "population_summary": {
+    "all_layouts": {
+      "d0": {
+        "complete_rate": 0.8125,
+        "complete_zero_overflow_rate": 0.8125,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "completed_iterations": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "edges_examined": {
+            "max": 4598,
+            "mean": 1133.3541666666667,
+            "median": 714.0,
+            "min": 31,
+            "n": 240,
+            "p05": 31.0,
+            "p95": 3481.0
+          },
+          "failed_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 1074,
+            "mean": 290.1875,
+            "median": 222.0,
+            "min": 12,
+            "n": 240,
+            "p05": 12.0,
+            "p95": 819.0
+          },
+          "objective": {
+            "max": 181,
+            "mean": 67.29166666666667,
+            "median": 76.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 134.0
+          },
+          "reroute_attempts": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "runtime_ms": {
+            "max": 58.9922,
+            "mean": 3.793600370833333,
+            "median": 1.8518500000000002,
+            "min": 0.070631,
+            "n": 240,
+            "p05": 0.11290710000000001,
+            "p95": 12.284735
+          },
+          "search_count": {
+            "max": 13,
+            "mean": 6.291666666666667,
+            "median": 7.0,
+            "min": 2,
+            "n": 240,
+            "p05": 2.0,
+            "p95": 11.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 4,
+            "mean": 0.4166666666666667,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 3.0
+          },
+          "via_count": {
+            "max": 13,
+            "mean": 3.125,
+            "median": 2.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 9.0
+          },
+          "wall_ms": {
+            "max": 576.767219,
+            "mean": 177.60366960000002,
+            "median": 175.836379,
+            "min": 44.338382,
+            "n": 240,
+            "p05": 62.98926505,
+            "p95": 308.79395695
+          },
+          "wirelength": {
+            "max": 68,
+            "mean": 30.291666666666668,
+            "median": 33.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 55.0
+          }
+        },
+        "observations": 240,
+        "termination_reasons": {
+          "iteration_limit": 45,
+          "success": 195
+        }
+      },
+      "d1": {
+        "complete_rate": 0.8125,
+        "complete_zero_overflow_rate": 0.8125,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2,
+            "mean": 1.1875,
+            "median": 1.0,
+            "min": 1,
+            "n": 240,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "completed_iterations": {
+            "max": 2,
+            "mean": 1.1875,
+            "median": 1.0,
+            "min": 1,
+            "n": 240,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "edges_examined": {
+            "max": 9196,
+            "mean": 2334.1041666666665,
+            "median": 1891.5,
+            "min": 62,
+            "n": 240,
+            "p05": 62.0,
+            "p95": 6962.0
+          },
+          "failed_reroutes": {
+            "max": 8,
+            "mean": 0.8333333333333334,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 6.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 2148,
+            "mean": 602.5416666666666,
+            "median": 576.0,
+            "min": 24,
+            "n": 240,
+            "p05": 24.0,
+            "p95": 1638.0
+          },
+          "objective": {
+            "max": 181,
+            "mean": 67.29166666666667,
+            "median": 76.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 134.0
+          },
+          "reroute_attempts": {
+            "max": 10,
+            "mean": 4.104166666666667,
+            "median": 4.0,
+            "min": 2,
+            "n": 240,
+            "p05": 2.0,
+            "p95": 8.0
+          },
+          "runtime_ms": {
+            "max": 44.343,
+            "mean": 6.683111941666667,
+            "median": 4.54404,
+            "min": 0.208991,
+            "n": 240,
+            "p05": 0.2654798,
+            "p95": 19.417564999999996
+          },
+          "search_count": {
+            "max": 26,
+            "mean": 13.395833333333334,
+            "median": 14.0,
+            "min": 4,
+            "n": 240,
+            "p05": 4.0,
+            "p95": 24.0
+          },
+          "successful_reroutes": {
+            "max": 8,
+            "mean": 3.2708333333333335,
+            "median": 3.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 6.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 4,
+            "mean": 0.4166666666666667,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 3.0
+          },
+          "via_count": {
+            "max": 13,
+            "mean": 3.125,
+            "median": 2.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 9.0
+          },
+          "wall_ms": {
+            "max": 386.855961,
+            "mean": 168.00553240833332,
+            "median": 168.673448,
+            "min": 44.45034,
+            "n": 240,
+            "p05": 61.3195594,
+            "p95": 261.57977674999995
+          },
+          "wirelength": {
+            "max": 68,
+            "mean": 30.291666666666668,
+            "median": 33.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 55.0
+          }
+        },
+        "observations": 240,
+        "termination_reasons": {
+          "oscillation": 45,
+          "success": 195
+        }
+      },
+      "d2": {
+        "complete_rate": 0.8125,
+        "complete_zero_overflow_rate": 0.8125,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2,
+            "mean": 1.1875,
+            "median": 1.0,
+            "min": 1,
+            "n": 240,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "completed_iterations": {
+            "max": 2,
+            "mean": 1.1875,
+            "median": 1.0,
+            "min": 1,
+            "n": 240,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "edges_examined": {
+            "max": 9196,
+            "mean": 2334.1041666666665,
+            "median": 1891.5,
+            "min": 62,
+            "n": 240,
+            "p05": 62.0,
+            "p95": 6962.0
+          },
+          "failed_reroutes": {
+            "max": 8,
+            "mean": 0.8333333333333334,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 6.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 2148,
+            "mean": 602.5416666666666,
+            "median": 576.0,
+            "min": 24,
+            "n": 240,
+            "p05": 24.0,
+            "p95": 1638.0
+          },
+          "objective": {
+            "max": 181,
+            "mean": 67.29166666666667,
+            "median": 76.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 134.0
+          },
+          "reroute_attempts": {
+            "max": 10,
+            "mean": 4.104166666666667,
+            "median": 4.0,
+            "min": 2,
+            "n": 240,
+            "p05": 2.0,
+            "p95": 8.0
+          },
+          "runtime_ms": {
+            "max": 43.668,
+            "mean": 7.4205767875,
+            "median": 5.45177,
+            "min": 0.209196,
+            "n": 240,
+            "p05": 0.3251059,
+            "p95": 22.80702499999999
+          },
+          "search_count": {
+            "max": 26,
+            "mean": 13.395833333333334,
+            "median": 14.0,
+            "min": 4,
+            "n": 240,
+            "p05": 4.0,
+            "p95": 24.0
+          },
+          "successful_reroutes": {
+            "max": 8,
+            "mean": 3.2708333333333335,
+            "median": 3.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 6.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 4,
+            "mean": 0.4166666666666667,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 3.0
+          },
+          "via_count": {
+            "max": 13,
+            "mean": 3.125,
+            "median": 2.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 9.0
+          },
+          "wall_ms": {
+            "max": 398.925913,
+            "mean": 172.55001119166667,
+            "median": 165.873564,
+            "min": 36.198877,
+            "n": 240,
+            "p05": 60.374902150000004,
+            "p95": 293.08269519999993
+          },
+          "wirelength": {
+            "max": 68,
+            "mean": 30.291666666666668,
+            "median": 33.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 55.0
+          }
+        },
+        "observations": 240,
+        "termination_reasons": {
+          "oscillation": 45,
+          "success": 195
+        }
+      },
+      "d3": {
+        "complete_rate": 0.8125,
+        "complete_zero_overflow_rate": 0.8125,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2,
+            "mean": 1.1875,
+            "median": 1.0,
+            "min": 1,
+            "n": 240,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "completed_iterations": {
+            "max": 2,
+            "mean": 1.1875,
+            "median": 1.0,
+            "min": 1,
+            "n": 240,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "edges_examined": {
+            "max": 4598,
+            "mean": 1173.2708333333333,
+            "median": 816.5,
+            "min": 31,
+            "n": 240,
+            "p05": 31.0,
+            "p95": 3481.0
+          },
+          "failed_reroutes": {
+            "max": 8,
+            "mean": 0.8333333333333334,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 6.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 1074,
+            "mean": 304.1875,
+            "median": 262.5,
+            "min": 12,
+            "n": 240,
+            "p05": 12.0,
+            "p95": 819.0
+          },
+          "objective": {
+            "max": 181,
+            "mean": 67.29166666666667,
+            "median": 76.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 134.0
+          },
+          "reroute_attempts": {
+            "max": 8,
+            "mean": 0.8333333333333334,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 6.0
+          },
+          "runtime_ms": {
+            "max": 20.041,
+            "mean": 3.6360781208333335,
+            "median": 2.545565,
+            "min": 0.110964,
+            "n": 240,
+            "p05": 0.17489135,
+            "p95": 12.245969999999993
+          },
+          "search_count": {
+            "max": 13,
+            "mean": 7.125,
+            "median": 7.5,
+            "min": 2,
+            "n": 240,
+            "p05": 2.0,
+            "p95": 12.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 4,
+            "mean": 0.4166666666666667,
+            "median": 0.0,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 3.0
+          },
+          "via_count": {
+            "max": 13,
+            "mean": 3.125,
+            "median": 2.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 9.0
+          },
+          "wall_ms": {
+            "max": 494.524565,
+            "mean": 180.1116209375,
+            "median": 177.6698895,
+            "min": 48.846037,
+            "n": 240,
+            "p05": 69.75627815,
+            "p95": 313.05131924999995
+          },
+          "wirelength": {
+            "max": 68,
+            "mean": 30.291666666666668,
+            "median": 33.5,
+            "min": 0,
+            "n": 240,
+            "p05": 0.0,
+            "p95": 55.0
+          }
+        },
+        "observations": 240,
+        "termination_reasons": {
+          "oscillation": 45,
+          "zero_overflow": 195
+        }
+      }
+    },
+    "certified_feasible": {
+      "d0": {
+        "complete_rate": 1.0,
+        "complete_zero_overflow_rate": 1.0,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "completed_iterations": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "edges_examined": {
+            "max": 4598,
+            "mean": 1210.0277777777778,
+            "median": 1251.5,
+            "min": 31,
+            "n": 180,
+            "p05": 31.0,
+            "p95": 3628.0
+          },
+          "failed_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 1074,
+            "mean": 304.6666666666667,
+            "median": 325.5,
+            "min": 12,
+            "n": 180,
+            "p05": 12.0,
+            "p95": 840.0
+          },
+          "objective": {
+            "max": 181,
+            "mean": 71.33333333333333,
+            "median": 78.5,
+            "min": 10,
+            "n": 180,
+            "p05": 10.0,
+            "p95": 132.0
+          },
+          "reroute_attempts": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "runtime_ms": {
+            "max": 58.9922,
+            "mean": 4.302927016666667,
+            "median": 2.37925,
+            "min": 0.09861,
+            "n": 180,
+            "p05": 0.1418985,
+            "p95": 13.089364999999955
+          },
+          "search_count": {
+            "max": 13,
+            "mean": 6.611111111111111,
+            "median": 7.0,
+            "min": 2,
+            "n": 180,
+            "p05": 2.0,
+            "p95": 12.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "via_count": {
+            "max": 13,
+            "mean": 3.1944444444444446,
+            "median": 3.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 10.0
+          },
+          "wall_ms": {
+            "max": 360.221243,
+            "mean": 147.6879679388889,
+            "median": 137.421412,
+            "min": 44.338382,
+            "n": 180,
+            "p05": 60.783185950000004,
+            "p95": 275.57694525
+          },
+          "wirelength": {
+            "max": 68,
+            "mean": 33.416666666666664,
+            "median": 35.0,
+            "min": 10,
+            "n": 180,
+            "p05": 10.0,
+            "p95": 55.0
+          }
+        },
+        "observations": 180,
+        "termination_reasons": {
+          "success": 180
+        }
+      },
+      "d1": {
+        "complete_rate": 1.0,
+        "complete_zero_overflow_rate": 1.0,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 1,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1,
+            "n": 180,
+            "p05": 1.0,
+            "p95": 1.0
+          },
+          "completed_iterations": {
+            "max": 1,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1,
+            "n": 180,
+            "p05": 1.0,
+            "p95": 1.0
+          },
+          "edges_examined": {
+            "max": 9196,
+            "mean": 2420.0555555555557,
+            "median": 2503.0,
+            "min": 62,
+            "n": 180,
+            "p05": 62.0,
+            "p95": 7256.0
+          },
+          "failed_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 2148,
+            "mean": 609.3333333333334,
+            "median": 651.0,
+            "min": 24,
+            "n": 180,
+            "p05": 24.0,
+            "p95": 1680.0
+          },
+          "objective": {
+            "max": 181,
+            "mean": 71.33333333333333,
+            "median": 78.5,
+            "min": 10,
+            "n": 180,
+            "p05": 10.0,
+            "p95": 132.0
+          },
+          "reroute_attempts": {
+            "max": 6,
+            "mean": 3.5,
+            "median": 4.0,
+            "min": 2,
+            "n": 180,
+            "p05": 2.0,
+            "p95": 5.0
+          },
+          "runtime_ms": {
+            "max": 44.343,
+            "mean": 7.114492938888889,
+            "median": 5.248665000000001,
+            "min": 0.245099,
+            "n": 180,
+            "p05": 0.34526619999999997,
+            "p95": 19.546739999999982
+          },
+          "search_count": {
+            "max": 26,
+            "mean": 13.222222222222221,
+            "median": 14.0,
+            "min": 4,
+            "n": 180,
+            "p05": 4.0,
+            "p95": 24.0
+          },
+          "successful_reroutes": {
+            "max": 6,
+            "mean": 3.5,
+            "median": 4.0,
+            "min": 2,
+            "n": 180,
+            "p05": 2.0,
+            "p95": 5.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "via_count": {
+            "max": 13,
+            "mean": 3.1944444444444446,
+            "median": 3.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 10.0
+          },
+          "wall_ms": {
+            "max": 386.855961,
+            "mean": 143.89735322222222,
+            "median": 138.651738,
+            "min": 44.45034,
+            "n": 180,
+            "p05": 55.4899925,
+            "p95": 235.24605129999986
+          },
+          "wirelength": {
+            "max": 68,
+            "mean": 33.416666666666664,
+            "median": 35.0,
+            "min": 10,
+            "n": 180,
+            "p05": 10.0,
+            "p95": 55.0
+          }
+        },
+        "observations": 180,
+        "termination_reasons": {
+          "success": 180
+        }
+      },
+      "d2": {
+        "complete_rate": 1.0,
+        "complete_zero_overflow_rate": 1.0,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 1,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1,
+            "n": 180,
+            "p05": 1.0,
+            "p95": 1.0
+          },
+          "completed_iterations": {
+            "max": 1,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1,
+            "n": 180,
+            "p05": 1.0,
+            "p95": 1.0
+          },
+          "edges_examined": {
+            "max": 9196,
+            "mean": 2420.0555555555557,
+            "median": 2503.0,
+            "min": 62,
+            "n": 180,
+            "p05": 62.0,
+            "p95": 7256.0
+          },
+          "failed_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 2148,
+            "mean": 609.3333333333334,
+            "median": 651.0,
+            "min": 24,
+            "n": 180,
+            "p05": 24.0,
+            "p95": 1680.0
+          },
+          "objective": {
+            "max": 181,
+            "mean": 71.33333333333333,
+            "median": 78.5,
+            "min": 10,
+            "n": 180,
+            "p05": 10.0,
+            "p95": 132.0
+          },
+          "reroute_attempts": {
+            "max": 6,
+            "mean": 3.5,
+            "median": 4.0,
+            "min": 2,
+            "n": 180,
+            "p05": 2.0,
+            "p95": 5.0
+          },
+          "runtime_ms": {
+            "max": 43.668,
+            "mean": 8.191513866666668,
+            "median": 5.97864,
+            "min": 0.209196,
+            "n": 180,
+            "p05": 0.34965565000000004,
+            "p95": 25.98472999999999
+          },
+          "search_count": {
+            "max": 26,
+            "mean": 13.222222222222221,
+            "median": 14.0,
+            "min": 4,
+            "n": 180,
+            "p05": 4.0,
+            "p95": 24.0
+          },
+          "successful_reroutes": {
+            "max": 6,
+            "mean": 3.5,
+            "median": 4.0,
+            "min": 2,
+            "n": 180,
+            "p05": 2.0,
+            "p95": 5.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "via_count": {
+            "max": 13,
+            "mean": 3.1944444444444446,
+            "median": 3.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 10.0
+          },
+          "wall_ms": {
+            "max": 398.925913,
+            "mean": 147.58652612222224,
+            "median": 149.8242105,
+            "min": 36.198877,
+            "n": 180,
+            "p05": 58.4145696,
+            "p95": 255.05822714999974
+          },
+          "wirelength": {
+            "max": 68,
+            "mean": 33.416666666666664,
+            "median": 35.0,
+            "min": 10,
+            "n": 180,
+            "p05": 10.0,
+            "p95": 55.0
+          }
+        },
+        "observations": 180,
+        "termination_reasons": {
+          "success": 180
+        }
+      },
+      "d3": {
+        "complete_rate": 1.0,
+        "complete_zero_overflow_rate": 1.0,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 1,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1,
+            "n": 180,
+            "p05": 1.0,
+            "p95": 1.0
+          },
+          "completed_iterations": {
+            "max": 1,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1,
+            "n": 180,
+            "p05": 1.0,
+            "p95": 1.0
+          },
+          "edges_examined": {
+            "max": 4598,
+            "mean": 1210.0277777777778,
+            "median": 1251.5,
+            "min": 31,
+            "n": 180,
+            "p05": 31.0,
+            "p95": 3628.0
+          },
+          "failed_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 1074,
+            "mean": 304.6666666666667,
+            "median": 325.5,
+            "min": 12,
+            "n": 180,
+            "p05": 12.0,
+            "p95": 840.0
+          },
+          "objective": {
+            "max": 181,
+            "mean": 71.33333333333333,
+            "median": 78.5,
+            "min": 10,
+            "n": 180,
+            "p05": 10.0,
+            "p95": 132.0
+          },
+          "reroute_attempts": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "runtime_ms": {
+            "max": 20.041,
+            "mean": 3.850148433333333,
+            "median": 2.63399,
+            "min": 0.110964,
+            "n": 180,
+            "p05": 0.1660784,
+            "p95": 13.38429499999999
+          },
+          "search_count": {
+            "max": 13,
+            "mean": 6.611111111111111,
+            "median": 7.0,
+            "min": 2,
+            "n": 180,
+            "p05": 2.0,
+            "p95": 12.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "via_count": {
+            "max": 13,
+            "mean": 3.1944444444444446,
+            "median": 3.0,
+            "min": 0,
+            "n": 180,
+            "p05": 0.0,
+            "p95": 10.0
+          },
+          "wall_ms": {
+            "max": 494.524565,
+            "mean": 154.230449,
+            "median": 148.738702,
+            "min": 48.846037,
+            "n": 180,
+            "p05": 66.97235970000001,
+            "p95": 289.53007029999986
+          },
+          "wirelength": {
+            "max": 68,
+            "mean": 33.416666666666664,
+            "median": 35.0,
+            "min": 10,
+            "n": 180,
+            "p05": 10.0,
+            "p95": 55.0
+          }
+        },
+        "observations": 180,
+        "termination_reasons": {
+          "zero_overflow": 180
+        }
+      }
+    },
+    "certified_infeasible": {
+      "d0": {
+        "complete_rate": 0.0,
+        "complete_zero_overflow_rate": 0.0,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "completed_iterations": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "edges_examined": {
+            "max": 132,
+            "mean": 102.33333333333333,
+            "median": 98.0,
+            "min": 78,
+            "n": 30,
+            "p05": 78.0,
+            "p95": 132.0
+          },
+          "failed_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 48,
+            "mean": 38.5,
+            "median": 36.5,
+            "min": 28,
+            "n": 30,
+            "p05": 28.0,
+            "p95": 48.0
+          },
+          "objective": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "reroute_attempts": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "runtime_ms": {
+            "max": 0.375277,
+            "mean": 0.1722408666666667,
+            "median": 0.151445,
+            "min": 0.070631,
+            "n": 30,
+            "p05": 0.0757511,
+            "p95": 0.3289156
+          },
+          "search_count": {
+            "max": 4,
+            "mean": 2.6666666666666665,
+            "median": 2.5,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 4.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 4,
+            "mean": 2.6666666666666665,
+            "median": 2.5,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 4.0
+          },
+          "via_count": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "wall_ms": {
+            "max": 367.658161,
+            "mean": 245.15613146666666,
+            "median": 232.133605,
+            "min": 198.873602,
+            "n": 30,
+            "p05": 206.08230595,
+            "p95": 315.65215609999996
+          },
+          "wirelength": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          }
+        },
+        "observations": 30,
+        "termination_reasons": {
+          "iteration_limit": 30
+        }
+      },
+      "d1": {
+        "complete_rate": 0.0,
+        "complete_zero_overflow_rate": 0.0,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 2.0
+          },
+          "completed_iterations": {
+            "max": 2,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 2.0
+          },
+          "edges_examined": {
+            "max": 396,
+            "mean": 307.0,
+            "median": 294.0,
+            "min": 234,
+            "n": 30,
+            "p05": 234.0,
+            "p95": 396.0
+          },
+          "failed_reroutes": {
+            "max": 8,
+            "mean": 5.333333333333333,
+            "median": 5.0,
+            "min": 4,
+            "n": 30,
+            "p05": 4.0,
+            "p95": 8.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 144,
+            "mean": 115.5,
+            "median": 109.5,
+            "min": 84,
+            "n": 30,
+            "p05": 84.0,
+            "p95": 144.0
+          },
+          "objective": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "reroute_attempts": {
+            "max": 8,
+            "mean": 5.333333333333333,
+            "median": 5.0,
+            "min": 4,
+            "n": 30,
+            "p05": 4.0,
+            "p95": 8.0
+          },
+          "runtime_ms": {
+            "max": 1.01554,
+            "mean": 0.48104256666666667,
+            "median": 0.4427185,
+            "min": 0.208991,
+            "n": 30,
+            "p05": 0.2173801,
+            "p95": 0.8756149
+          },
+          "search_count": {
+            "max": 12,
+            "mean": 8.0,
+            "median": 7.5,
+            "min": 6,
+            "n": 30,
+            "p05": 6.0,
+            "p95": 12.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 4,
+            "mean": 2.6666666666666665,
+            "median": 2.5,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 4.0
+          },
+          "via_count": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "wall_ms": {
+            "max": 289.726374,
+            "mean": 228.38193850000002,
+            "median": 223.66006099999998,
+            "min": 184.865993,
+            "n": 30,
+            "p05": 192.39708035,
+            "p95": 276.25442285
+          },
+          "wirelength": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          }
+        },
+        "observations": 30,
+        "termination_reasons": {
+          "oscillation": 30
+        }
+      },
+      "d2": {
+        "complete_rate": 0.0,
+        "complete_zero_overflow_rate": 0.0,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 2.0
+          },
+          "completed_iterations": {
+            "max": 2,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 2.0
+          },
+          "edges_examined": {
+            "max": 396,
+            "mean": 307.0,
+            "median": 294.0,
+            "min": 234,
+            "n": 30,
+            "p05": 234.0,
+            "p95": 396.0
+          },
+          "failed_reroutes": {
+            "max": 8,
+            "mean": 5.333333333333333,
+            "median": 5.0,
+            "min": 4,
+            "n": 30,
+            "p05": 4.0,
+            "p95": 8.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 144,
+            "mean": 115.5,
+            "median": 109.5,
+            "min": 84,
+            "n": 30,
+            "p05": 84.0,
+            "p95": 144.0
+          },
+          "objective": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "reroute_attempts": {
+            "max": 8,
+            "mean": 5.333333333333333,
+            "median": 5.0,
+            "min": 4,
+            "n": 30,
+            "p05": 4.0,
+            "p95": 8.0
+          },
+          "runtime_ms": {
+            "max": 1.1391,
+            "mean": 0.48924876666666667,
+            "median": 0.4213345,
+            "min": 0.21411,
+            "n": 30,
+            "p05": 0.2253331,
+            "p95": 0.8956796999999997
+          },
+          "search_count": {
+            "max": 12,
+            "mean": 8.0,
+            "median": 7.5,
+            "min": 6,
+            "n": 30,
+            "p05": 6.0,
+            "p95": 12.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 4,
+            "mean": 2.6666666666666665,
+            "median": 2.5,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 4.0
+          },
+          "via_count": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "wall_ms": {
+            "max": 396.359781,
+            "mean": 236.32071486666666,
+            "median": 228.9252475,
+            "min": 189.80069,
+            "n": 30,
+            "p05": 195.62339515,
+            "p95": 314.2914594499999
+          },
+          "wirelength": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          }
+        },
+        "observations": 30,
+        "termination_reasons": {
+          "oscillation": 30
+        }
+      },
+      "d3": {
+        "complete_rate": 0.0,
+        "complete_zero_overflow_rate": 0.0,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 2.0
+          },
+          "completed_iterations": {
+            "max": 2,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 2.0
+          },
+          "edges_examined": {
+            "max": 396,
+            "mean": 307.0,
+            "median": 294.0,
+            "min": 234,
+            "n": 30,
+            "p05": 234.0,
+            "p95": 396.0
+          },
+          "failed_reroutes": {
+            "max": 8,
+            "mean": 5.333333333333333,
+            "median": 5.0,
+            "min": 4,
+            "n": 30,
+            "p05": 4.0,
+            "p95": 8.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 144,
+            "mean": 115.5,
+            "median": 109.5,
+            "min": 84,
+            "n": 30,
+            "p05": 84.0,
+            "p95": 144.0
+          },
+          "objective": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "reroute_attempts": {
+            "max": 8,
+            "mean": 5.333333333333333,
+            "median": 5.0,
+            "min": 4,
+            "n": 30,
+            "p05": 4.0,
+            "p95": 8.0
+          },
+          "runtime_ms": {
+            "max": 2.616,
+            "mean": 0.5889966999999999,
+            "median": 0.491367,
+            "min": 0.225756,
+            "n": 30,
+            "p05": 0.2316263,
+            "p95": 1.0379134999999988
+          },
+          "search_count": {
+            "max": 12,
+            "mean": 8.0,
+            "median": 7.5,
+            "min": 6,
+            "n": 30,
+            "p05": 6.0,
+            "p95": 12.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 4,
+            "mean": 2.6666666666666665,
+            "median": 2.5,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 4.0
+          },
+          "via_count": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "wall_ms": {
+            "max": 271.907404,
+            "mean": 226.1169353666667,
+            "median": 223.2246225,
+            "min": 190.442971,
+            "n": 30,
+            "p05": 195.5824742,
+            "p95": 264.5668869
+          },
+          "wirelength": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          }
+        },
+        "observations": 30,
+        "termination_reasons": {
+          "oscillation": 30
+        }
+      }
+    },
+    "unknown_feasibility": {
+      "d0": {
+        "complete_rate": 0.5,
+        "complete_zero_overflow_rate": 0.5,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "completed_iterations": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "edges_examined": {
+            "max": 3481,
+            "mean": 1704.3333333333333,
+            "median": 1096.5,
+            "min": 655,
+            "n": 30,
+            "p05": 655.0,
+            "p95": 3481.0
+          },
+          "failed_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 819,
+            "mean": 455.0,
+            "median": 325.0,
+            "min": 222,
+            "n": 30,
+            "p05": 222.0,
+            "p95": 819.0
+          },
+          "objective": {
+            "max": 142,
+            "mean": 110.33333333333333,
+            "median": 126.5,
+            "min": 58,
+            "n": 30,
+            "p05": 58.0,
+            "p95": 142.0
+          },
+          "reroute_attempts": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "runtime_ms": {
+            "max": 15.7807,
+            "mean": 4.359,
+            "median": 2.8183100000000003,
+            "min": 1.37392,
+            "n": 30,
+            "p05": 1.4916775,
+            "p95": 9.478866499999997
+          },
+          "search_count": {
+            "max": 10,
+            "mean": 8.0,
+            "median": 8.0,
+            "min": 5,
+            "n": 30,
+            "p05": 5.0,
+            "p95": 10.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 2,
+            "mean": 0.6666666666666666,
+            "median": 0.5,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 2.0
+          },
+          "via_count": {
+            "max": 9,
+            "mean": 5.833333333333333,
+            "median": 6.5,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 9.0
+          },
+          "wall_ms": {
+            "max": 576.767219,
+            "mean": 289.54541770000003,
+            "median": 248.14942250000001,
+            "min": 211.136134,
+            "n": 30,
+            "p05": 224.2158607,
+            "p95": 499.81415269999957
+          },
+          "wirelength": {
+            "max": 59,
+            "mean": 41.833333333333336,
+            "median": 42.0,
+            "min": 28,
+            "n": 30,
+            "p05": 28.0,
+            "p95": 59.0
+          }
+        },
+        "observations": 30,
+        "termination_reasons": {
+          "iteration_limit": 15,
+          "success": 15
+        }
+      },
+      "d1": {
+        "complete_rate": 0.5,
+        "complete_zero_overflow_rate": 0.5,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2,
+            "mean": 1.5,
+            "median": 1.5,
+            "min": 1,
+            "n": 30,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "completed_iterations": {
+            "max": 2,
+            "mean": 1.5,
+            "median": 1.5,
+            "min": 1,
+            "n": 30,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "edges_examined": {
+            "max": 6962,
+            "mean": 3845.5,
+            "median": 2949.0,
+            "min": 1818,
+            "n": 30,
+            "p05": 1818.0,
+            "p95": 6962.0
+          },
+          "failed_reroutes": {
+            "max": 4,
+            "mean": 1.3333333333333333,
+            "median": 1.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 4.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 1638,
+            "mean": 1048.8333333333333,
+            "median": 916.5,
+            "min": 522,
+            "n": 30,
+            "p05": 522.0,
+            "p95": 1638.0
+          },
+          "objective": {
+            "max": 142,
+            "mean": 110.33333333333333,
+            "median": 126.5,
+            "min": 58,
+            "n": 30,
+            "p05": 58.0,
+            "p95": 142.0
+          },
+          "reroute_attempts": {
+            "max": 10,
+            "mean": 6.5,
+            "median": 6.0,
+            "min": 3,
+            "n": 30,
+            "p05": 3.0,
+            "p95": 10.0
+          },
+          "runtime_ms": {
+            "max": 20.0122,
+            "mean": 10.296895333333334,
+            "median": 7.11796,
+            "min": 2.91325,
+            "n": 30,
+            "p05": 3.542739,
+            "p95": 19.576655
+          },
+          "search_count": {
+            "max": 24,
+            "mean": 19.833333333333332,
+            "median": 20.5,
+            "min": 10,
+            "n": 30,
+            "p05": 10.0,
+            "p95": 24.0
+          },
+          "successful_reroutes": {
+            "max": 8,
+            "mean": 5.166666666666667,
+            "median": 5.0,
+            "min": 3,
+            "n": 30,
+            "p05": 3.0,
+            "p95": 8.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 2,
+            "mean": 0.6666666666666666,
+            "median": 0.5,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 2.0
+          },
+          "via_count": {
+            "max": 9,
+            "mean": 5.833333333333333,
+            "median": 6.5,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 9.0
+          },
+          "wall_ms": {
+            "max": 328.413131,
+            "mean": 252.27820143333335,
+            "median": 245.5266355,
+            "min": 223.511097,
+            "n": 30,
+            "p05": 226.92513165,
+            "p95": 312.12224495
+          },
+          "wirelength": {
+            "max": 59,
+            "mean": 41.833333333333336,
+            "median": 42.0,
+            "min": 28,
+            "n": 30,
+            "p05": 28.0,
+            "p95": 59.0
+          }
+        },
+        "observations": 30,
+        "termination_reasons": {
+          "oscillation": 15,
+          "success": 15
+        }
+      },
+      "d2": {
+        "complete_rate": 0.5,
+        "complete_zero_overflow_rate": 0.5,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2,
+            "mean": 1.5,
+            "median": 1.5,
+            "min": 1,
+            "n": 30,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "completed_iterations": {
+            "max": 2,
+            "mean": 1.5,
+            "median": 1.5,
+            "min": 1,
+            "n": 30,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "edges_examined": {
+            "max": 6962,
+            "mean": 3845.5,
+            "median": 2949.0,
+            "min": 1818,
+            "n": 30,
+            "p05": 1818.0,
+            "p95": 6962.0
+          },
+          "failed_reroutes": {
+            "max": 4,
+            "mean": 1.3333333333333333,
+            "median": 1.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 4.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 1638,
+            "mean": 1048.8333333333333,
+            "median": 916.5,
+            "min": 522,
+            "n": 30,
+            "p05": 522.0,
+            "p95": 1638.0
+          },
+          "objective": {
+            "max": 142,
+            "mean": 110.33333333333333,
+            "median": 126.5,
+            "min": 58,
+            "n": 30,
+            "p05": 58.0,
+            "p95": 142.0
+          },
+          "reroute_attempts": {
+            "max": 10,
+            "mean": 6.5,
+            "median": 6.0,
+            "min": 3,
+            "n": 30,
+            "p05": 3.0,
+            "p95": 10.0
+          },
+          "runtime_ms": {
+            "max": 18.1738,
+            "mean": 9.726282333333334,
+            "median": 9.456489999999999,
+            "min": 3.48418,
+            "n": 30,
+            "p05": 3.518416,
+            "p95": 16.56376
+          },
+          "search_count": {
+            "max": 24,
+            "mean": 19.833333333333332,
+            "median": 20.5,
+            "min": 10,
+            "n": 30,
+            "p05": 10.0,
+            "p95": 24.0
+          },
+          "successful_reroutes": {
+            "max": 8,
+            "mean": 5.166666666666667,
+            "median": 5.0,
+            "min": 3,
+            "n": 30,
+            "p05": 3.0,
+            "p95": 8.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 2,
+            "mean": 0.6666666666666666,
+            "median": 0.5,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 2.0
+          },
+          "via_count": {
+            "max": 9,
+            "mean": 5.833333333333333,
+            "median": 6.5,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 9.0
+          },
+          "wall_ms": {
+            "max": 336.678003,
+            "mean": 258.5602179333333,
+            "median": 250.554398,
+            "min": 216.236061,
+            "n": 30,
+            "p05": 218.01254665,
+            "p95": 318.9092963499999
+          },
+          "wirelength": {
+            "max": 59,
+            "mean": 41.833333333333336,
+            "median": 42.0,
+            "min": 28,
+            "n": 30,
+            "p05": 28.0,
+            "p95": 59.0
+          }
+        },
+        "observations": 30,
+        "termination_reasons": {
+          "oscillation": 15,
+          "success": 15
+        }
+      },
+      "d3": {
+        "complete_rate": 0.5,
+        "complete_zero_overflow_rate": 0.5,
+        "metrics": {
+          "attempted_iterations": {
+            "max": 2,
+            "mean": 1.5,
+            "median": 1.5,
+            "min": 1,
+            "n": 30,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "completed_iterations": {
+            "max": 2,
+            "mean": 1.5,
+            "median": 1.5,
+            "min": 1,
+            "n": 30,
+            "p05": 1.0,
+            "p95": 2.0
+          },
+          "edges_examined": {
+            "max": 3481,
+            "mean": 1819.0,
+            "median": 1292.5,
+            "min": 791,
+            "n": 30,
+            "p05": 791.0,
+            "p95": 3481.0
+          },
+          "failed_reroutes": {
+            "max": 4,
+            "mean": 1.3333333333333333,
+            "median": 1.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 4.0
+          },
+          "max_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "nodes_expanded": {
+            "max": 819,
+            "mean": 490.0,
+            "median": 389.5,
+            "min": 261,
+            "n": 30,
+            "p05": 261.0,
+            "p95": 819.0
+          },
+          "objective": {
+            "max": 142,
+            "mean": 110.33333333333333,
+            "median": 126.5,
+            "min": 58,
+            "n": 30,
+            "p05": 58.0,
+            "p95": 142.0
+          },
+          "reroute_attempts": {
+            "max": 4,
+            "mean": 1.3333333333333333,
+            "median": 1.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 4.0
+          },
+          "runtime_ms": {
+            "max": 12.6919,
+            "mean": 5.398737666666666,
+            "median": 4.323995,
+            "min": 1.28634,
+            "n": 30,
+            "p05": 2.3780215,
+            "p95": 11.209384999999994
+          },
+          "search_count": {
+            "max": 12,
+            "mean": 9.333333333333334,
+            "median": 10.0,
+            "min": 5,
+            "n": 30,
+            "p05": 5.0,
+            "p95": 12.0
+          },
+          "successful_reroutes": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "total_overflow": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 0.0
+          },
+          "unrouted_nets": {
+            "max": 2,
+            "mean": 0.6666666666666666,
+            "median": 0.5,
+            "min": 0,
+            "n": 30,
+            "p05": 0.0,
+            "p95": 2.0
+          },
+          "via_count": {
+            "max": 9,
+            "mean": 5.833333333333333,
+            "median": 6.5,
+            "min": 2,
+            "n": 30,
+            "p05": 2.0,
+            "p95": 9.0
+          },
+          "wall_ms": {
+            "max": 467.903635,
+            "mean": 289.3933381333334,
+            "median": 279.455352,
+            "min": 229.734053,
+            "n": 30,
+            "p05": 234.25541875,
+            "p95": 372.3429691
+          },
+          "wirelength": {
+            "max": 59,
+            "mean": 41.833333333333336,
+            "median": 42.0,
+            "min": 28,
+            "n": 30,
+            "p05": 28.0,
+            "p95": 59.0
+          }
+        },
+        "observations": 30,
+        "termination_reasons": {
+          "oscillation": 15,
+          "zero_overflow": 15
+        }
+      }
+    }
+  },
+  "primary_contrasts": {
+    "d1-vs-d0": {
+      "absolute_effect": 0.0,
+      "alternative_mean": 1.0,
+      "baseline_mean": 1.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "layout_differences": {
+        "feasible_competing_01": 0.0,
+        "feasible_competing_02": 0.0,
+        "feasible_competing_03": 0.0,
+        "feasible_competing_04": 0.0,
+        "feasible_competing_05": 0.0,
+        "feasible_competing_06": 0.0,
+        "feasible_competing_07": 0.0,
+        "feasible_competing_08": 0.0,
+        "feasible_competing_09": 0.0,
+        "feasible_competing_10": 0.0,
+        "feasible_competing_11": 0.0,
+        "feasible_competing_12": 0.0,
+        "feasible_high_contention_01": 0.0,
+        "feasible_high_contention_02": 0.0,
+        "feasible_high_contention_03": 0.0,
+        "feasible_high_contention_04": 0.0,
+        "feasible_high_contention_05": 0.0,
+        "feasible_high_contention_06": 0.0,
+        "feasible_high_contention_07": 0.0,
+        "feasible_high_contention_08": 0.0,
+        "feasible_high_contention_09": 0.0,
+        "feasible_high_contention_10": 0.0,
+        "feasible_high_contention_11": 0.0,
+        "feasible_high_contention_12": 0.0,
+        "low_feasible_01": 0.0,
+        "low_feasible_02": 0.0,
+        "low_feasible_03": 0.0,
+        "low_feasible_04": 0.0,
+        "low_feasible_05": 0.0,
+        "low_feasible_06": 0.0,
+        "low_feasible_07": 0.0,
+        "low_feasible_08": 0.0,
+        "low_feasible_09": 0.0,
+        "low_feasible_10": 0.0,
+        "low_feasible_11": 0.0,
+        "low_feasible_12": 0.0
+      },
+      "relative_effect": 0.0
+    },
+    "d2-vs-d1": {
+      "absolute_effect": 0.0,
+      "alternative_mean": 1.0,
+      "baseline_mean": 1.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "layout_differences": {
+        "feasible_competing_01": 0.0,
+        "feasible_competing_02": 0.0,
+        "feasible_competing_03": 0.0,
+        "feasible_competing_04": 0.0,
+        "feasible_competing_05": 0.0,
+        "feasible_competing_06": 0.0,
+        "feasible_competing_07": 0.0,
+        "feasible_competing_08": 0.0,
+        "feasible_competing_09": 0.0,
+        "feasible_competing_10": 0.0,
+        "feasible_competing_11": 0.0,
+        "feasible_competing_12": 0.0,
+        "feasible_high_contention_01": 0.0,
+        "feasible_high_contention_02": 0.0,
+        "feasible_high_contention_03": 0.0,
+        "feasible_high_contention_04": 0.0,
+        "feasible_high_contention_05": 0.0,
+        "feasible_high_contention_06": 0.0,
+        "feasible_high_contention_07": 0.0,
+        "feasible_high_contention_08": 0.0,
+        "feasible_high_contention_09": 0.0,
+        "feasible_high_contention_10": 0.0,
+        "feasible_high_contention_11": 0.0,
+        "feasible_high_contention_12": 0.0,
+        "low_feasible_01": 0.0,
+        "low_feasible_02": 0.0,
+        "low_feasible_03": 0.0,
+        "low_feasible_04": 0.0,
+        "low_feasible_05": 0.0,
+        "low_feasible_06": 0.0,
+        "low_feasible_07": 0.0,
+        "low_feasible_08": 0.0,
+        "low_feasible_09": 0.0,
+        "low_feasible_10": 0.0,
+        "low_feasible_11": 0.0,
+        "low_feasible_12": 0.0
+      },
+      "relative_effect": 0.0
+    },
+    "d3-vs-d2": {
+      "absolute_effect": 0.0,
+      "alternative_mean": 1.0,
+      "baseline_mean": 1.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "layout_differences": {
+        "feasible_competing_01": 0.0,
+        "feasible_competing_02": 0.0,
+        "feasible_competing_03": 0.0,
+        "feasible_competing_04": 0.0,
+        "feasible_competing_05": 0.0,
+        "feasible_competing_06": 0.0,
+        "feasible_competing_07": 0.0,
+        "feasible_competing_08": 0.0,
+        "feasible_competing_09": 0.0,
+        "feasible_competing_10": 0.0,
+        "feasible_competing_11": 0.0,
+        "feasible_competing_12": 0.0,
+        "feasible_high_contention_01": 0.0,
+        "feasible_high_contention_02": 0.0,
+        "feasible_high_contention_03": 0.0,
+        "feasible_high_contention_04": 0.0,
+        "feasible_high_contention_05": 0.0,
+        "feasible_high_contention_06": 0.0,
+        "feasible_high_contention_07": 0.0,
+        "feasible_high_contention_08": 0.0,
+        "feasible_high_contention_09": 0.0,
+        "feasible_high_contention_10": 0.0,
+        "feasible_high_contention_11": 0.0,
+        "feasible_high_contention_12": 0.0,
+        "low_feasible_01": 0.0,
+        "low_feasible_02": 0.0,
+        "low_feasible_03": 0.0,
+        "low_feasible_04": 0.0,
+        "low_feasible_05": 0.0,
+        "low_feasible_06": 0.0,
+        "low_feasible_07": 0.0,
+        "low_feasible_08": 0.0,
+        "low_feasible_09": 0.0,
+        "low_feasible_10": 0.0,
+        "low_feasible_11": 0.0,
+        "low_feasible_12": 0.0
+      },
+      "relative_effect": 0.0
+    }
+  },
+  "strata": {
+    "feasible_competing": {
+      "d0": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      },
+      "d1": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      },
+      "d2": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      },
+      "d3": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      }
+    },
+    "feasible_high_contention": {
+      "d0": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      },
+      "d1": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      },
+      "d2": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      },
+      "d3": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      }
+    },
+    "infeasible_control": {
+      "d0": {
+        "complete": 0,
+        "complete_zero_overflow": 0,
+        "observations": 30
+      },
+      "d1": {
+        "complete": 0,
+        "complete_zero_overflow": 0,
+        "observations": 30
+      },
+      "d2": {
+        "complete": 0,
+        "complete_zero_overflow": 0,
+        "observations": 30
+      },
+      "d3": {
+        "complete": 0,
+        "complete_zero_overflow": 0,
+        "observations": 30
+      }
+    },
+    "low_feasible": {
+      "d0": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      },
+      "d1": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      },
+      "d2": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      },
+      "d3": {
+        "complete": 60,
+        "complete_zero_overflow": 60,
+        "observations": 60
+      }
+    },
+    "unknown_stress": {
+      "d0": {
+        "complete": 15,
+        "complete_zero_overflow": 15,
+        "observations": 30
+      },
+      "d1": {
+        "complete": 15,
+        "complete_zero_overflow": 15,
+        "observations": 30
+      },
+      "d2": {
+        "complete": 15,
+        "complete_zero_overflow": 15,
+        "observations": 30
+      },
+      "d3": {
+        "complete": 15,
+        "complete_zero_overflow": 15,
+        "observations": 30
+      }
+    }
+  }
+}

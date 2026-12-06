@@ -1,0 +1,16 @@
+{
+  "barrier_column": 3,
+  "net": "Net1",
+  "source": [
+    0,
+    3,
+    0
+  ],
+  "status": "CERTIFIED_INFEASIBLE",
+  "target": [
+    0,
+    0,
+    5
+  ],
+  "type": "complete_barrier"
+}

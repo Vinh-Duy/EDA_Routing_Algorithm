@@ -1,0 +1,14 @@
+{
+  "schema_version": 4,
+  "routing_mode": "physical_capacity",
+  "mode": "hard",
+  "variant": "d2",
+  "algorithm": "negotiated_dijkstra",
+  "success": false,
+  "termination_reason": "oscillation",
+  "dimensions": [1,5,7],
+  "configuration": {"present_alpha":100,"history_beta":50,"max_iterations":3,"runtime_budget_ms":1000,"net_order":"numeric","selective_limit":64},
+  "metrics": {"attempted_iterations":2,"completed_iterations":2,"reroute_attempts":6,"successful_reroutes":0,"failed_reroutes":6,"nodes_expanded":117,"edges_examined":294,"search_count":9,"runtime_ms":0.174735,"initial_quality":{"valid":false,"unrouted":3,"total_overflow":0,"max_overflow":0,"objective":0,"wirelength":0,"vias":0},"final_quality":{"valid":false,"unrouted":3,"total_overflow":0,"max_overflow":0,"objective":0,"wirelength":0,"vias":0},"incumbent_quality":{"valid":false,"unrouted":3,"total_overflow":0,"max_overflow":0,"objective":0,"wirelength":0,"vias":0},"wirelength":0,"via_count":0,"objective":0,"total_overflow":0,"max_overflow":0,"unrouted_nets":3},
+  "nets": [{"name":"Net1","routed":false,"edges":[]},{"name":"Net2","routed":false,"edges":[]},{"name":"Net3","routed":false,"edges":[]}],
+  "trace": ["iteration=1 reroutes=3 failed=3 usage=0","iteration=2 reroutes=6 failed=6 usage=0"]
+}

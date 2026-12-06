@@ -1,0 +1,14 @@
+{
+  "schema_version": 4,
+  "routing_mode": "physical_capacity",
+  "mode": "hard",
+  "variant": "d2",
+  "algorithm": "negotiated_dijkstra",
+  "success": true,
+  "termination_reason": "success",
+  "dimensions": [1,6,7],
+  "configuration": {"present_alpha":100,"history_beta":50,"max_iterations":3,"runtime_budget_ms":1000,"net_order":"numeric","selective_limit":64},
+  "metrics": {"attempted_iterations":1,"completed_iterations":1,"reroute_attempts":3,"successful_reroutes":3,"failed_reroutes":0,"nodes_expanded":48,"edges_examined":134,"search_count":6,"runtime_ms":0.721596,"initial_quality":{"valid":true,"unrouted":0,"total_overflow":0,"max_overflow":0,"objective":18,"wirelength":18,"vias":0},"final_quality":{"valid":true,"unrouted":0,"total_overflow":0,"max_overflow":0,"objective":18,"wirelength":18,"vias":0},"incumbent_quality":{"valid":true,"unrouted":0,"total_overflow":0,"max_overflow":0,"objective":18,"wirelength":18,"vias":0},"wirelength":18,"via_count":0,"objective":18,"total_overflow":0,"max_overflow":0,"unrouted_nets":0},
+  "nets": [{"name":"Net1","routed":true,"edges":[[{"z":0,"x":0,"y":0},{"z":0,"x":0,"y":1}],[{"z":0,"x":0,"y":1},{"z":0,"x":0,"y":2}],[{"z":0,"x":0,"y":2},{"z":0,"x":0,"y":3}],[{"z":0,"x":0,"y":3},{"z":0,"x":0,"y":4}],[{"z":0,"x":0,"y":4},{"z":0,"x":0,"y":5}],[{"z":0,"x":0,"y":5},{"z":0,"x":0,"y":6}]]},{"name":"Net2","routed":true,"edges":[[{"z":0,"x":1,"y":0},{"z":0,"x":1,"y":1}],[{"z":0,"x":1,"y":1},{"z":0,"x":1,"y":2}],[{"z":0,"x":1,"y":2},{"z":0,"x":1,"y":3}],[{"z":0,"x":1,"y":3},{"z":0,"x":1,"y":4}],[{"z":0,"x":1,"y":4},{"z":0,"x":1,"y":5}],[{"z":0,"x":1,"y":5},{"z":0,"x":1,"y":6}]]},{"name":"Net3","routed":true,"edges":[[{"z":0,"x":2,"y":0},{"z":0,"x":2,"y":1}],[{"z":0,"x":2,"y":1},{"z":0,"x":2,"y":2}],[{"z":0,"x":2,"y":2},{"z":0,"x":2,"y":3}],[{"z":0,"x":2,"y":3},{"z":0,"x":2,"y":4}],[{"z":0,"x":2,"y":4},{"z":0,"x":2,"y":5}],[{"z":0,"x":2,"y":5},{"z":0,"x":2,"y":6}]]}],
+  "trace": ["iteration=1 reroutes=3 failed=0 usage=18"]
+}

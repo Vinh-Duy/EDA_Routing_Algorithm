@@ -1,0 +1,15 @@
+{
+  "net": "Net1",
+  "source": [
+    0,
+    1,
+    0
+  ],
+  "status": "CERTIFIED_INFEASIBLE",
+  "target": [
+    0,
+    4,
+    6
+  ],
+  "type": "complete_barrier"
+}
