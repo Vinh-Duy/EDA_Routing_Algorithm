@@ -3,15 +3,18 @@ CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -Wpedantic
 PYTHON ?= python3
 HEADERS := $(wildcard src/*.hpp)
 
-.PHONY: all test sanitize benchmark figures clean
+.PHONY: all test sanitize benchmark figures visualize ci clean
 all: router
 router: src/main.cpp $(HEADERS) benchmarks/record_build.py Makefile
 	$(CXX) $(CXXFLAGS) src/main.cpp -o $@
 	$(PYTHON) benchmarks/record_build.py --compiler="$(CXX)" --flags="$(CXXFLAGS)"
+build/multinet-layout-config-parser: benchmarks/parse_layout_config.cpp $(HEADERS)
+	mkdir -p build
+	$(CXX) -std=c++17 -Isrc benchmarks/parse_layout_config.cpp -o $@
 build/test_router: tests/test_router.cpp $(HEADERS)
 	mkdir -p build
 	$(CXX) $(CXXFLAGS) -Isrc tests/test_router.cpp -o $@
-test: router build/test_router
+test: router build/test_router build/multinet-layout-config-parser
 	./build/test_router
 	$(PYTHON) -m unittest discover -s tests -v
 sanitize:
@@ -22,5 +25,11 @@ benchmark: router
 	$(PYTHON) benchmarks/run_benchmarks.py --skip-build --repetitions 20
 figures:
 	$(PYTHON) benchmarks/plot_results.py --csv build/benchmarks/results.csv --output-dir build/benchmarks/figures
+visualize:
+	python3 visualize.py --input output.json --png build/routing.png --no-show
+ci: router build/test_router build/multinet-layout-config-parser
+	./build/test_router
+	$(PYTHON) -m unittest discover -s tests -v
+	python3 tests/smoke_cli.py
 clean:
-	rm -f router build/test_router build/test_router_sanitized build/router-build.json
+	rm -f router build/test_router build/test_router_sanitized build/router-build.json build/multinet-layout-config-parser

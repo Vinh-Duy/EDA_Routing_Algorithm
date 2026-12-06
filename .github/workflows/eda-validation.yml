@@ -40,6 +40,7 @@ jobs:
           make CXX="$EDA_CXX" PYTHON=python 2>&1 | tee build/ci-logs/build.log
           make test CXX="$EDA_CXX" PYTHON=python 2>&1 | tee build/ci-logs/tests.log
           python tests/smoke_cli.py 2>&1 | tee build/ci-logs/smoke.log
+          python benchmarks/verify_phase_e_multinet_replacement_final.py 2>&1 | tee build/ci-logs/multinet-replacement-execution.log
       - name: Upload diagnostics
         if: always()
         uses: actions/upload-artifact@v6
@@ -98,7 +99,8 @@ jobs:
           set -euo pipefail
           mkdir -p build/ci-logs
           make PYTHON=python 2>&1 | tee build/ci-logs/build.log
-          python -m unittest discover -s tests -p test_cli.py -v 2>&1 | tee build/ci-logs/visualization.log
+          python -m unittest discover -s tests -p 'test_cli.py' -v 2>&1 | tee build/ci-logs/visualization.log
+          python -m unittest discover -s tests -p 'test_visualize.py' -v 2>&1 | tee build/ci-logs/static-visualization.log
       - name: Upload diagnostics
         if: always()
         uses: actions/upload-artifact@v6
