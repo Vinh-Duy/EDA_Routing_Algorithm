@@ -27,8 +27,29 @@ def main():
     if layout_count!=60 or unique_layouts!=60: errors.append('layout count mismatch')
     if schedule_count!=1800 or ledger_count!=1800: errors.append('observation count mismatch')
     if len(set(scheduled_ids))!=1800 or len(set(ledger_ids))!=1800 or set(scheduled_ids)!=set(ledger_ids): errors.append('schedule/ledger reconciliation mismatch')
-    if statuses!={'PENDING'}: errors.append('ledger not all PENDING')
-    if any(x.get('attempts') for x in ld['observations']): errors.append('scored attempts exist')
+    attempts=sum(len(x.get('attempts',[])) for x in ld['observations'])
+    initial_pending=statuses=={'PENDING'} and attempts==0
+    known_statuses={
+        'PENDING','RUNNING','COMPLETED_COMPLETE','COMPLETED_INCOMPLETE',
+        'COMPLETED_OVERFLOW','TIMEOUT','PROCESS_ERROR','VALIDATION_ERROR',
+        'INFRASTRUCTURE_ERROR','INTERRUPTED','MISSING_OUTPUT','INVALID_RESULT',
+    }
+    if not statuses.issubset(known_statuses): errors.append('unknown ledger status')
+    fatal_statuses={
+        'PROCESS_ERROR','VALIDATION_ERROR','INFRASTRUCTURE_ERROR','INTERRUPTED',
+        'MISSING_OUTPUT','INVALID_RESULT',
+    }
+    aborted=bool(statuses & fatal_statuses)
+    in_progress=not aborted and bool(statuses & {'PENDING','RUNNING'})
+    completed=not aborted and not in_progress
+    for row in ld['observations']:
+        row_attempts=row.get('attempts',[])
+        if row['status']=='PENDING' and row_attempts:
+            errors.append('pending observation has attempts '+row['observation_id'])
+        if row['status']!='PENDING' and not row_attempts:
+            errors.append('non-pending observation has no attempt '+row['observation_id'])
+    if initial_pending:
+        if campaign.get('ledger_sha256')!=sha(ledger): errors.append('ledger hash mismatch')
     for layout in ds['layouts']:
         p=ROOT/layout['layout']; c=ROOT/layout['config']
         if sha(p)!=layout['layout_sha256']: errors.append('layout hash mismatch '+layout['case_id'])
@@ -39,8 +60,27 @@ def main():
     if recomputed!=campaign['campaign_fingerprint']: errors.append('campaign fingerprint mismatch')
     if campaign.get('dataset_manifest_sha256')!=sha(dataset): errors.append('dataset manifest hash mismatch')
     if campaign.get('schedule_sha256')!=sha(schedule): errors.append('schedule hash mismatch')
-    if campaign.get('ledger_sha256')!=sha(ledger): errors.append('ledger hash mismatch')
-    print(json.dumps({'valid':not errors,'unique_layouts':unique_layouts,'scheduled_observations':schedule_count,'ledger_observations':ledger_count,'statuses':sorted(statuses),'errors':errors,'campaign_fingerprint':campaign['campaign_fingerprint'],'fingerprint_recomputed':recomputed},sort_keys=True))
+    if initial_pending:
+        if campaign.get('ledger_sha256')!=sha(ledger): errors.append('ledger hash mismatch')
+    source_fingerprints_match=(
+        campaign.get('runner_sha256')==sha(ROOT/'benchmarks/phase_e_runner.py')
+        and campaign.get('physical_validator_sha256')==sha(ROOT/'benchmarks/validate_physical.py')
+        and campaign.get('legacy_validator_sha256')==sha(ROOT/'benchmarks/validate_legacy_output.py')
+        and campaign.get('executable_sha256')==sha(ROOT/'router')
+    )
+    if not aborted and not completed and not source_fingerprints_match:
+        errors.append('protected source or executable fingerprint mismatch')
+    if initial_pending:
+        state='INITIAL_ALL_PENDING'
+    elif aborted:
+        state='ABORTED_VALIDATION_INTEGRATION_FAILURE'
+    elif in_progress:
+        state='AUTHORIZED_IN_PROGRESS'
+    elif completed:
+        state='COMPLETED'
+    else:
+        state='UNKNOWN'
+    print(json.dumps({'valid':not errors,'campaign_state':state,'source_fingerprints_match':source_fingerprints_match,'unique_layouts':unique_layouts,'scheduled_observations':schedule_count,'ledger_observations':ledger_count,'attempts':attempts,'statuses':sorted(statuses),'errors':errors,'campaign_fingerprint':campaign['campaign_fingerprint'],'fingerprint_recomputed':recomputed},sort_keys=True))
     raise SystemExit(0 if not errors else 1)
 
 if __name__=='__main__': main()
