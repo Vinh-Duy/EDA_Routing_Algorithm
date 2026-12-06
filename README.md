@@ -1,229 +1,161 @@
-# Independent Technical Project — VLSI Routing and Algorithm Evaluation
+# EDA Routing Algorithm
 
-A C++17 project exploring how graph search connects circuit terminals across
-multiple routing layers while avoiding obstacles and conflicts. The simplified
-grid model connects algorithm implementation with concepts from semiconductor
-interconnect design. It is an undergraduate educational project, not an industrial
-EDA tool or a complete physical-design workflow.
+A C++17 educational routing project that connects graph-search algorithms with layered-grid circuit routing. It includes legacy BFS, Dijkstra, and A* routing; multi-terminal tree growth; multi-source terminal attachment; capacity-aware physical routing; and D0–D3 negotiated-congestion variants, with independent Python output validators.
 
-The project implements established A*, Dijkstra, BFS, and rip-up/reroute methods.
-Its engineering work includes explicit constraints, independent validation,
-deterministic testing, visualization, and reproducible comparisons. No new
-shortest-path algorithm or global routing optimality is claimed.
+![Layered-grid route showing terminals, obstacles, routed segments, and vias](benchmarks/figures/routing_example.png)
 
-## Routing model
+*Representative multilayer routing visualization generated from a project layout and route output.*
 
-- **A*** and **Dijkstra** use the same weighted costs; A* adds a consistent
-  Manhattan heuristic. **BFS** minimizes unweighted graph-edge count.
-- Planar edges cost 1; adjacent-layer transitions (VIAs) cost 6. Occupied cells
-  and past conflicts add temporary search penalties.
-- A net may have the legacy S/T pair or additional P terminals. Every terminal
-  must connect into a legal, mutually disjoint route tree. Partial trees and
-  cross-net conflicts are unsuccessful results.
-- Numeric net order is the default. Optional reverse order changes scheduling
-  while preserving net identities. Full rip-up/reroute retains congestion history.
-  BFS stops after one pass because these weights cannot change its paths.
+## Key Technical Achievements
 
-## Build and run
+- **37.49% fewer expanded nodes** with multi-source terminal selection than repeated search.
+- **25.64% fewer shortest-path searches** than repeated search.
+- **39.30% lower measured mean runtime** in the evaluated synthetic single-net corpus (0.1986 ms versus 0.3272 ms on the tested machine).
+- **Unchanged observed complete-route quality** for paired complete outcomes: wirelength, VIA count, and weighted objective were identical.
+- **2,760 independently validated experimental observations across 108 layouts**, in two separate completed campaigns. These are execution counts, not 2,760 successful complete routes, and the campaigns are not pooled statistically.
+- **100% complete zero-overflow routing** for all four D0–D3 variants on the 36 independently certified feasible multi-net layouts.
+- **32 C++ test groups, 82 passing Python tests, and 32 ASan/UBSan test groups** in the latest local verification; two optional Python plotting tests were skipped.
+- **Independent release audit and clean-source reproducibility checks passed**, including legacy and physical-routing examples, output validation, and visualization generation.
 
-Requires a C++17 compiler, Make, and Python 3.10+. No third-party C++ dependencies.
-Run from the repository root:
+> **Scope:** This is an educational grid-routing model, not an industrial router or a complete physical-design flow. Performance measurements below apply only to the evaluated synthetic workloads.
+
+The positive search and runtime findings are limited to this synthetic corpus and implementation; they are not general algorithm guarantees. For the complete methodology, intervals, and limitations, see the [technical report](docs/TECHNICAL_REPORT.md).
+
+## Routing capabilities
+
+| Area | Implemented capabilities |
+|---|---|
+| Search | BFS, Dijkstra, A*, repeated and multi-source nearest-terminal selection |
+| Routing | 2D/3D layered grids, obstacles, source/target pins, multi-terminal tree growth |
+| Physical model | Capacity-based routing, hard/soft capacities, VIA and movement costs, blocked edges, preferred directions, overflow metrics |
+| Congestion variants | D0, D1, D2, and D3 negotiated-congestion modes |
+| Verification | Independent route validators, mutation tests, bounded exact references, and process-safe benchmark runners |
+
+## Architecture
+
+The implementation keeps route generation and independent output checking separate:
+
+```text
+layout/config
+     │
+     ▼
+parser → routing/search engine → route JSON + metrics
+                                      │
+                                      ▼
+                         independent Python validator
+```
+
+Core components include the C++ layout and physical-config parsers, graph-search implementations, routing engine, physical resource model, negotiated-congestion engine, and deterministic JSON output. See [Architecture](docs/ARCHITECTURE.md) for component responsibilities and resource-ownership details.
+
+## Experimental results
+
+### Single-net search comparison
+
+In the completed synthetic single-net campaign (60 layouts; 1,800 observations), both selectors completed 285 of 300 E1 observations. Across all scheduled E1 observations, repeated selection used 45,170 expanded nodes and 1,755 searches; multi-source selection used 28,235 nodes and 1,305 searches. Mean measured runtime was 0.3272 ms and 0.1986 ms, respectively. Among paired complete routes, wirelength, VIA count, and weighted objective were identical.
+
+![Repeated versus multi-source selector results](benchmarks/phase_e/candidate_20261205/analysis/e1-selector-summary.png)
+
+*Measured selector work and outcomes in the synthetic single-net campaign; runtime is specific to the tested environment.*
+
+### Multi-net variants
+
+In the separate replacement campaign (48 layouts; 960 observations), the ledger contains 780 complete and 180 valid incomplete outcomes. On the 36 certified feasible layouts, D0–D3 each achieved complete zero-overflow routing for all observations. Paired primary effects were zero. D1 and D2 increased search work without observed feasibility or route-quality improvement; D3 matched D0 search work on this feasible population.
+
+![D0-D3 complete zero-overflow results on certified feasible layouts](benchmarks/phase_e_multinet_replacement/analysis/certified-feasible-primary.png)
+
+*The certified-feasible result has a ceiling effect: every variant routed every tested feasible layout. The study does not demonstrate a benefit from negotiated congestion.*
+
+![Example validated multi-net route on a feasible layout](benchmarks/figures/multinet-low-feasible-d0.png)
+
+The 36 feasible layouts are only one of three separately reported populations. The campaign also contains six certified infeasible controls and six layouts with unknown feasibility; results for these groups are not combined with the feasible-population finding.
+
+Full results and reproducible analysis are available in the [single-net Phase E report](docs/upgrade/PHASE_E_CONFIRMATORY_RESULTS.md), [multi-net final report](docs/upgrade/PHASE_E_MULTINET_FINAL_RESULTS.md), and [technical report](docs/TECHNICAL_REPORT.md).
+
+## Correctness and verification
+
+```sh
+make clean
+make test
+make sanitize
+make ci
+python3 tests/smoke_cli.py
+python3 benchmarks/verify_evidence.py
+```
+
+The latest local verification recorded 32 C++ test groups, 82 passing Python tests with two optional plotting skips, and 32 ASan/UBSan groups. CLI smoke covered 24 routing cases and 30 benchmark observations. `make ci` is the local CI gate; **hosted GitHub Actions success is not claimed**, as no hosted workflow run was executed for this audit.
+
+## Quick start
+
+Requirements: a C++17 compiler, Make, and Python 3.10 or later.
+
+Build the router, generate a legacy route, and independently validate the output:
 
 ```sh
 make
-./router --input data/chip_layout_hell.txt --algorithm astar --output build/route.json --max-iterations 10
-./router --input benchmarks/steiner/layouts/branch_sharing_saves_cost.txt --terminal-order nearest --output build/nearest.json
+./router --input benchmarks/layouts/simple_2d.txt --algorithm astar --output build/simple-route.json
+python3 benchmarks/validate_output.py --input benchmarks/layouts/simple_2d.txt --output build/simple-route.json
 ./router --help
 ```
 
-Algorithms: `astar`, `dijkstra`, `bfs`. Optional `--net-order numeric|reverse`
-controls cross-net scheduling; `--terminal-order input|nearest` controls
-multi-terminal attachment. Input order remains the default. `--max-iterations`
-bounds total passes. Defaults remain the hell layout, A*, numeric net order,
-input terminal order, ten passes, and `output.json`.
+Example physical-routing run and independent validation:
 
-Exit codes: **0** validated complete routing, **2** incomplete/conflicted routing
-with diagnostic JSON, **1** invalid input/options or I/O failure. JSON distinguishes
-termination reasons, locally valid candidates, globally valid nets, and conflicts.
-Input/output aliases, including symlinks and hardlinks, are rejected. A distinct
-existing output file can still be replaced; writes are not transactional.
+```sh
+./router --physical-routing --physical-config benchmarks/phase_e/heldout/configs/sparse_01.cfg --algorithm dijkstra --congestion d1 --input benchmarks/phase_e/heldout/layouts/sparse_01.txt --output build/physical-route.json
+python3 benchmarks/validate_physical.py benchmarks/phase_e/heldout/layouts/sparse_01.txt benchmarks/phase_e/heldout/configs/sparse_01.cfg build/physical-route.json
+```
 
-Input headers are `rows cols` or `layers rows cols`. Each nonblank row contains
-exactly `cols` tokens: `.` empty, `#` obstacle, `S<number>` source, `T<number>`
-target, and zero or more `P<number>` additional terminals. P tokens repeat the
-owning net ID; each P requires a matching S/T pair. Duplicate S/T pins and
-malformed dimensions are rejected. Net IDs may have gaps. Two-terminal JSON
-keeps its ordered `path`; a multi-terminal net returns a deduplicated `tree_edges`
-list and all terminals. The six original datasets are unchanged by the current
-audit; earlier row repairs are documented in [the original audit](docs/AUDIT.md).
-
-Multi-terminal routing grows a tree deterministically. The default attaches T
-and then P terminals in input order; optional `--terminal-order nearest` selects
-the closest reachable terminal by weighted Dijkstra distance before routing it
-with the requested algorithm. Both are incremental heuristics, not an exact
-Steiner solver. Its only geometric capacity rule is exclusive grid-cell
-ownership across nets; shared cells and edges within one net are allowed.
-
-The separate [single-net exact Steiner reference and paired terminal-order
-evaluation](docs/STEINER_EVALUATION.md) uses Dreyfus-Wagner subset dynamic
-programming, reconstructs a weighted tree, and is independently cross-checked
-against tiny exhaustive edge-subset instances. Its limits and infeasible/
-resource-limited statuses are explicit. It is an evaluation oracle, not a
-production routing algorithm. The older `benchmarks/exact_oracle.py` instead
-solves tiny multi-net vertex-disjoint two-pin path instances; it is not a
-multi-terminal Steiner oracle.
-
-## Test and visualize
-
-Core correctness uses the Python standard library. Plotly/Matplotlib are optional
-for core tests; install them for the complete local gate and figures:
+Python dependencies are optional for routing and validation. Install the documented dependencies if using optional Plotly/Matplotlib features:
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-make clean
-make test PYTHON=.venv/bin/python
-make sanitize
-python3 tests/smoke_cli.py
-python3 benchmarks/verify_evidence.py
-.venv/bin/python visualize.py --input output.json --html build/routing.html --no-show
 ```
 
-The October 18 local verification passed **17 C++ groups, 23 Python tests, and
-ASan/UBSan**, with no skips in the configured virtualenv. The earlier October 17
-gate passed 16 Python tests (15 plus an optional Plotly skip without dependencies).
-Coverage includes 200 seeded Bellman–Ford oracle comparisons, every original fixture, reverse order,
-malformed API layouts, arithmetic bounds, invalid JSON, timeouts, and evidence
-preservation, plus 60 tiny multi-net cases checked against an independent exhaustive
-edge-subset reference. The current suite also checks the single-net Steiner DP
-against an independent brute-force edge-subset enumerator on 50 seeded graphs,
-and verifies nearest-terminal selection, tie-breaking, unreachable candidates,
-and the zero-edge tree-validator boundary. See [the engineering audit](docs/ENGINEERING_AUDIT.md),
-[earlier local records](docs/verification/final.json), and
-[October 18 commands/exit codes](docs/verification/exact/checks.json).
+## Visualization
 
-[EDA validation run #1](https://github.com/Vinh-Duy/EDA_Routing_Algorithm/actions/runs/38993901220)
-**passed on October 17, 2026, for commit `bef67d0`**. All four Ubuntu 24.04 jobs
-succeeded: GCC and Clang correctness, sanitizers, and headless Plotly visualization.
-The [workflow](.github/workflows/eda-validation.yml) runs a small benchmark smoke
-check, not the full archived experiments. This hosted CI result is separate from
-the local verification records and benchmark measurements below; it does not
-remeasure their timings or establish universal portability or performance.
-That run predates the new exact-reference tests; their hosted execution is not yet verified.
-The current workflow's `make test` and CLI smoke gate now include multi-terminal
-fixtures and the tiny edge-subset reference. The updated workflow itself has not
-yet been run by GitHub Actions.
-The November 1 local run additionally covers the Dreyfus-Wagner oracle and
-nearest-terminal regressions: `make test` passed 23 C++ groups and 33 Python
-tests (2 optional Plotly skips), and `python3 tests/smoke_cli.py` passed 24
-routing cases plus 30 benchmark observations with no execution or validation
-errors. The historical evidence verifier also passed for all three 840-row
-benchmark suites and confirmed the preserved measurements, figures, and
-original datasets are unchanged. These are local results, not a hosted CI run.
-
-![Representative validated A* routes](benchmarks/figures/routing_example.png)
-
-The representative image and `output.json` come from earlier verified runs;
-current tests confirm that their route/schema conventions remain supported.
-
-## Evidence and reproduction
-
-The three archived suites each contain **840 measured runs**, with 20 repetitions
-per dataset/algorithm pair. They describe distinct source snapshots:
-
-- [Original default-pass results](benchmarks/RESULTS.md) and
-  [one-pass results](benchmarks/single_pass/RESULTS.md): commit `62022a0`.
-- [BFS early-stop results](benchmarks/early_stop/RESULTS.md): the earlier local
-  source snapshot, reconstructable using [this saved patch](docs/verification/early-stop-source.patch)
-  on `62022a0`. These are historical measurements, not timings of today's source.
-
-The new [robustness appendix](benchmarks/ROBUSTNESS.md) records **150 measured
-runs** on five new obstacle seeds, three algorithms, two net orders, and five
-repetitions per combination. A* and Dijkstra succeed on all five inputs under
-either order; BFS fails all five because conflicts remain. Each input has 12 nets.
-On seed 20261018, A* physical cost changes from 874 to 838 when reversed; on seed
-20261021 it changes from 858 to 902. Neither order is universally better.
-
-The separate [tiny exact-reference study](docs/EXACT_ROUTING.md) checks global
-feasibility and optimal physical cost on six selected examples. It distinguishes
-proven infeasibility from heuristic failure and quantifies feasible solution gaps.
-On one example, numeric A*/Dijkstra cost 11 while the exact optimum is 7; reverse
-order attains 7. These are explanatory counterexamples, not performance statistics.
-The exhaustive tool is capped at 16 traversable cells and four nets; budget
-exhaustion returns `unknown` rather than claiming infeasibility.
-
-The new [paired single-net study](benchmarks/steiner/experiment_20261101_paired/RESULTS.md)
-compares input-order and nearest-next-terminal growth on six identical fixed
-layouts using A*, one pass, and the same complete terminal sets. Five cases are
-oracle-feasible and both strategies attain each exact optimum; both fail the one
-proven-infeasible case. There is no physical-cost improvement in this corpus.
-Nearest performs more searches and expands more nodes on each feasible case;
-the per-case timing differences are small local measurements and are not
-generalizable. Raw outputs and input/source/build hashes are retained.
-
-The follow-up [held-out study](benchmarks/steiner/experiment_20261101_heldout_final/evaluation/RESULTS.md)
-evaluates 60 generated oracle-feasible cases (3–6 terminals, 1–3 layers) and 12
-proven-infeasible controls, using 11 repeated runs per strategy with one warm-up.
-Both methods routed all feasible cases. Nearest reduced the relative gap on 20,
-tied on 36, and increased it on 4; its mean paired gap delta was -0.0488
-(layout-bootstrap 95% interval [-0.0765, -0.0241]). It also expanded a mean
-1,161 nodes versus 77.6 for input order. This favors nearest on this synthetic
-corpus for solution quality, but not search effort; it is not an industrial
-performance claim. A first pilot was superseded after detecting a confound
-between obstacle mode and spatial class; the corrected run uses new seeds and
-orthogonal factor assignment. Both runs and their provenance are retained. The
-final generator, development split, frozen protocol, full seed and rejection
-manifest, per-instance results, raw outputs, and provenance are preserved in the
-linked experiment directory. The graph equivalence check and limitations are
-documented in [the evaluation design](docs/STEINER_EVALUATION.md).
-
-For a new full-suite run, choose a fresh result directory:
+Generate a static PNG from a route and its original layout:
 
 ```sh
-python3 benchmarks/run_benchmarks.py --repetitions 20 --results-dir build/reproduction
-.venv/bin/python benchmarks/plot_results.py --csv build/reproduction/results.csv --output-dir build/reproduction/figures --format png
-python3 benchmarks/verify_evidence.py --suite build/reproduction
+make
+./router --input benchmarks/layouts/multilayer.txt --algorithm astar --output build/multilayer-route.json
+.venv/bin/python visualize.py --input build/multilayer-route.json --layout benchmarks/layouts/multilayer.txt --png build/multilayer-route.png --no-show
 ```
 
-The runner refuses to overwrite recorded CSV/metadata, independently validates
-outputs, retains failures, checks repeatability, and records source/input/binary
-hashes plus the compiler invocation associated with a Make-built executable.
-Unrecorded external binaries explicitly have unavailable build provenance.
-For plotting an archived CSV, use both a fresh `--output-dir` and `--report`;
-plot regeneration writes those destinations. Additional-seed and order commands
-are in [ROBUSTNESS.md](benchmarks/ROBUSTNESS.md). Avoid concurrent heavy work when
-measuring runtime.
+The static view shows layer coordinates, obstacles, terminals, route segments, VIA markers, and route metrics. Select a layer with `--layer Z`; interactive Plotly HTML is available with `--html build/routing.html`.
 
-## Engineering observations and limitations
+## Reproducibility and evidence
 
-BFS and weighted search optimize different objectives. A* and Dijkstra optimize
-a single net in a fixed context, but earlier choices change later nets' occupancy.
-Fewer expanded nodes need not mean less runtime: allocation, queues, validation,
-cache behavior, and system load also matter. Physical cost is planar wirelength
-plus six times VIA count; historical search cost is a separate quantity.
+The two completed confirmatory campaigns have separate fingerprints, ledgers, outputs, and analyses; they must not be statistically pooled. Historical aborted and partial campaigns are preserved as forensic evidence and are not included in the completed-campaign results.
 
-The grid model uses exclusive cells between nets and does not model wire
-width/spacing, process rules, timing, parasitics, preferred layer directions, or
-manufacturability. Tree growth is order-dependent, may produce a nonminimal tree,
-and has no convergence or optimality guarantee. The multi-terminal experiment
-in [the historical extension report](benchmarks/multiterminal/experiment_20261026_final/RESULTS.md)
-compares fixed tree inputs with S/T-only projections, which have fewer required
-terminals; it is a compatibility/work-effort control, not an equal-connectivity
-quality comparison. The new exact single-net comparison is still a small,
-hand-designed corpus. Measurements on one machine and a few layouts do not
-establish statistical or industrial superiority. See the
-[design specification](docs/MULTI_TERMINAL_DESIGN.md) and
-[recorded experiment](benchmarks/multiterminal/experiment_20261026_final/RESULTS.md)
-and [its artifact index](benchmarks/multiterminal/README.md).
+- **Single-net:** 60 layouts and 1,800 observations; 1,710 complete and 90 valid incomplete.
+- **Replacement multi-net:** 48 layouts and 960 observations; 780 complete and 180 valid incomplete.
 
-## Repository guide
+The reported observations are completed experimental executions; an incomplete route is not recast as a successful complete route. Layout is the independent unit in paired analysis, with repeated runs aggregated within each layout. Follow the [reproduction guide](docs/REPRODUCTION.md) for supported commands and evidence verification.
 
-`src/` contains strategies, layout parsing, routing, validation, and JSON output;
-`tests/` contains C++/Python checks and the CI smoke gate. `benchmarks/` holds
-scripts and preserved experiments; `docs/verification/` holds audit logs and
-preservation hashes. `visualize.py` displays ordered paths or shared tree edges,
-all terminals, obstacles, conflicts, and VIA transitions.
+## Limitations
 
-Further reading: [technical report](benchmarks/REPORT.md),
-[current audit](docs/ENGINEERING_AUDIT.md),
-[admissions summary and interview questions](docs/PROJECT_SUMMARY.md).
+The grid model does not represent timing, parasitics, wire spacing, manufacturing design rules, or the full constraints of industrial routing. Performance results are synthetic and environment-specific. The routing and Steiner-like tree methods are heuristics, not general exact optimizers; bounded exact references establish properties only for their documented bounded cases. No claim is made of industrial-grade routing, global optimality, algorithmic novelty, or peer-reviewed publication.
+
+The multi-net feasible population has a ceiling effect: D0–D3 all completed the 36 certified feasible layouts with zero overflow, leaving no observed feasibility difference. D1/D2 added computational work without observed quality improvement, and D3 matched D0 search work on that population. These are negative results for the tested corpus, not evidence that the variants are universally equivalent.
+
+## Technical documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Algorithms](docs/ALGORITHMS.md)
+- [Reproduction guide](docs/REPRODUCTION.md)
+- [Technical report](docs/TECHNICAL_REPORT.md)
+- [Project portfolio](docs/portfolio/PROJECT_PORTFOLIO.md)
+- [Changelog](CHANGELOG.md)
+- [Release checklist](docs/RELEASE_CHECKLIST.md)
+
+## Repository layout
+
+```text
+src/                 C++ routing implementation
+benchmarks/          runners, validators, exact references, and preserved evidence
+benchmarks/figures/  validated routing and analysis images
+docs/                technical, experimental, and release documentation
+docs/portfolio/      interview and application material
+tests/               C++ and Python verification
+visualize.py         route visualization CLI
+```
