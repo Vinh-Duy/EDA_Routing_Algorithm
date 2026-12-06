@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import argparse, fcntl, hashlib, json, os, signal, subprocess, sys, tempfile, time
+import argparse, fcntl, hashlib, json, os, shlex, signal, subprocess, sys, tempfile, time
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -46,13 +46,49 @@ def reconcile(ledger_path,manifest_path,manifest):
     return ledger
 
 
-def validate_output(layout,config,out,family="physical"):
+def validate_output(layout,config,out,family="physical",timeout=30.0,ledger_path=None,ledger=None,attempt_record=None):
     validator='validate_legacy_output.py' if family=='legacy' else 'validate_physical.py'
-    proc=subprocess.run([sys.executable,str(ROOT/'benchmarks'/validator),str(layout),str(config),str(out)] if family=='physical' else [sys.executable,str(ROOT/'benchmarks'/validator),str(layout),str(out)],cwd=ROOT,capture_output=True,text=True)
-    if proc.returncode not in (0,2): return False,'validator_process_error:'+proc.stderr.strip()[:200]
+    command=[sys.executable,str(ROOT/'benchmarks'/validator),str(layout),str(config),str(out)] if family=='physical' else [sys.executable,str(ROOT/'benchmarks'/validator),str(layout),str(out)]
+    override=os.environ.get('EDA_VALIDATOR_COMMAND')
+    if override:
+        command=shlex.split(override)+[str(layout),str(config),str(out)] if family=='physical' else shlex.split(override)+[str(layout),str(out)]
+    proc=subprocess.Popen(command,cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,start_new_session=True)
+    if attempt_record is not None:
+        attempt_record['validator_pid']=proc.pid
+        attempt_record['validator_pgid']=proc.pid
+        attempt_record['validator_command']=command
+        if ledger_path is not None and ledger is not None:
+            atomic_json(ledger_path,ledger)
     try:
-        result=json.loads(proc.stdout)
-        return bool(result.get('success')),proc.stdout.strip()
+        stdout,stderr=proc.communicate(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        try: os.killpg(proc.pid,signal.SIGTERM)
+        except ProcessLookupError: pass
+        end=time.monotonic()+0.5
+        while proc.poll() is None and time.monotonic()<end: time.sleep(0.02)
+        if proc.poll() is None:
+            try: os.killpg(proc.pid,signal.SIGKILL)
+            except ProcessLookupError: pass
+        proc.wait(timeout=2)
+        return False,'validator_timeout'
+    except KeyboardInterrupt:
+        try: os.killpg(proc.pid,signal.SIGTERM)
+        except ProcessLookupError: pass
+        end=time.monotonic()+0.5
+        while proc.poll() is None and time.monotonic()<end: time.sleep(0.02)
+        if proc.poll() is None:
+            try: os.killpg(proc.pid,signal.SIGKILL)
+            except ProcessLookupError: pass
+        proc.wait(timeout=2)
+        if attempt_record is not None:
+            attempt_record['validator_status']='INTERRUPTED'
+            if ledger_path is not None and ledger is not None:
+                atomic_json(ledger_path,ledger)
+        raise
+    if proc.returncode not in (0,2): return False,'validator_process_error:'+stderr.strip()[:200]
+    try:
+        result=json.loads(stdout)
+        return bool(result.get('success')),stdout.strip()
     except Exception:
         return False,'malformed_validator_output'
 
@@ -87,21 +123,71 @@ def process_group_matches(pid,expected_command):
 def recover_running_attempt(rec):
     for attempt in reversed(rec.setdefault('attempts',[])):
         if attempt.get('status')!='RUNNING': continue
-        pid=attempt.get('router_pid')
-        command=attempt.get('command')
-        if process_group_matches(pid,command):
-            try: os.killpg(pid,signal.SIGTERM)
-            except ProcessLookupError:
-                pass
-            end=time.monotonic()+0.5
-            while process_group_matches(pid,command) and time.monotonic()<end:
-                time.sleep(0.02)
+        for pid_key,command_key in (('validator_pid','validator_command'),('router_pid','command')):
+            pid=attempt.get(pid_key); command=attempt.get(command_key)
             if process_group_matches(pid,command):
-                try: os.killpg(pid,signal.SIGKILL)
+                try: os.killpg(pid,signal.SIGTERM)
                 except ProcessLookupError:
                     pass
+                end=time.monotonic()+0.5
+                while process_group_matches(pid,command) and time.monotonic()<end:
+                    time.sleep(0.02)
+                if process_group_matches(pid,command):
+                    try: os.killpg(pid,signal.SIGKILL)
+                    except ProcessLookupError:
+                        pass
         attempt['status']='INTERRUPTED'; attempt['recovered_after_runner_death']=True
     rec['status']='INTERRUPTED'
+
+
+def prepare_observation(obs,router_default):
+    if not isinstance(obs,dict): raise ValueError('observation must be an object')
+    oid=obs.get('observation_id')
+    if not isinstance(oid,str) or not oid: raise ValueError('missing observation_id')
+    layout_value=obs.get('layout')
+    if not isinstance(layout_value,str) or not layout_value: raise ValueError('missing layout')
+    raw_layout=Path(layout_value)
+    layout=raw_layout if raw_layout.is_absolute() else ROOT/raw_layout
+    if not layout.is_file(): raise FileNotFoundError('layout not found: '+str(layout))
+
+    family=obs.get('family')
+    experiment=obs.get('experiment')
+    if experiment=='E1' or family=='legacy':
+        family='legacy'
+        if obs.get('config') is not None:
+            raise ValueError('E1 legacy observation must have config null')
+        config=None
+        algorithm=obs.get('algorithm','astar')
+        terminal_order=obs.get('terminal_order','nearest')
+        selector=obs.get('nearest_selector','repeated')
+        if algorithm not in ('astar','dijkstra','bfs'): raise ValueError('invalid E1 algorithm')
+        if terminal_order not in ('input','nearest'): raise ValueError('invalid E1 terminal order')
+        if selector not in ('repeated','multisource'): raise ValueError('invalid E1 selector')
+        command=[router_default,'--input',str(layout),'--algorithm',algorithm,
+                 '--terminal-order',terminal_order,'--nearest-selector',selector,
+                 '--output','{out}','--max-iterations',str(obs.get('iterations',1))]
+        validator='validate_legacy_output.py'
+    elif experiment=='E2' or family=='physical':
+        family='physical'
+        config_value=obs.get('config')
+        if not isinstance(config_value,str) or not config_value:
+            raise ValueError('E2 physical observation requires config')
+        raw_config=Path(config_value)
+        config=raw_config if raw_config.is_absolute() else ROOT/raw_config
+        if not config.is_file(): raise FileNotFoundError('config not found: '+str(config))
+        variant=obs.get('variant')
+        if variant not in ('d0','d1','d2','d3'): raise ValueError('invalid E2 variant')
+        iterations=obs.get('iterations',3)
+        if isinstance(iterations,bool) or not isinstance(iterations,int) or iterations<1:
+            raise ValueError('invalid E2 iterations')
+        command=[router_default,'--physical-routing','--physical-config',str(config),
+                 '--algorithm','dijkstra','--congestion',variant,
+                 '--congestion-max-iterations',str(iterations),
+                 '--input',str(layout),'--output','{out}']
+        validator='validate_physical.py'
+    else:
+        raise ValueError('unknown experiment/family')
+    return {'id':oid,'family':family,'layout':layout,'config':config,'validator':validator,'command':command}
 
 
 def main():
@@ -120,6 +206,7 @@ def main():
     manifest_path=Path(args.manifest).resolve(); ledger_path=Path(args.ledger).resolve()
     manifest=json.load(open(manifest_path))
     if manifest.get('mode')=='scored' or (args.scored and 'observations' in manifest):
+        if os.environ.get('EDA_VALIDATOR_COMMAND'): raise SystemExit('refusing: validator override is not allowed for scored execution')
         if not args.scored or not args.authorization or not args.campaign: raise SystemExit('refusing: scored execution requires campaign and explicit authorization')
         auth=json.load(open(args.authorization)); campaign=json.load(open(args.campaign))
         base={k:v for k,v in manifest.items() if k!='campaign_fingerprint'}
@@ -150,17 +237,28 @@ def main():
         except BlockingIOError: raise SystemExit('campaign lock busy')
         ledger=reconcile(ledger_path,manifest_path,manifest)
         by_id={r['observation_id']:r for r in ledger['observations']}
+        campaign_cancelled=False
+        fatal_stop=False
+        systemic_failure_reason=''
+
+        def cancel_campaign(signum,frame):
+            nonlocal campaign_cancelled
+            campaign_cancelled=True
+            raise KeyboardInterrupt
+
+        signal.signal(signal.SIGINT,cancel_campaign)
+        signal.signal(signal.SIGTERM,cancel_campaign)
         for obs in observations:
             oid=obs['observation_id']; rec=by_id[oid]
             if rec['status']=='RUNNING':
                 recover_running_attempt(rec)
                 atomic_json(ledger_path,ledger)
             if rec['status'] in TERMINAL: continue
-            raw_layout=Path(obs['layout']); raw_config=Path(obs['config'])
-            layout=raw_layout if raw_layout.is_absolute() else ROOT/raw_layout
-            config=raw_config if raw_config.is_absolute() else ROOT/raw_config
-            if not layout.exists() or not config.exists():
-                rec['status']='INFRASTRUCTURE_ERROR'; rec.setdefault('attempts',[]).append({'status':'MISSING_INPUT'}); atomic_json(ledger_path,ledger); continue
+            try:
+                prepared=prepare_observation(obs,args.router)
+            except Exception as exc:
+                rec['status']='INFRASTRUCTURE_ERROR'; rec.setdefault('attempts',[]).append({'status':'MISSING_INPUT','error':type(exc).__name__+':'+str(exc)}); atomic_json(ledger_path,ledger); continue
+            layout=prepared['layout']; config=prepared['config']; family=prepared['family']; validator=prepared['validator']
             if args.dry_run:
                 rec['status']='PENDING'; rec.setdefault('attempts',[]).append({'status':'DRY_RUN_PENDING'}); atomic_json(ledger_path,ledger); continue
             out_dir=ledger_path.parent/'attempts'/oid; out_dir.mkdir(parents=True,exist_ok=True)
@@ -168,15 +266,10 @@ def main():
             out=out_dir/f'attempt-{attempt}.json'
             if out.exists(): raise SystemExit('refusing to overwrite existing attempt artifact')
             rec['status']='RUNNING'
-            attempt_record={'attempt':attempt,'status':'RUNNING','layout_sha256':sha(layout),'config_sha256':sha(config)}
+            attempt_record={'attempt':attempt,'status':'RUNNING','layout_sha256':sha(layout)}
+            if config is not None: attempt_record['config_sha256']=sha(config)
             rec['attempts'].append(attempt_record); atomic_json(ledger_path,ledger)
-            if obs.get('family')=='legacy':
-                command=[args.router,'--input',str(layout),'--algorithm',obs.get('algorithm','astar'),
-                         '--terminal-order',obs.get('terminal_order','nearest'),
-                         '--nearest-selector',obs.get('nearest_selector','repeated'),
-                         '--output',str(out),'--max-iterations',str(obs.get('iterations',1))]
-            else:
-                command=[args.router,'--physical-routing','--physical-config',str(config),'--algorithm','dijkstra','--congestion',obs['variant'],'--congestion-max-iterations',str(obs.get('iterations',3)),'--input',str(layout),'--output',str(out)]
+            command=[str(out) if token=='{out}' else token for token in prepared['command']]
             attempt_record['command']=command
             started=time.perf_counter_ns(); proc=None
             try:
@@ -188,13 +281,26 @@ def main():
                     stdout,stderr=proc.communicate(timeout=args.timeout)
                     elapsed=(time.perf_counter_ns()-started)/1e6
                     attempt_record.update({'wall_ms':elapsed,'process_exit':proc.returncode,'stdout':stdout[-4000:],'stderr':stderr[-4000:]})
-                    if proc.returncode not in (0,2): rec['status']='PROCESS_ERROR'; attempt_record['status']='PROCESS_ERROR'
+                    if proc.returncode not in (0,2):
+                        rec['status']='PROCESS_ERROR'; attempt_record['status']='PROCESS_ERROR'
+                        if proc.returncode==1 or 'ERROR:' in stderr:
+                            fatal_stop=True
+                            systemic_failure_reason='systemic parser/config/process failure'
+                            attempt_record['systemic_parser_or_config_failure']=True
                     elif not out.exists(): rec['status']='MISSING_OUTPUT'; attempt_record['status']='MISSING_OUTPUT'
                     else:
                         try:
                             data=json.loads(out.read_text())
-                            valid,detail=validate_output(layout,config,out,obs.get('family','physical'))
+                            attempt_record['validation_stage']='started'
+                            atomic_json(ledger_path,ledger)
+                            valid,detail=validate_output(layout,config,out,obs.get('family','physical'),args.timeout,ledger_path,ledger,attempt_record)
                             attempt_record['result_sha256']=sha(out); attempt_record['validator_detail']=detail
+                            attempt_record['validator_valid']=valid
+                            if detail.startswith(('validator_process_error','validator_timeout','malformed_validator_output')):
+                                fatal_stop=True
+                                systemic_failure_reason='systemic validator failure'
+                                attempt_record['systemic_validator_failure']=True
+                                rec['status']='VALIDATION_ERROR'; attempt_record['status']='VALIDATION_ERROR'
                             if not valid:
                                 detail_json=None
                                 try: detail_json=json.loads(detail)
@@ -216,8 +322,9 @@ def main():
                                 rec['status']='COMPLETED_COMPLETE'; attempt_record['status']='COMPLETED_COMPLETE'; attempt_record['success']=data['success']
                             else:
                                 rec['status']='INVALID_RESULT'; attempt_record['status']='INVALID_RESULT'
-                        except Exception:
+                        except Exception as exc:
                             rec['status']='INVALID_RESULT'; attempt_record['status']='INVALID_RESULT'
+                            attempt_record['validation_exception']=type(exc).__name__+':'+str(exc)
                 except subprocess.TimeoutExpired:
                     terminate_group(proc)
                     elapsed=(time.perf_counter_ns()-started)/1e6
@@ -225,10 +332,17 @@ def main():
             except KeyboardInterrupt:
                 if proc is not None: terminate_group(proc)
                 rec['status']='INTERRUPTED'; attempt_record['status']='INTERRUPTED'
+                campaign_cancelled=True
             except Exception as exc:
                 if proc is not None: terminate_group(proc)
                 rec['status']='INFRASTRUCTURE_ERROR'; attempt_record['status']='INFRASTRUCTURE_ERROR'; attempt_record['error']=type(exc).__name__
             atomic_json(ledger_path,ledger)
+            if campaign_cancelled:
+                print(json.dumps({'mode':'cancelled','termination_reason':'campaign signal cancellation','ledger':str(ledger_path),'observations':len(ledger['observations'])},sort_keys=True))
+                break
+            if fatal_stop:
+                print(json.dumps({'mode':'fatal_stop','termination_reason':systemic_failure_reason,'ledger':str(ledger_path),'observations':len(ledger['observations'])},sort_keys=True))
+                break
     print(json.dumps({'mode':'development','ledger':str(ledger_path),'observations':len(ledger['observations'])},sort_keys=True))
 
 if __name__=='__main__': main()

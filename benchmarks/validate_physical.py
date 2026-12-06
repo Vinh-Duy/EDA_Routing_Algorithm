@@ -36,15 +36,24 @@ def read_layout(path):
 
 def read_config(path):
     c={'mode':'','directions':{},'edge':{},'blocked':set(),'default':1,
-       'horizontal':1,'vertical':1,'nonpreferred':0,'via':6,'penalty':100}
+       'horizontal':1,'vertical':1,'nonpreferred':0,'via':6,'penalty':100,
+       'congestion_variant':'d0','congestion_alpha':100,'congestion_beta':50,
+       'congestion_max_iterations':10,'congestion_runtime_ms':1000.0,
+       'net_order':'numeric','selective_limit':64}
     seen=set(); seen_edges=set(); seen_blocked=set(); seen_directions=set()
+
+    def scalar(p,key,minimum,maximum,kind=int):
+        if len(p)!=2: raise ValueError('trailing/missing '+key)
+        try:
+            value=kind(p[1])
+        except (TypeError,ValueError):
+            raise ValueError('invalid '+key)
+        if isinstance(value,bool) or value<minimum or value>maximum:
+            raise ValueError('invalid '+key)
+        return value
+
     with open(path) as stream:
         raw_lines=stream.readlines()
-    for raw in raw_lines:
-        parts=raw.strip().split()
-        if parts and parts[0]=='LAYERS':
-            if len(parts)!=2: raise ValueError('trailing/missing LAYERS')
-            c['layers']=int(parts[1])
     for raw in raw_lines:
         line=raw.strip()
         if not line: continue
@@ -53,29 +62,51 @@ def read_config(path):
             if k in seen: raise ValueError('duplicate config key '+k)
             seen.add(k)
         if k=='LAYERS':
-            if len(p)!=2: raise ValueError('trailing/missing LAYERS'); c['layers']=int(p[1])
+            c['layers']=scalar(p,k,1,1000000,int)
         elif k=='DIRECTION':
             if len(p)!=3: raise ValueError('malformed DIRECTION')
             z=int(p[1])
             if z in seen_directions: raise ValueError('duplicate DIRECTION for layer')
+            if z<0 or p[2] not in ('horizontal','vertical','both'): raise ValueError('invalid DIRECTION')
             seen_directions.add(z); c['directions'][z]=p[2]
-        elif k=='PLANAR_HORIZONTAL_COST': c['horizontal']=int(p[1])
-        elif k=='PLANAR_VERTICAL_COST': c['vertical']=int(p[1])
-        elif k=='NONPREFERRED_PENALTY': c['nonpreferred']=int(p[1])
-        elif k=='VIA_COST': c['via']=int(p[1])
-        elif k=='SOFT_OVERFLOW_PENALTY': c['penalty']=int(p[1])
-        elif k=='DEFAULT_CAPACITY': c['default']=int(p[1])
-        elif k=='MODE': c['mode']=p[1]
+        elif k=='PLANAR_HORIZONTAL_COST': c['horizontal']=scalar(p,k,0,1000000000000)
+        elif k=='PLANAR_VERTICAL_COST': c['vertical']=scalar(p,k,0,1000000000000)
+        elif k=='NONPREFERRED_PENALTY': c['nonpreferred']=scalar(p,k,0,1000000000000)
+        elif k=='VIA_COST': c['via']=scalar(p,k,0,1000000000000)
+        elif k=='SOFT_OVERFLOW_PENALTY': c['penalty']=scalar(p,k,0,1000000000000)
+        elif k=='DEFAULT_CAPACITY': c['default']=scalar(p,k,0,1000000000)
+        elif k=='MODE':
+            if len(p)!=2 or p[1] not in ('hard','soft'): raise ValueError('invalid mode')
+            c['mode']=p[1]
+        elif k=='CONGESTION_VARIANT':
+            if len(p)!=2 or p[1] not in ('d0','d1','d2','d3'): raise ValueError('invalid CONGESTION_VARIANT')
+            c['congestion_variant']=p[1]
+        elif k=='CONGESTION_ALPHA': c['congestion_alpha']=scalar(p,k,0,1000000000000)
+        elif k=='CONGESTION_BETA': c['congestion_beta']=scalar(p,k,0,1000000000000)
+        elif k=='CONGESTION_MAX_ITERATIONS': c['congestion_max_iterations']=scalar(p,k,0,1000000)
+        elif k=='CONGESTION_RUNTIME_MS':
+            c['congestion_runtime_ms']=float(scalar(p,k,0,1000000000000))
+        elif k=='CONGESTION_NET_ORDER':
+            if len(p)!=2 or p[1] not in ('numeric','reverse'): raise ValueError('invalid CONGESTION_NET_ORDER')
+            c['net_order']=p[1]
+        elif k=='CONGESTION_SELECTIVE_LIMIT': c['selective_limit']=scalar(p,k,0,1000000)
         elif k=='EDGE':
             if len(p)!=8: raise ValueError('malformed EDGE')
-            a=(int(p[1]),int(p[2]),int(p[3])); b=(int(p[4]),int(p[5]),int(p[6]))
+            try:
+                a=(int(p[1]),int(p[2]),int(p[3])); b=(int(p[4]),int(p[5]),int(p[6]))
+                capacity=int(p[7])
+            except (TypeError,ValueError):
+                raise ValueError('invalid EDGE')
+            if capacity<0 or capacity>1000000000:
+                raise ValueError('invalid EDGE')
             r=resource(a,b)
             if r in seen_edges: raise ValueError('duplicate EDGE resource')
             seen_edges.add(r)
-            c['edge'][r]=int(p[7])
+            c['edge'][r]=capacity
         elif k=='BLOCKED':
             if len(p)!=4: raise ValueError('malformed BLOCKED')
-            pnt=(int(p[1]),int(p[2]),int(p[3]))
+            try: pnt=(int(p[1]),int(p[2]),int(p[3]))
+            except (TypeError,ValueError): raise ValueError('malformed BLOCKED')
             if pnt in seen_blocked: raise ValueError('duplicate BLOCKED vertex')
             seen_blocked.add(pnt); c['blocked'].add(pnt)
         else: raise ValueError('unknown config key '+k)

@@ -47,7 +47,7 @@ def validate(layout_path,output_path):
         if route.get('name')!=name: errors.append(name+': name mismatch')
         terminals=[expected['src'],expected['dst']]+expected['P']
         seen=set(); adj={}
-        if 'path' in route and isinstance(route['path'],list):
+        if 'path' in route and isinstance(route['path'],list) and route['path']:
             path=[]
             for p in route['path']:
                 if not isinstance(p,dict) or set(p)!={'z','x','y'} or any(isinstance(p[k],bool) or not isinstance(p[k],int) for k in ('z','x','y')):

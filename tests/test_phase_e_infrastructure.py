@@ -53,7 +53,7 @@ class PhaseEInfrastructureTests(unittest.TestCase):
             layout=d/'layout.txt'; layout.write_text('1 3\nS1 . T1\n')
             config=d/'config.cfg'; config.write_text('LAYERS 1\nDIRECTION 0 horizontal\nMODE hard\n')
             fake=d/'fake_router.py'; fake.write_text("#!/usr/bin/env python3\nimport subprocess,sys,time\nsubprocess.Popen([sys.executable,'-c','import time; time.sleep(30)'])\ntime.sleep(30)\n"); fake.chmod(0o755)
-            manifest=d/'manifest.json'; manifest.write_text(json.dumps({'mode':'development','observations':[{'observation_id':'timeout','case_id':'timeout','variant':'d0','layout':str(layout),'config':str(config),'iterations':1}]}))
+            manifest=d/'manifest.json'; manifest.write_text(json.dumps({'mode':'development','observations':[{'observation_id':'timeout','case_id':'timeout','experiment':'E2','family':'physical','variant':'d0','layout':str(layout),'config':str(config),'iterations':1}]}))
             ledger=d/'ledger.json'
             proc=self.run_runner(manifest,ledger,'--timeout','0.2','--router',str(fake),'--resume')
             self.assertEqual(proc.returncode,0)
@@ -78,7 +78,7 @@ class PhaseEInfrastructureTests(unittest.TestCase):
             layout=d/'layout.txt'; layout.write_text('1 3\nS1 . T1\n')
             config=d/'config.cfg'; config.write_text('LAYERS 1\nDIRECTION 0 horizontal\nMODE hard\n')
             fake=d/'fake_router.py'; fake.write_text("#!/usr/bin/env python3\nimport sys\nopen(sys.argv[-1],'w').write('{}')\n"); fake.chmod(0o755)
-            manifest=d/'manifest.json'; manifest.write_text(json.dumps({'mode':'development','observations':[{'observation_id':'stale','case_id':'stale','variant':'d0','layout':str(layout),'config':str(config),'iterations':1}]}))
+            manifest=d/'manifest.json'; manifest.write_text(json.dumps({'mode':'development','observations':[{'observation_id':'stale','case_id':'stale','experiment':'E2','family':'physical','variant':'d0','layout':str(layout),'config':str(config),'iterations':1}]}))
             ledger=d/'ledger.json'
             proc=self.run_runner(manifest,ledger,'--router',str(fake))
             self.assertEqual(proc.returncode,0)
@@ -135,6 +135,31 @@ class PhaseEInfrastructureTests(unittest.TestCase):
         self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
         data=json.loads(proc.stdout)
         self.assertTrue(data['valid']); self.assertEqual(data['unique_layouts'],60); self.assertEqual(data['scheduled_observations'],1800)
+        self.assertEqual(data['campaign_state'],'ABORTED_VALIDATION_INTEGRATION_FAILURE')
+
+    def test_completed_confirmatory_campaign_is_not_misclassified_as_aborted(self):
+        campaign=ROOT/'docs/upgrade/evidence/phase-e-candidate-20261205/campaign.json'
+        proc=subprocess.run([sys.executable,str(ROOT/'benchmarks/verify_phase_e_campaign.py'),str(campaign)],cwd=ROOT,capture_output=True,text=True)
+        self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+        data=json.loads(proc.stdout)
+        self.assertEqual(data['campaign_state'],'COMPLETED')
+        self.assertTrue(data['campaign_state']=='COMPLETED')
+        self.assertEqual(data['attempts'],1800)
+
+    def test_physical_config_contract_accepts_frozen_and_rejects_malformed(self):
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('vp',ROOT/'benchmarks/validate_physical.py')
+        vp=importlib.util.module_from_spec(spec); spec.loader.exec_module(vp)
+        for cfg in (ROOT/'benchmarks/phase_e/heldout/configs').glob('*.cfg'):
+            c=vp.read_config(cfg)
+            self.assertIn(c['mode'],('hard','soft'))
+            self.assertIn(c['congestion_variant'],('d0','d1','d2','d3'))
+        with tempfile.TemporaryDirectory(dir=str(ROOT/'build')) as td:
+            d=Path(td)
+            bad=d/'bad.cfg'; bad.write_text('LAYERS 1\nDIRECTION 0 horizontal\nMODE hard\nCONGESTION_ALPHA 100\nCONGESTION_ALPHA 101\n')
+            with self.assertRaises(ValueError): vp.read_config(bad)
+            bad.write_text('LAYERS 1\nDIRECTION 0 horizontal\nMODE hard\nUNKNOWN_KEY 1\n')
+            with self.assertRaises(ValueError): vp.read_config(bad)
 
     def test_development_dry_run_and_toy_execution_observation_counts(self):
         ledger= json.loads((ROOT/'build/phase-e-dry-run-ledger.json').read_text())
