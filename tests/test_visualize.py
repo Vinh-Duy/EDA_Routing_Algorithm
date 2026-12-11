@@ -15,7 +15,8 @@ except ImportError:
 class VisualizationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        spec = importlib.util.spec_from_file_location('eda_visualize', ROOT/'visualize.py')
+        (ROOT/'build').mkdir(exist_ok=True)
+        spec = importlib.util.spec_from_file_location('eda_visualize', ROOT/'visualization/visualize.py')
         cls.module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(cls.module)
 

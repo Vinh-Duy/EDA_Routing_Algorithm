@@ -95,7 +95,7 @@ reference. `make test` and the CLI smoke workflow now exercise multi-terminal ca
 The local suite now also tests selectable nearest-terminal growth and a separate
 single-net Dreyfus-Wagner exact oracle against exhaustive tiny edge subsets. The
 paired single-net comparison is documented in
-[STEINER_EVALUATION.md](STEINER_EVALUATION.md); it must not be confused with the
+[steiner-evaluation.md](steiner-evaluation.md); it must not be confused with the
 historical S/T-only projections below. The earlier local run passed 21 C++ test
 groups and 26 Python tests (two optional
 Plotly tests skipped because Plotly is not installed locally); the updated GitHub

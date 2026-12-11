@@ -1,8 +1,12 @@
 router
+/output.json
 build/
 .venv/
 __pycache__/
 *.pyc
+*.dSYM/
+.DS_Store
+.pytest_cache/
 **/routes/
 benchmarks/figures/*.html
 *.lock

@@ -10,6 +10,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'benchmarks'))
+sys.path.insert(0,str(ROOT/'visualization'))
 sys.path.insert(0,str(ROOT))
 from validate_output import validate
 

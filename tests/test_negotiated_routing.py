@@ -3,8 +3,9 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 
-class PhaseDTests(unittest.TestCase):
+class NegotiatedRoutingTests(unittest.TestCase):
     def setUp(self):
+        (ROOT/'build').mkdir(exist_ok=True)
         self.layout=ROOT/'benchmarks/physical/fixtures/horizontal.txt'
         self.config=ROOT/'benchmarks/physical/fixtures/horizontal.cfg'
 

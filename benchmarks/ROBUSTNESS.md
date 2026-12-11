@@ -105,8 +105,8 @@ for layout in benchmarks/robustness/layouts/*.txt; do
 done
 python3 benchmarks/run_benchmarks.py --skip-build --repetitions 5 --net-order numeric --results-dir build/robustness-numeric "$@"
 python3 benchmarks/run_benchmarks.py --skip-build --repetitions 5 --net-order reverse --results-dir build/robustness-reverse "$@"
-.venv/bin/python benchmarks/plot_results.py --csv build/robustness-numeric/results.csv --output-dir build/robustness-numeric/figures --format png
-.venv/bin/python benchmarks/plot_results.py --csv build/robustness-reverse/results.csv --output-dir build/robustness-reverse/figures --format png
+.venv/bin/python visualization/plot_results.py --csv build/robustness-numeric/results.csv --output-dir build/robustness-numeric/figures --format png
+.venv/bin/python visualization/plot_results.py --csv build/robustness-reverse/results.csv --output-dir build/robustness-reverse/figures --format png
 python3 benchmarks/verify_evidence.py --suite build/robustness-numeric --suite build/robustness-reverse
 ```
 

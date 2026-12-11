@@ -31,7 +31,7 @@ The physical model applies default or edge-specific resource capacities. A route
 - **D2:** full reroute using present congestion plus bounded historical congestion.
 - **D3:** deterministic selective reroute of conflicting/incomplete nets.
 
-The variants retain the frozen coefficients and budgets accepted for the Phase E studies. D3 uses the configured selective limit and deterministic net order.
+The variants retain the frozen coefficients and iteration budgets used in the completed experimental campaigns. D3 uses the configured selective limit and deterministic net order.
 
 ## Exact references
 

@@ -40,7 +40,9 @@ jobs:
           make CXX="$EDA_CXX" PYTHON=python 2>&1 | tee build/ci-logs/build.log
           make test CXX="$EDA_CXX" PYTHON=python 2>&1 | tee build/ci-logs/tests.log
           python tests/smoke_cli.py 2>&1 | tee build/ci-logs/smoke.log
-          python benchmarks/verify_phase_e_multinet_replacement_final.py 2>&1 | tee build/ci-logs/multinet-replacement-execution.log
+          python benchmarks/verify_evidence.py 2>&1 | tee build/ci-logs/evidence-verification.log
+          python benchmarks/verify_single_net_campaign.py docs/upgrade/evidence/phase-e-candidate-20261205/campaign.json 2>&1 | tee build/ci-logs/single-net-campaign-verification.log
+          python benchmarks/verify_multinet_campaign.py 2>&1 | tee build/ci-logs/multinet-campaign-verification.log
       - name: Upload diagnostics
         if: always()
         uses: actions/upload-artifact@v6

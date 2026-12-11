@@ -10,7 +10,7 @@ Given a layered grid with obstacles and a set of nets, connect each net's termin
 
 ## Architecture
 
-The implementation separates layout parsing, search, route growth, congestion state, JSON serialization, and independent validation. See [ARCHITECTURE.md](./ARCHITECTURE.md) and [ALGORITHMS.md](./ALGORITHMS.md).
+The implementation separates layout parsing, search, route growth, congestion state, JSON serialization, and independent validation. See [architecture.md](./architecture.md) and [algorithms.md](./algorithms.md).
 
 ## Algorithms
 
@@ -24,7 +24,7 @@ The Python validators independently reconstruct route edges and terminal connect
 
 The completed 60-layout, 1,800-observation campaign had 600 E1 and 1,200 E2 observations. In E1, repeated selection expanded 45,170 nodes and 1,755 searches; multi-source expanded 28,235 nodes and 1,305 searches. These are approximately 37.49% fewer nodes and 25.64% fewer searches. Both completed 285/300 observations, and all paired complete outcomes had equal wirelength, VIA count, and weighted objective.
 
-Mean measured router runtime was 0.3272 ms for repeated and 0.1986 ms for multi-source, a 39.3% lower mean in the tested synthetic, single-machine corpus. This result is limited to the synthetic one-machine corpus. Layout-level bootstrap differences were negative for nodes and searches.
+Mean measured router runtime was 0.3272 ms for repeated and 0.1986 ms for multi-source, a 39.30% lower mean in the tested synthetic, single-machine corpus. This result is limited to the synthetic one-machine corpus. Layout-level bootstrap differences were negative for nodes and searches.
 
 The single-net D0-D3 result showed all variants completing 285/300 observations with zero overflow, identical complete-route quality, and no observed benefit. D1/D2 expanded additional work, D3 showed no quality benefit. Every E2 layout contained exactly one net, so it cannot establish inter-net congestion effectiveness.
 
@@ -46,7 +46,7 @@ The grids are small and synthetic. There is no manufacturing spacing, wirewidth,
 
 ## Reproducibility
 
-Preserved ledgers, attempt outputs, validator records, campaign manifests, authorization fingerprints, and machine-readable analyses remain in the repository. Historical campaigns must not be rerouted or pooled. Exact verification commands are listed in [REPRODUCTION.md](./REPRODUCTION.md).
+Preserved ledgers, attempt outputs, validator records, campaign manifests, authorization fingerprints, and machine-readable analyses remain in the repository. Historical campaigns must not be rerouted or pooled. Exact verification commands are listed in [reproduction.md](./reproduction.md).
 
 ## Conclusion
 

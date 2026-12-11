@@ -45,7 +45,7 @@ class BenchmarkTests(unittest.TestCase):
             root=Path(d);fake=root/'slow'
             fake.write_text('#!/usr/bin/env python3\nimport time\ntime.sleep(2)\n');fake.chmod(0o755)
             result=root/'results';routes=result/'routes';routes.mkdir(parents=True)
-            (routes/'simple_2d_astar_0.json').write_text((ROOT/'output.json').read_text())
+            (routes/'simple_2d_astar_0.json').write_text((ROOT/'examples/sample-route.json').read_text())
             proc=self.runner(result,'--executable',str(fake),'--timeout','0.01')
             self.assertEqual(proc.returncode,1,proc.stderr)
             with (result/'results.csv').open() as file:

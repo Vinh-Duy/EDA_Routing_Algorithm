@@ -4,7 +4,27 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 
 
-class PhaseEInfrastructureTests(unittest.TestCase):
+class CampaignInfrastructureTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        (ROOT/'build').mkdir(exist_ok=True)
+
+    @staticmethod
+    def sample_development_manifest():
+        return {
+            'mode': 'development',
+            'observations': [
+                {'observation_id': 'horizontal-d0', 'case_id': 'horizontal', 'family': 'physical', 'variant': 'd0',
+                 'layout': 'benchmarks/physical/fixtures/horizontal.txt', 'config': 'benchmarks/physical/fixtures/horizontal.cfg', 'iterations': 3},
+                {'observation_id': 'horizontal-d1', 'case_id': 'horizontal', 'family': 'physical', 'variant': 'd1',
+                 'layout': 'benchmarks/physical/fixtures/horizontal.txt', 'config': 'benchmarks/physical/fixtures/horizontal.cfg', 'iterations': 3},
+                {'observation_id': 'via-d2', 'case_id': 'via', 'family': 'physical', 'variant': 'd2',
+                 'layout': 'benchmarks/physical/fixtures/via.txt', 'config': 'benchmarks/physical/fixtures/via.cfg', 'iterations': 3},
+                {'observation_id': 'blocked-d3', 'case_id': 'blocked', 'family': 'physical', 'variant': 'd3',
+                 'layout': 'benchmarks/physical/fixtures/blocked_edge.txt', 'config': 'benchmarks/physical/fixtures/blocked_edge.cfg', 'iterations': 3},
+            ],
+        }
+
     def run_runner(self,manifest,ledger,*extra):
         return subprocess.run([sys.executable,str(ROOT/'benchmarks/phase_e_runner.py'),'--manifest',str(manifest),'--ledger',str(ledger),*extra],cwd=ROOT,capture_output=True,text=True)
 
@@ -22,7 +42,7 @@ class PhaseEInfrastructureTests(unittest.TestCase):
             self.assertEqual(rejected.returncode,1)
 
     def test_duplicate_manifest_id_fails_closed(self):
-        base=json.loads((ROOT/'build/phase-e-dry-run-manifest.json').read_text())
+        base=self.sample_development_manifest()
         base['observations'][1]['observation_id']=base['observations'][0]['observation_id']
         with tempfile.TemporaryDirectory(dir=str(ROOT/'build')) as td:
             d=Path(td); m=d/'manifest.json'; ledger=d/'ledger.json'; m.write_text(json.dumps(base))
@@ -31,13 +51,19 @@ class PhaseEInfrastructureTests(unittest.TestCase):
             self.assertFalse(ledger.exists())
 
     def test_modified_layout_is_reflected_in_hash(self):
-        ledger=json.loads((ROOT/'build/phase-e-dry-run-ledger.json').read_text())
-        for record in ledger['observations']:
-            self.assertRegex(record['layout_sha256'],r'^[0-9a-f]{64}$')
-            self.assertRegex(record['config_sha256'],r'^[0-9a-f]{64}$')
+        base=self.sample_development_manifest()
+        with tempfile.TemporaryDirectory(dir=str(ROOT/'build')) as td:
+            d=Path(td); m=d/'manifest.json'; ledger_path=d/'ledger.json'; m.write_text(json.dumps(base))
+            proc=self.run_runner(m,ledger_path,'--timeout','20','--router',str(ROOT/'router'))
+            self.assertEqual(proc.returncode,0,proc.stderr)
+            ledger=json.loads(ledger_path.read_text())
+            for record in ledger['observations']:
+                attempt=record['attempts'][0]
+                self.assertRegex(attempt['layout_sha256'],r'^[0-9a-f]{64}$')
+                self.assertRegex(attempt['config_sha256'],r'^[0-9a-f]{64}$')
 
     def test_lock_rejects_concurrent_runner(self):
-        base=json.loads((ROOT/'build/phase-e-dry-run-manifest.json').read_text())
+        base=self.sample_development_manifest()
         with tempfile.TemporaryDirectory(dir=str(ROOT/'build')) as td:
             d=Path(td); m=d/'manifest.json'; ledger=d/'ledger.json'; m.write_text(json.dumps(base))
             lock=d/'campaign.lock'
@@ -62,7 +88,7 @@ class PhaseEInfrastructureTests(unittest.TestCase):
             self.assertIn(data['observations'][0]['status'],('PROCESS_ERROR','TIMEOUT','MISSING_OUTPUT','VALIDATION_ERROR'))
 
     def test_resume_rejects_changed_manifest_and_protects_completed(self):
-        base=json.loads((ROOT/'build/phase-e-dry-run-manifest.json').read_text())
+        base=self.sample_development_manifest()
         with tempfile.TemporaryDirectory(dir=str(ROOT/'build')) as td:
             d=Path(td); m=d/'manifest.json'; ledger=d/'ledger.json'; m.write_text(json.dumps(base))
             first=self.run_runner(m,ledger,'--dry-run')
@@ -116,7 +142,7 @@ class PhaseEInfrastructureTests(unittest.TestCase):
             d=Path(td)
             schedule=d/'schedule.json'; schedule.write_text(json.dumps({'observations':[{'observation_id':'a'},{'observation_id':'b'}]}))
             ledger=d/'ledger.json'; ledger.write_text(json.dumps({'observations':[{'observation_id':'a','status':'COMPLETED_COMPLETE','attempts':[]},{'observation_id':'a','status':'TIMEOUT','attempts':[]}]}))
-            proc=subprocess.run([sys.executable,str(ROOT/'benchmarks/analyze_phase_e.py'),str(schedule),str(ledger)],capture_output=True,text=True)
+            proc=subprocess.run([sys.executable,str(ROOT/'benchmarks/reconcile_campaign_ledger.py'),str(schedule),str(ledger)],capture_output=True,text=True)
             self.assertEqual(proc.returncode,0)
             result=json.loads(proc.stdout)
             self.assertFalse(result['valid'])
@@ -131,7 +157,7 @@ class PhaseEInfrastructureTests(unittest.TestCase):
             self.assertEqual(proc.returncode,1)
 
     def test_campaign_bundle_verification_and_all_pending_ledger(self):
-        proc=subprocess.run([sys.executable,str(ROOT/'benchmarks/verify_phase_e_campaign.py')],cwd=ROOT,capture_output=True,text=True)
+        proc=subprocess.run([sys.executable,str(ROOT/'benchmarks/verify_single_net_campaign.py')],cwd=ROOT,capture_output=True,text=True)
         self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
         data=json.loads(proc.stdout)
         self.assertTrue(data['valid']); self.assertEqual(data['unique_layouts'],60); self.assertEqual(data['scheduled_observations'],1800)
@@ -139,7 +165,7 @@ class PhaseEInfrastructureTests(unittest.TestCase):
 
     def test_completed_confirmatory_campaign_is_not_misclassified_as_aborted(self):
         campaign=ROOT/'docs/upgrade/evidence/phase-e-candidate-20261205/campaign.json'
-        proc=subprocess.run([sys.executable,str(ROOT/'benchmarks/verify_phase_e_campaign.py'),str(campaign)],cwd=ROOT,capture_output=True,text=True)
+        proc=subprocess.run([sys.executable,str(ROOT/'benchmarks/verify_single_net_campaign.py'),str(campaign)],cwd=ROOT,capture_output=True,text=True)
         self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
         data=json.loads(proc.stdout)
         self.assertEqual(data['campaign_state'],'COMPLETED')
@@ -162,9 +188,15 @@ class PhaseEInfrastructureTests(unittest.TestCase):
             with self.assertRaises(ValueError): vp.read_config(bad)
 
     def test_development_dry_run_and_toy_execution_observation_counts(self):
-        ledger= json.loads((ROOT/'build/phase-e-dry-run-ledger.json').read_text())
-        self.assertEqual(len(ledger['observations']),4)
-        self.assertEqual(sum(r['status']=='valid' for r in ledger['observations']),4)
+        base=self.sample_development_manifest()
+        with tempfile.TemporaryDirectory(dir=str(ROOT/'build')) as td:
+            d=Path(td); m=d/'manifest.json'; ledger_path=d/'ledger.json'; m.write_text(json.dumps(base))
+            proc=self.run_runner(m,ledger_path,'--timeout','20','--router',str(ROOT/'router'))
+            self.assertEqual(proc.returncode,0,proc.stderr)
+            ledger=json.loads(ledger_path.read_text())
+            self.assertEqual(len(ledger['observations']),4)
+            self.assertEqual(sum(r['status']=='COMPLETED_COMPLETE' for r in ledger['observations']),3)
+            self.assertEqual(sum(r['status']=='COMPLETED_INCOMPLETE' for r in ledger['observations']),1)
 
 
 if __name__=='__main__': unittest.main()

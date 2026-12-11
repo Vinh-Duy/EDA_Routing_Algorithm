@@ -24,4 +24,4 @@ layout bytes and recorded SHA-256 hashes define the actual test instances.
 
 These are synthetic educational layouts, not industrial benchmark circuits.
 The suite also runs all six existing layouts, including `chip_layout_hell.txt`.
-See `docs/AUDIT.md` for the two documented input repairs.
+See [docs/archive/audits/correctness-audit.md](../../docs/archive/audits/correctness-audit.md) for the two documented input repairs.

@@ -4,7 +4,7 @@ The measurements below document commit `62022a0`, before BFS early termination.
 They remain historical evidence with their original source/executable hashes.
 The subsequent early-stop snapshot is preserved in the [update notes](early_stop/NOTES.md)
 and [its archived measurements](early_stop/RESULTS.md). The latest
-[engineering audit](../docs/ENGINEERING_AUDIT.md) adds CI, stricter validation,
+[engineering audit](../docs/archive/audits/engineering-audit-2026-10-17.md) adds CI, stricter validation,
 build provenance, and the separate [robustness/order experiment](ROBUSTNESS.md).
 The historical commands below describe that old source snapshot. The current
 runner refuses existing result directories; use the fresh-output commands in the
@@ -45,7 +45,7 @@ of rows with the declared number of tokens. Blank lines between rows are allowed
 Tokens are `.`, `#`, `S<number>`, and `T<number>`. IDs need not be consecutive, but
 each must have exactly one source and target. Empty netlists and malformed inputs
 are errors. The two short rows in original datasets were explicitly repaired;
-see [audit and coordinates](../docs/AUDIT.md). Results refer to these repaired
+see [audit and coordinates](../docs/archive/audits/correctness-audit.md). Results refer to these repaired
 inputs, not to the original parser's shifted interpretation.
 
 ## 3. A* Routing Method
@@ -167,9 +167,9 @@ make sanitize
 .venv/bin/python benchmarks/run_benchmarks.py --repetitions 20 --max-iterations 1 --results-dir benchmarks/single_pass
 ./router --input data/chip_layout_hell.txt --algorithm astar --output output.json
 .venv/bin/python benchmarks/validate_output.py --input data/chip_layout_hell.txt --output output.json
-.venv/bin/python benchmarks/plot_results.py
-.venv/bin/python benchmarks/plot_results.py --csv benchmarks/single_pass/results.csv --output-dir benchmarks/single_pass/figures
-.venv/bin/python visualize.py --input output.json --html benchmarks/figures/routing_example.html --no-show
+.venv/bin/python visualization/plot_results.py
+.venv/bin/python visualization/plot_results.py --csv benchmarks/single_pass/results.csv --output-dir benchmarks/single_pass/figures
+.venv/bin/python visualization/visualize.py --input output.json --html benchmarks/figures/routing_example.html --no-show
 ```
 
 Dependency/environment setup is in the [README](../README.md). Route JSON files
@@ -293,7 +293,7 @@ The source snapshot measured in this historical report predates multi-terminal
 support. The current code supports deterministic incremental S/T/P tree growth
 and an optional nearest-terminal order; neither guarantees an optimal Steiner
 tree. The current single-net exact reference and paired evaluation are documented
-in [STEINER_EVALUATION.md](../docs/STEINER_EVALUATION.md). The project still
+in [steiner-evaluation.md](../docs/steiner-evaluation.md). The project still
 lacks real placement/technology input formats, wire width, spacing/enclosure
 rules, preferred layer directions, blockages with fractional capacity, timing
 and parasitics, crosstalk, antenna rules, via stacks/enclosures, and manufacturing

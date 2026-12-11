@@ -9,9 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "benchmarks" / "phase_e_multinet_replacement"
 
 
-class PhaseEMultiNetTests(unittest.TestCase):
-    def test_corpus_counts_hashes_and_all_pending(self):
-        proc = subprocess.run([sys.executable, str(ROOT / "benchmarks" / "verify_phase_e_multinet_replacement_final.py")],
+class MultiNetCampaignTests(unittest.TestCase):
+    def test_corpus_counts_hashes_and_completed_observations(self):
+        proc = subprocess.run([sys.executable, str(ROOT / "benchmarks" / "verify_multinet_campaign.py")],
                               cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
         result = json.loads(proc.stdout)
@@ -37,7 +37,7 @@ class PhaseEMultiNetTests(unittest.TestCase):
                      "PHASE_E_MULTINET_FEASIBILITY_REPORT.md",
                      "PHASE_E_MULTINET_READINESS_REPORT.md",
                      "PHASE_E_MULTINET_ACCEPTANCE_MATRIX.json"):
-            self.assertTrue((ROOT / "docs" / "upgrade" / name).is_file(), name)
+            self.assertTrue((ROOT / "docs" / "archive" / "development" / name).is_file(), name)
 
 
 if __name__ == "__main__":

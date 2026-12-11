@@ -4,7 +4,11 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 
 
-class PhaseEProcessControlTests(unittest.TestCase):
+class ProcessControlTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        (ROOT/'build').mkdir(exist_ok=True)
+
     def make_manifest(self,d,name='process'):
         layout=d/'layout.txt'; layout.write_text('1 3\nS1 . T1\n')
         config=d/'config.cfg'; config.write_text('LAYERS 1\nDIRECTION 0 horizontal\nMODE hard\n')

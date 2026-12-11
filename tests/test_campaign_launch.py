@@ -6,8 +6,9 @@ sys.path.insert(0,str(ROOT/'benchmarks'))
 from phase_e_runner import prepare_observation
 
 
-class PhaseELaunchRepairTests(unittest.TestCase):
+class CampaignLaunchTests(unittest.TestCase):
     def setUp(self):
+        (ROOT/'build').mkdir(exist_ok=True)
         self.layout=ROOT/'benchmarks/phase_e/heldout/layouts/certified_01.txt'
         self.config=ROOT/'benchmarks/phase_e/heldout/configs/certified_01.cfg'
 

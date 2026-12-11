@@ -24,12 +24,12 @@ sanitize:
 benchmark: router
 	$(PYTHON) benchmarks/run_benchmarks.py --skip-build --repetitions 20
 figures:
-	$(PYTHON) benchmarks/plot_results.py --csv build/benchmarks/results.csv --output-dir build/benchmarks/figures
+	$(PYTHON) visualization/plot_results.py --csv build/benchmarks/results.csv --output-dir build/benchmarks/figures
 visualize:
-	python3 visualize.py --input output.json --png build/routing.png --no-show
+	$(PYTHON) visualization/visualize.py --input examples/sample-route.json --png build/routing.png --no-show
 ci: router build/test_router build/multinet-layout-config-parser
 	./build/test_router
 	$(PYTHON) -m unittest discover -s tests -v
-	python3 tests/smoke_cli.py
+	$(PYTHON) tests/smoke_cli.py
 clean:
 	rm -f router build/test_router build/test_router_sanitized build/router-build.json build/multinet-layout-config-parser

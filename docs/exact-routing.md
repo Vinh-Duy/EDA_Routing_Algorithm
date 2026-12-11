@@ -16,7 +16,7 @@ default ordering, and historical experimental data are unchanged.
 This is a vertex-disjoint path-combination oracle, not a Steiner-tree oracle:
 within each net it enumerates one S-to-T path and does not permit same-net
 branching. The separate [Dreyfus-Wagner single-net reference and paired
-terminal-order evaluation](STEINER_EVALUATION.md) models S/T/P terminals and
+terminal-order evaluation](steiner-evaluation.md) models S/T/P terminals and
 reconstructs an exact weighted tree. Do not interpret the results of one oracle
 as evidence for the other problem.
 

@@ -21,5 +21,5 @@ def reconcile(schedule_path,ledger_path):
 
 if __name__=='__main__':
     if len(sys.argv)!=3:
-        print('usage: analyze_phase_e.py schedule ledger'); raise SystemExit(2)
+        print('usage: reconcile_campaign_ledger.py schedule ledger'); raise SystemExit(2)
     print(json.dumps(reconcile(*sys.argv[1:]),sort_keys=True))
